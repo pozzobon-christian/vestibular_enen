@@ -48,3 +48,9 @@ def test_parse_option_line_put():
     o = parse_option_line("".join(line), ("PETR",))
     assert o and o.kind == "put" and o.strike == 35.0 and o.close == 1.23 and o.expiry == "2024-01-19" and o.trades == 17
     assert parse_option_line("".join(line), ("VALE",)) is None
+
+
+def test_segments_cut_on_split_jump():
+    bars = [Bar(f"d{i:04d}", 100, 101, 99, 100, 1.0) for i in range(300)] + [Bar(f"e{i:04d}", 50, 51, 49, 50, 1.0) for i in range(300)]
+    segs = queda.segments(bars)
+    assert len(segs) == 2 and len(segs[0]) == 300 and len(segs[1]) == 300

@@ -81,6 +81,21 @@ def atr(b: list[Bar], n: int = 14) -> list[float | None]:
     return sma(tr, n)
 
 
+def segments(bars: list[Bar], max_jump: float = 0.35, min_len: int = 260) -> list[list[Bar]]:
+    """Corta a série onde há salto diário > 35% (desdobramento mal ajustado entre fontes)."""
+    out, cur = [], [bars[0]] if bars else []
+    for k in range(1, len(bars)):
+        if abs(bars[k].c / bars[k - 1].c - 1) > max_jump or abs(bars[k].o / bars[k - 1].c - 1) > max_jump:
+            if len(cur) >= min_len:
+                out.append(cur)
+            cur = [bars[k]]
+        else:
+            cur.append(bars[k])
+    if len(cur) >= min_len:
+        out.append(cur)
+    return out
+
+
 def bear_map(index_bars: list[Bar]) -> dict[str, bool]:
     """Dia -> índice abaixo da MM200 (modo defensivo)."""
     c = [b.c for b in index_bars]; m = sma(c, 200)
@@ -149,7 +164,11 @@ def stats(trades: list[Trade]) -> dict:
     yrs: dict[str, float] = {}
     for t in trades:
         yrs[t.day[:4]] = yrs.get(t.day[:4], 0) + t.ret
+    srt = sorted(r); cut = int(n * 0.05)
+    trim = srt[cut:n - cut] if n - 2 * cut > 0 else srt
+    med = srt[n // 2] if n % 2 else (srt[n // 2 - 1] + srt[n // 2]) / 2
     return {"operacoes": n, "acerto": round(sum(1 for x in r if x > 0) / n, 3), "media_pct": round(m * 100, 3),
+            "mediana_pct": round(med * 100, 3), "media_sem_5pct_extremos_pct": round(sum(trim) / len(trim) * 100, 3),
             "profit_factor": round(gw / gl, 2) if gl > 0 else None, "t_stat": round(m / (sd / math.sqrt(n)), 2) if sd > 0 else None,
             "anos_lucrativos": f"{sum(1 for v in yrs.values() if v > 0)}/{len(yrs)}"}
 
@@ -164,11 +183,15 @@ def verdict(trades: list[Trade], min_n: int = 100) -> dict:
         "média > 0 em 2016-2022": (s_is.get("media_pct") or -1) > 0,
         "média > 0 em 2023-hoje (fora da amostra)": (s_oos.get("media_pct") or -1) > 0,
         "profit factor >= 1,2": (s_all.get("profit_factor") or 0) >= 1.2,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": (s_all.get("media_sem_5pct_extremos_pct") or -1) > 0,
+        "conta com 2% de risco termina no lucro": (account(trades).get("retorno_total_pct") or -1) > 0,
         "lucrativa em 6+ de 10 anos": tot > 0 and pos / tot >= 0.6,
         "média > 0 com o índice em baixa": (s_bear.get("media_pct") or -1) > 0,
     }
     return {"10_anos": s_all, "2016_2022": s_is, "2023_hoje": s_oos, "so_com_indice_em_baixa": s_bear,
             "conta_2pct_risco": account(trades), "conta_so_em_baixa": account(bear),
+            "maiores_ganhos": [{"ativo": t.ticker, "dia": t.day, "pct": round(t.ret * 100, 2)} for t in sorted(trades, key=lambda t: -t.ret)[:5]],
+            "maiores_perdas": [{"ativo": t.ticker, "dia": t.day, "pct": round(t.ret * 100, 2)} for t in sorted(trades, key=lambda t: t.ret)[:5]],
             "aprovado": all(crit.values()), "criterios": crit}
 
 
@@ -314,8 +337,47 @@ def options_real(spot: list, opts: list, bear: dict[str, bool], cdi: dict[str, f
             sellput.append(Trade(ticker, d0, ex, ret, "vencimento", 1.0, dfn, "venda_put_real"))
     vs = verdict(spread, min_n=20); vs["conta_2pct_risco"] = account(spread, frac_fixed=RISK)
     vp = verdict(sellput, min_n=20); vp["conta_2pct_risco"] = account(sellput, frac_fixed=MAX_POS)
-    return {"fonte": f"REAL: prêmios de fechamento COTAHIST/B3 ({ticker}), {len(expiries)} vencimentos; custo 5% do prêmio",
+    extra = _real_put_credit(sp, days, by_day, expiries, bear, cdi, ticker, cost_frac)
+    return {**extra, "fonte": f"REAL: prêmios de fechamento COTAHIST/B3 ({ticker}), {len(expiries)} vencimentos; custo 5% do prêmio",
             "trava_de_baixa_no_modo_defensivo": vs, "venda_de_put_apos_queda": vp}
+
+
+def _real_put_credit(sp, days, by_day, expiries, bear, cdi, ticker, cost_frac) -> dict:
+    """Estratégias de crédito com puts (prêmios reais):
+    - venda mensal de put 5% abaixo, todo mês (prêmio de risco de volatilidade), garantia em caixa + CDI;
+    - trava de alta com put: vende put 5% abaixo e compra put 10% abaixo (risco limitado = largura - crédito),
+      todo mês e só depois de queda de 5% em 5 pregões."""
+    monthly, bps_all, bps_drop, bps_bear = [], [], [], []
+    for ex in expiries:
+        k = bisect_left(days, ex)
+        if k < 22:
+            continue
+        d0 = days[k - 21]; s0 = sp[d0]; s1 = sp[ex]; i0 = k - 21
+        chain = [o for o in by_day.get(d0, []) if o.expiry == ex and o.trades >= 3 and o.close > 0.01]
+        if len(chain) < 2:
+            continue
+        p95 = min(chain, key=lambda o: abs(o.strike - 0.95 * s0)); p90 = min(chain, key=lambda o: abs(o.strike - 0.90 * s0))
+        r_cdi = sum(cdi.get(days[j], 0.0004) for j in range(i0, k))
+        dfn = bear.get(d0, False)
+        if abs(p95.strike / s0 - 0.95) < 0.03:
+            monthly.append(Trade(ticker, d0, ex, (p95.close * (1 - cost_frac) - max(p95.strike - s1, 0)) / p95.strike + r_cdi,
+                                 "vencimento", 1.0, dfn, "venda_put_mensal"))
+        if abs(p95.strike / s0 - 0.95) < 0.03 and abs(p90.strike / s0 - 0.90) < 0.03 and p90.strike < p95.strike:
+            credit = (p95.close - p90.close) * (1 - cost_frac); width = p95.strike - p90.strike; risk = width - credit
+            if credit > 0 and risk > 0:
+                loss = max(p95.strike - s1, 0) - max(p90.strike - s1, 0)
+                t = Trade(ticker, d0, ex, (credit - loss) / risk, "vencimento", 1.0, dfn, "trava_alta_put")
+                bps_all.append(t)
+                if i0 >= 5 and s0 / sp[days[i0 - 5]] - 1 <= -0.05:
+                    bps_drop.append(t)
+                if dfn:
+                    bps_bear.append(t)
+    def pack(tr, frac, desc, n=20):
+        v = verdict(tr, min_n=n); v["conta"] = account(tr, frac_fixed=frac); v["descricao"] = desc; return v
+    return {"venda_de_put_mensal": pack(monthly, MAX_POS, "todo mês vende put 5% abaixo; 25% da conta como garantia em caixa (rende CDI)"),
+            "trava_de_alta_com_put_todo_mes": pack(bps_all, RISK, "todo mês: vende put 5% abaixo e compra put 10% abaixo; arrisca 2% da conta"),
+            "trava_de_alta_com_put_apos_queda": pack(bps_drop, RISK, "só depois de queda de 5%+ em 5 pregões; arrisca 2% da conta", n=10),
+            "trava_de_alta_com_put_no_modo_defensivo": pack(bps_bear, RISK, "só com o índice abaixo da MM200; arrisca 2% da conta", n=10)}
 
 
 # --------------------------------------------------------------------- runner
@@ -356,7 +418,7 @@ def run(out: Path = Path("data/cases/queda-10-anos.json"), use_official: bool = 
                  "dias_com_indice_em_baixa_pct": round(100 * sum(bear.values()) / max(len(bear), 1), 1),
                  "comprar_na_queda": {}, "virada_de_regime": {}, "opcoes_estimadas": {}, "opcoes_reais": {}}
     for name, (desc, sig, kw) in DIP.items():
-        tr = [t for tk, bars in data.items() for t in swing(bars, tk, sig, bear, **kw)]
+        tr = [t for tk, bars in data.items() for seg in segments(bars) for t in swing(seg, tk, sig, bear, **kw)]
         rep["comprar_na_queda"][name] = {"descricao": desc, **verdict(tr)}
     if idx:
         rep["virada_de_regime"] = regime_turn(idx, vix, bear)
