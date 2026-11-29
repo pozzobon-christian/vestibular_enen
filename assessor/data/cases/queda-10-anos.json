@@ -7,57 +7,121 @@
     "rsi2_acima_mm200": {
       "descricao": "RSI(2)<10 com a ação acima da MM200; sai quando fecha acima da MM5 (até 10 pregões), stop 3 ATR",
       "10_anos": {
-        "operacoes": 702,
-        "acerto": 0.608,
-        "media_pct": -0.511,
-        "profit_factor": 0.73,
-        "t_stat": -2.11,
+        "operacoes": 632,
+        "acerto": 0.606,
+        "media_pct": -0.224,
+        "mediana_pct": 0.613,
+        "media_sem_5pct_extremos_pct": 0.062,
+        "profit_factor": 0.85,
+        "t_stat": -1.35,
         "anos_lucrativos": "4/10"
       },
       "2016_2022": {
-        "operacoes": 393,
+        "operacoes": 331,
         "acerto": 0.644,
-        "media_pct": -0.688,
-        "profit_factor": 0.71,
-        "t_stat": -1.68,
+        "media_pct": -0.184,
+        "mediana_pct": 0.88,
+        "media_sem_5pct_extremos_pct": 0.175,
+        "profit_factor": 0.9,
+        "t_stat": -0.67,
         "anos_lucrativos": "2/6"
       },
       "2023_hoje": {
-        "operacoes": 309,
-        "acerto": 0.563,
-        "media_pct": -0.287,
-        "profit_factor": 0.77,
-        "t_stat": -1.61,
+        "operacoes": 301,
+        "acerto": 0.565,
+        "media_pct": -0.267,
+        "mediana_pct": 0.4,
+        "media_sem_5pct_extremos_pct": -0.085,
+        "profit_factor": 0.78,
+        "t_stat": -1.54,
         "anos_lucrativos": "2/4"
       },
       "so_com_indice_em_baixa": {
-        "operacoes": 137,
-        "acerto": 0.606,
-        "media_pct": -0.427,
-        "profit_factor": 0.81,
-        "t_stat": -0.75,
-        "anos_lucrativos": "3/8"
+        "operacoes": 117,
+        "acerto": 0.581,
+        "media_pct": -0.573,
+        "mediana_pct": 0.691,
+        "media_sem_5pct_extremos_pct": -0.175,
+        "profit_factor": 0.73,
+        "t_stat": -1.1,
+        "anos_lucrativos": "1/8"
       },
       "conta_2pct_risco": {
-        "operacoes_na_conta": 623,
-        "retorno_total_pct": -36.0,
-        "por_semana_pct": -0.094,
-        "por_mes_pct": -0.41,
-        "pior_queda_da_conta_pct": 37.1
+        "operacoes_na_conta": 569,
+        "retorno_total_pct": -22.0,
+        "por_semana_pct": -0.052,
+        "por_mes_pct": -0.23,
+        "pior_queda_da_conta_pct": 35.3
       },
       "conta_so_em_baixa": {
-        "operacoes_na_conta": 136,
-        "retorno_total_pct": -5.0,
-        "por_semana_pct": -0.012,
-        "por_mes_pct": -0.05,
-        "pior_queda_da_conta_pct": 13.7
+        "operacoes_na_conta": 116,
+        "retorno_total_pct": -9.0,
+        "por_semana_pct": -0.022,
+        "por_mes_pct": -0.09,
+        "pior_queda_da_conta_pct": 13.4
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "RENT3",
+          "dia": "2020-09-22",
+          "pct": 15.85
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2020-07-27",
+          "pct": 11.62
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2021-01-07",
+          "pct": 11.57
+        },
+        {
+          "ativo": "PRIO3",
+          "dia": "2019-01-29",
+          "pct": 7.87
+        },
+        {
+          "ativo": "BBAS3",
+          "dia": "2022-09-28",
+          "pct": 7.73
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "RENT3",
+          "dia": "2020-03-09",
+          "pct": -29.77
+        },
+        {
+          "ativo": "WEGE3",
+          "dia": "2020-03-10",
+          "pct": -21.51
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-10-14",
+          "pct": -20.71
+        },
+        {
+          "ativo": "PETR4",
+          "dia": "2018-05-28",
+          "pct": -19.84
+        },
+        {
+          "ativo": "PETR4",
+          "dia": "2018-05-23",
+          "pct": -17.35
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "100+ operações em 10 anos": true,
         "média > 0 em 2016-2022": false,
         "média > 0 em 2023-hoje (fora da amostra)": false,
         "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+        "conta com 2% de risco termina no lucro": false,
         "lucrativa em 6+ de 10 anos": false,
         "média > 0 com o índice em baixa": false
       }
@@ -65,115 +129,243 @@
     "rsi2_qualquer_regime": {
       "descricao": "RSI(2)<10 sem filtro; mesma saída",
       "10_anos": {
-        "operacoes": 1524,
-        "acerto": 0.615,
-        "media_pct": 0.416,
-        "profit_factor": 1.25,
-        "t_stat": 0.8,
+        "operacoes": 1285,
+        "acerto": 0.611,
+        "media_pct": -0.061,
+        "mediana_pct": 0.697,
+        "media_sem_5pct_extremos_pct": 0.223,
+        "profit_factor": 0.96,
+        "t_stat": -0.47,
         "anos_lucrativos": "6/10"
       },
       "2016_2022": {
-        "operacoes": 874,
-        "acerto": 0.638,
-        "media_pct": -0.059,
-        "profit_factor": 0.97,
-        "t_stat": -0.26,
+        "operacoes": 663,
+        "acerto": 0.635,
+        "media_pct": -0.001,
+        "mediana_pct": 0.958,
+        "media_sem_5pct_extremos_pct": 0.37,
+        "profit_factor": 1.0,
+        "t_stat": -0.01,
         "anos_lucrativos": "3/6"
       },
       "2023_hoje": {
-        "operacoes": 650,
-        "acerto": 0.583,
-        "media_pct": 1.055,
-        "profit_factor": 1.77,
-        "t_stat": 0.9,
+        "operacoes": 622,
+        "acerto": 0.585,
+        "media_pct": -0.125,
+        "mediana_pct": 0.514,
+        "media_sem_5pct_extremos_pct": 0.055,
+        "profit_factor": 0.91,
+        "t_stat": -0.83,
         "anos_lucrativos": "3/4"
       },
       "so_com_indice_em_baixa": {
-        "operacoes": 488,
-        "acerto": 0.621,
-        "media_pct": 0.052,
-        "profit_factor": 1.03,
-        "t_stat": 0.19,
+        "operacoes": 414,
+        "acerto": 0.623,
+        "media_pct": -0.03,
+        "mediana_pct": 0.941,
+        "media_sem_5pct_extremos_pct": 0.332,
+        "profit_factor": 0.98,
+        "t_stat": -0.1,
         "anos_lucrativos": "4/8"
       },
       "conta_2pct_risco": {
-        "operacoes_na_conta": 1074,
-        "retorno_total_pct": 27.1,
-        "por_semana_pct": 0.05,
-        "por_mes_pct": 0.22,
-        "pior_queda_da_conta_pct": 28.5
+        "operacoes_na_conta": 959,
+        "retorno_total_pct": -17.8,
+        "por_semana_pct": -0.041,
+        "por_mes_pct": -0.18,
+        "pior_queda_da_conta_pct": 36.1
       },
       "conta_so_em_baixa": {
-        "operacoes_na_conta": 350,
-        "retorno_total_pct": 4.1,
-        "por_semana_pct": 0.009,
-        "por_mes_pct": 0.04,
+        "operacoes_na_conta": 319,
+        "retorno_total_pct": 1.4,
+        "por_semana_pct": 0.003,
+        "por_mes_pct": 0.01,
         "pior_queda_da_conta_pct": 13.4
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "RENT3",
+          "dia": "2020-03-19",
+          "pct": 25.13
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2025-04-09",
+          "pct": 17.8
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2020-04-02",
+          "pct": 16.81
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2020-09-22",
+          "pct": 15.85
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-03-15",
+          "pct": 15.32
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "RENT3",
+          "dia": "2020-03-09",
+          "pct": -29.77
+        },
+        {
+          "ativo": "SUZB3",
+          "dia": "2020-03-13",
+          "pct": -26.51
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-13",
+          "pct": -23.62
+        },
+        {
+          "ativo": "PETR4",
+          "dia": "2020-03-09",
+          "pct": -23.4
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2023-10-18",
+          "pct": -23.04
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "100+ operações em 10 anos": true,
         "média > 0 em 2016-2022": false,
-        "média > 0 em 2023-hoje (fora da amostra)": true,
-        "profit factor >= 1,2": true,
+        "média > 0 em 2023-hoje (fora da amostra)": false,
+        "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+        "conta com 2% de risco termina no lucro": false,
         "lucrativa em 6+ de 10 anos": true,
-        "média > 0 com o índice em baixa": true
+        "média > 0 com o índice em baixa": false
       }
     },
     "rsi2_abaixo_mm200": {
       "descricao": "RSI(2)<5 com a ação ABAIXO da MM200 (comprar na queda num mercado ruim); saída rápida: MM5 ou 5 pregões",
       "10_anos": {
-        "operacoes": 584,
-        "acerto": 0.587,
-        "media_pct": 1.232,
-        "profit_factor": 1.67,
-        "t_stat": 0.9,
-        "anos_lucrativos": "5/10"
+        "operacoes": 468,
+        "acerto": 0.568,
+        "media_pct": -0.303,
+        "mediana_pct": 0.58,
+        "media_sem_5pct_extremos_pct": -0.079,
+        "profit_factor": 0.84,
+        "t_stat": -1.38,
+        "anos_lucrativos": "3/10"
       },
       "2016_2022": {
-        "operacoes": 332,
-        "acerto": 0.599,
-        "media_pct": -0.0,
-        "profit_factor": 1.0,
-        "t_stat": -0.0,
-        "anos_lucrativos": "3/6"
+        "operacoes": 230,
+        "acerto": 0.57,
+        "media_pct": -0.307,
+        "mediana_pct": 0.956,
+        "media_sem_5pct_extremos_pct": 0.024,
+        "profit_factor": 0.86,
+        "t_stat": -0.83,
+        "anos_lucrativos": "2/6"
       },
       "2023_hoje": {
-        "operacoes": 252,
-        "acerto": 0.571,
-        "media_pct": 2.855,
-        "profit_factor": 2.76,
-        "t_stat": 0.9,
-        "anos_lucrativos": "2/4"
+        "operacoes": 238,
+        "acerto": 0.567,
+        "media_pct": -0.299,
+        "mediana_pct": 0.414,
+        "media_sem_5pct_extremos_pct": -0.203,
+        "profit_factor": 0.81,
+        "t_stat": -1.23,
+        "anos_lucrativos": "1/4"
       },
       "so_com_indice_em_baixa": {
-        "operacoes": 264,
-        "acerto": 0.58,
-        "media_pct": -0.518,
-        "profit_factor": 0.78,
-        "t_stat": -1.37,
-        "anos_lucrativos": "5/8"
+        "operacoes": 225,
+        "acerto": 0.56,
+        "media_pct": -0.76,
+        "mediana_pct": 0.55,
+        "media_sem_5pct_extremos_pct": -0.435,
+        "profit_factor": 0.68,
+        "t_stat": -2.06,
+        "anos_lucrativos": "3/8"
       },
       "conta_2pct_risco": {
-        "operacoes_na_conta": 521,
-        "retorno_total_pct": 124.2,
-        "por_semana_pct": 0.17,
-        "por_mes_pct": 0.74,
-        "pior_queda_da_conta_pct": 17.0
+        "operacoes_na_conta": 430,
+        "retorno_total_pct": -12.2,
+        "por_semana_pct": -0.028,
+        "por_mes_pct": -0.12,
+        "pior_queda_da_conta_pct": 26.9
       },
       "conta_so_em_baixa": {
-        "operacoes_na_conta": 223,
-        "retorno_total_pct": -4.4,
-        "por_semana_pct": -0.01,
-        "por_mes_pct": -0.04,
-        "pior_queda_da_conta_pct": 18.8
+        "operacoes_na_conta": 194,
+        "retorno_total_pct": -16.9,
+        "por_semana_pct": -0.042,
+        "por_mes_pct": -0.18,
+        "pior_queda_da_conta_pct": 22.2
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "BBAS3",
+          "dia": "2020-04-27",
+          "pct": 14.17
+        },
+        {
+          "ativo": "WEGE3",
+          "dia": "2026-10-26",
+          "pct": 11.18
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2025-04-24",
+          "pct": 9.89
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-01-11",
+          "pct": 9.64
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-03-16",
+          "pct": 9.6
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "RENT3",
+          "dia": "2020-03-10",
+          "pct": -26.86
+        },
+        {
+          "ativo": "PETR4",
+          "dia": "2020-03-10",
+          "pct": -26.86
+        },
+        {
+          "ativo": "SUZB3",
+          "dia": "2020-03-13",
+          "pct": -17.7
+        },
+        {
+          "ativo": "B3SA3",
+          "dia": "2020-03-10",
+          "pct": -17.15
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-06-08",
+          "pct": -14.56
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "100+ operações em 10 anos": true,
         "média > 0 em 2016-2022": false,
-        "média > 0 em 2023-hoje (fora da amostra)": true,
-        "profit factor >= 1,2": true,
+        "média > 0 em 2023-hoje (fora da amostra)": false,
+        "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": false,
+        "conta com 2% de risco termina no lucro": false,
         "lucrativa em 6+ de 10 anos": false,
         "média > 0 com o índice em baixa": false
       }
@@ -181,115 +373,243 @@
     "capitulacao_estabilizacao": {
       "descricao": "queda de 12%+ desde a máxima de 20 dias e fechamento acima da máxima de ontem; alvo 2 ATR, stop 1,5 ATR, até 10 pregões",
       "10_anos": {
-        "operacoes": 345,
-        "acerto": 0.443,
-        "media_pct": 15.866,
-        "profit_factor": 4.81,
-        "t_stat": 1.11,
-        "anos_lucrativos": "6/10"
+        "operacoes": 263,
+        "acerto": 0.43,
+        "media_pct": -0.202,
+        "mediana_pct": -2.114,
+        "media_sem_5pct_extremos_pct": -0.379,
+        "profit_factor": 0.94,
+        "t_stat": -0.4,
+        "anos_lucrativos": "5/10"
       },
       "2016_2022": {
-        "operacoes": 223,
-        "acerto": 0.444,
-        "media_pct": 24.422,
-        "profit_factor": 6.21,
-        "t_stat": 1.1,
+        "operacoes": 153,
+        "acerto": 0.431,
+        "media_pct": -0.224,
+        "mediana_pct": -2.322,
+        "media_sem_5pct_extremos_pct": -0.431,
+        "profit_factor": 0.94,
+        "t_stat": -0.31,
         "anos_lucrativos": "3/6"
       },
       "2023_hoje": {
-        "operacoes": 122,
-        "acerto": 0.443,
-        "media_pct": 0.227,
-        "profit_factor": 1.07,
-        "t_stat": 0.29,
-        "anos_lucrativos": "3/4"
+        "operacoes": 110,
+        "acerto": 0.427,
+        "media_pct": -0.171,
+        "mediana_pct": -1.885,
+        "media_sem_5pct_extremos_pct": -0.328,
+        "profit_factor": 0.95,
+        "t_stat": -0.25,
+        "anos_lucrativos": "2/4"
       },
       "so_com_indice_em_baixa": {
-        "operacoes": 168,
-        "acerto": 0.518,
-        "media_pct": 1.157,
-        "profit_factor": 1.32,
-        "t_stat": 1.4,
+        "operacoes": 131,
+        "acerto": 0.489,
+        "media_pct": 0.792,
+        "mediana_pct": -0.476,
+        "media_sem_5pct_extremos_pct": 0.657,
+        "profit_factor": 1.22,
+        "t_stat": 0.97,
         "anos_lucrativos": "4/8"
       },
       "conta_2pct_risco": {
-        "operacoes_na_conta": 300,
-        "retorno_total_pct": -24.2,
-        "por_semana_pct": -0.058,
-        "por_mes_pct": -0.25,
-        "pior_queda_da_conta_pct": 39.7
+        "operacoes_na_conta": 234,
+        "retorno_total_pct": -14.3,
+        "por_semana_pct": -0.032,
+        "por_mes_pct": -0.14,
+        "pior_queda_da_conta_pct": 27.4
       },
       "conta_so_em_baixa": {
-        "operacoes_na_conta": 132,
-        "retorno_total_pct": 15.0,
-        "por_semana_pct": 0.032,
-        "por_mes_pct": 0.14,
-        "pior_queda_da_conta_pct": 22.2
+        "operacoes_na_conta": 110,
+        "retorno_total_pct": 14.5,
+        "por_semana_pct": 0.031,
+        "por_mes_pct": 0.13,
+        "pior_queda_da_conta_pct": 15.6
       },
-      "aprovado": true,
+      "maiores_ganhos": [
+        {
+          "ativo": "PETR4",
+          "dia": "2020-04-01",
+          "pct": 28.33
+        },
+        {
+          "ativo": "WEGE3",
+          "dia": "2020-03-20",
+          "pct": 27.05
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-03-17",
+          "pct": 19.34
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2020-04-07",
+          "pct": 18.41
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2023-10-27",
+          "pct": 17.22
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "RENT3",
+          "dia": "2020-03-16",
+          "pct": -19.8
+        },
+        {
+          "ativo": "BBAS3",
+          "dia": "2020-03-16",
+          "pct": -17.91
+        },
+        {
+          "ativo": "B3SA3",
+          "dia": "2020-03-11",
+          "pct": -17.36
+        },
+        {
+          "ativo": "VALE3",
+          "dia": "2020-03-11",
+          "pct": -16.4
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2022-11-25",
+          "pct": -15.37
+        }
+      ],
+      "aprovado": false,
       "criterios": {
         "100+ operações em 10 anos": true,
-        "média > 0 em 2016-2022": true,
-        "média > 0 em 2023-hoje (fora da amostra)": true,
-        "profit factor >= 1,2": true,
-        "lucrativa em 6+ de 10 anos": true,
+        "média > 0 em 2016-2022": false,
+        "média > 0 em 2023-hoje (fora da amostra)": false,
+        "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": false,
+        "conta com 2% de risco termina no lucro": false,
+        "lucrativa em 6+ de 10 anos": false,
         "média > 0 com o índice em baixa": true
       }
     },
     "regra_do_porteiro": {
       "descricao": "3 fechamentos em queda e depois fechamento acima das 3 máximas anteriores e da MM5; alvo 2 ATR, stop 1 ATR",
       "10_anos": {
-        "operacoes": 95,
-        "acerto": 0.411,
-        "media_pct": -0.206,
-        "profit_factor": 0.92,
-        "t_stat": -0.23,
-        "anos_lucrativos": "2/10"
+        "operacoes": 77,
+        "acerto": 0.455,
+        "media_pct": 0.421,
+        "mediana_pct": -1.473,
+        "media_sem_5pct_extremos_pct": 0.338,
+        "profit_factor": 1.26,
+        "t_stat": 0.86,
+        "anos_lucrativos": "4/10"
       },
       "2016_2022": {
-        "operacoes": 53,
-        "acerto": 0.434,
-        "media_pct": 0.867,
-        "profit_factor": 1.37,
-        "t_stat": 0.72,
-        "anos_lucrativos": "2/6"
+        "operacoes": 38,
+        "acerto": 0.5,
+        "media_pct": 1.209,
+        "mediana_pct": -0.079,
+        "media_sem_5pct_extremos_pct": 1.135,
+        "profit_factor": 1.74,
+        "t_stat": 1.53,
+        "anos_lucrativos": "4/6"
       },
       "2023_hoje": {
-        "operacoes": 42,
-        "acerto": 0.381,
-        "media_pct": -1.56,
-        "profit_factor": 0.48,
-        "t_stat": -1.19,
+        "operacoes": 39,
+        "acerto": 0.41,
+        "media_pct": -0.346,
+        "mediana_pct": -1.613,
+        "media_sem_5pct_extremos_pct": -0.334,
+        "profit_factor": 0.79,
+        "t_stat": -0.62,
         "anos_lucrativos": "0/4"
       },
       "so_com_indice_em_baixa": {
-        "operacoes": 30,
-        "acerto": 0.533,
-        "media_pct": 2.95,
-        "profit_factor": 3.06,
-        "t_stat": 1.88,
-        "anos_lucrativos": "5/8"
+        "operacoes": 25,
+        "acerto": 0.48,
+        "media_pct": 1.085,
+        "mediana_pct": -1.096,
+        "media_sem_5pct_extremos_pct": 0.959,
+        "profit_factor": 1.68,
+        "t_stat": 1.12,
+        "anos_lucrativos": "4/7"
       },
       "conta_2pct_risco": {
-        "operacoes_na_conta": 95,
-        "retorno_total_pct": -9.6,
-        "por_semana_pct": -0.021,
-        "por_mes_pct": -0.09,
-        "pior_queda_da_conta_pct": 20.7
+        "operacoes_na_conta": 77,
+        "retorno_total_pct": 6.8,
+        "por_semana_pct": 0.014,
+        "por_mes_pct": 0.06,
+        "pior_queda_da_conta_pct": 9.4
       },
       "conta_so_em_baixa": {
-        "operacoes_na_conta": 30,
-        "retorno_total_pct": 17.2,
-        "por_semana_pct": 0.037,
-        "por_mes_pct": 0.16,
+        "operacoes_na_conta": 25,
+        "retorno_total_pct": 5.7,
+        "por_semana_pct": 0.016,
+        "por_mes_pct": 0.07,
         "pior_queda_da_conta_pct": 5.3
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "PETR4",
+          "dia": "2020-05-19",
+          "pct": 9.84
+        },
+        {
+          "ativo": "B3SA3",
+          "dia": "2020-03-25",
+          "pct": 9.22
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2018-10-17",
+          "pct": 9.02
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2021-12-03",
+          "pct": 8.0
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2019-04-22",
+          "pct": 7.96
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "MGLU3",
+          "dia": "2025-04-25",
+          "pct": -8.05
+        },
+        {
+          "ativo": "MGLU3",
+          "dia": "2024-01-26",
+          "pct": -6.66
+        },
+        {
+          "ativo": "RENT3",
+          "dia": "2026-05-21",
+          "pct": -4.91
+        },
+        {
+          "ativo": "PETR4",
+          "dia": "2022-06-28",
+          "pct": -4.77
+        },
+        {
+          "ativo": "SUZB3",
+          "dia": "2020-01-23",
+          "pct": -4.49
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "100+ operações em 10 anos": false,
         "média > 0 em 2016-2022": true,
         "média > 0 em 2023-hoje (fora da amostra)": false,
-        "profit factor >= 1,2": false,
+        "profit factor >= 1,2": true,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+        "conta com 2% de risco termina no lucro": true,
         "lucrativa em 6+ de 10 anos": false,
         "média > 0 com o índice em baixa": true
       }
@@ -301,6 +621,8 @@
         "operacoes": 17,
         "acerto": 0.588,
         "media_pct": 0.678,
+        "mediana_pct": 0.143,
+        "media_sem_5pct_extremos_pct": 0.678,
         "profit_factor": 1.37,
         "t_stat": 0.56,
         "anos_lucrativos": "6/8"
@@ -309,6 +631,8 @@
         "operacoes": 14,
         "acerto": 0.5,
         "media_pct": 0.237,
+        "mediana_pct": -1.533,
+        "media_sem_5pct_extremos_pct": 0.237,
         "profit_factor": 1.11,
         "t_stat": 0.17,
         "anos_lucrativos": "3/5"
@@ -317,6 +641,8 @@
         "operacoes": 3,
         "acerto": 1.0,
         "media_pct": 2.737,
+        "mediana_pct": 2.499,
+        "media_sem_5pct_extremos_pct": 2.737,
         "profit_factor": null,
         "t_stat": 1.67,
         "anos_lucrativos": "3/3"
@@ -325,6 +651,8 @@
         "operacoes": 4,
         "acerto": 0.5,
         "media_pct": 0.164,
+        "mediana_pct": -1.066,
+        "media_sem_5pct_extremos_pct": 0.164,
         "profit_factor": 1.07,
         "t_stat": 0.05,
         "anos_lucrativos": "1/3"
@@ -343,12 +671,68 @@
         "por_mes_pct": 0.0,
         "pior_queda_da_conta_pct": 2.4
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-11-09",
+          "pct": 8.79
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2022-07-11",
+          "pct": 7.64
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2019-01-03",
+          "pct": 7.27
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2024-08-09",
+          "pct": 5.68
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-03-02",
+          "pct": 5.59
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2022-11-07",
+          "pct": -5.74
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-02-04",
+          "pct": -4.94
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-12-08",
+          "pct": -4.85
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-06-08",
+          "pct": -4.67
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-07-28",
+          "pct": -3.91
+        }
+      ],
       "aprovado": true,
       "criterios": {
         "8+ operações em 10 anos": true,
         "média > 0 em 2016-2022": true,
         "média > 0 em 2023-hoje (fora da amostra)": true,
         "profit factor >= 1,2": true,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+        "conta com 2% de risco termina no lucro": true,
         "lucrativa em 6+ de 10 anos": true,
         "média > 0 com o índice em baixa": true
       },
@@ -436,6 +820,8 @@
         "operacoes": 8,
         "acerto": 0.5,
         "media_pct": -0.466,
+        "mediana_pct": -0.814,
+        "media_sem_5pct_extremos_pct": -0.466,
         "profit_factor": 0.81,
         "t_stat": -0.25,
         "anos_lucrativos": "1/3"
@@ -444,6 +830,8 @@
         "operacoes": 7,
         "acerto": 0.571,
         "media_pct": -0.085,
+        "mediana_pct": 1.508,
+        "media_sem_5pct_extremos_pct": -0.085,
         "profit_factor": 0.96,
         "t_stat": -0.04,
         "anos_lucrativos": "1/2"
@@ -452,6 +840,8 @@
         "operacoes": 1,
         "acerto": 0.0,
         "media_pct": -3.136,
+        "mediana_pct": -3.136,
+        "media_sem_5pct_extremos_pct": -3.136,
         "profit_factor": 0.0,
         "t_stat": null,
         "anos_lucrativos": "0/1"
@@ -460,6 +850,8 @@
         "operacoes": 8,
         "acerto": 0.5,
         "media_pct": -0.466,
+        "mediana_pct": -0.814,
+        "media_sem_5pct_extremos_pct": -0.466,
         "profit_factor": 0.81,
         "t_stat": -0.25,
         "anos_lucrativos": "1/3"
@@ -478,12 +870,68 @@
         "por_mes_pct": -0.03,
         "pior_queda_da_conta_pct": 2.4
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-05-19",
+          "pct": 8.82
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-12-03",
+          "pct": 3.42
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-16",
+          "pct": 1.65
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-07",
+          "pct": 1.51
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2023-04-12",
+          "pct": -3.14
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-11",
+          "pct": -8.12
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-06-09",
+          "pct": -4.29
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-28",
+          "pct": -3.59
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2023-04-12",
+          "pct": -3.14
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-07",
+          "pct": 1.51
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "8+ operações em 10 anos": true,
         "média > 0 em 2016-2022": false,
         "média > 0 em 2023-hoje (fora da amostra)": false,
         "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": false,
+        "conta com 2% de risco termina no lucro": false,
         "lucrativa em 6+ de 10 anos": false,
         "média > 0 com o índice em baixa": false
       },
@@ -536,6 +984,8 @@
         "operacoes": 6,
         "acerto": 0.667,
         "media_pct": 0.616,
+        "mediana_pct": 1.581,
+        "media_sem_5pct_extremos_pct": 0.616,
         "profit_factor": 1.32,
         "t_stat": 0.26,
         "anos_lucrativos": "2/2"
@@ -544,6 +994,8 @@
         "operacoes": 6,
         "acerto": 0.667,
         "media_pct": 0.616,
+        "mediana_pct": 1.581,
+        "media_sem_5pct_extremos_pct": 0.616,
         "profit_factor": 1.32,
         "t_stat": 0.26,
         "anos_lucrativos": "2/2"
@@ -555,6 +1007,8 @@
         "operacoes": 6,
         "acerto": 0.667,
         "media_pct": 0.616,
+        "mediana_pct": 1.581,
+        "media_sem_5pct_extremos_pct": 0.616,
         "profit_factor": 1.32,
         "t_stat": 0.26,
         "anos_lucrativos": "2/2"
@@ -573,12 +1027,68 @@
         "por_mes_pct": 0.03,
         "pior_queda_da_conta_pct": 2.4
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-05-19",
+          "pct": 8.82
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-12-03",
+          "pct": 3.42
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-16",
+          "pct": 1.65
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-07",
+          "pct": 1.51
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-28",
+          "pct": -3.59
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-11",
+          "pct": -8.12
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-28",
+          "pct": -3.59
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-07",
+          "pct": 1.51
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-16",
+          "pct": 1.65
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-12-03",
+          "pct": 3.42
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "8+ operações em 10 anos": false,
         "média > 0 em 2016-2022": true,
         "média > 0 em 2023-hoje (fora da amostra)": false,
         "profit factor >= 1,2": true,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+        "conta com 2% de risco termina no lucro": true,
         "lucrativa em 6+ de 10 anos": true,
         "média > 0 com o índice em baixa": true
       },
@@ -625,6 +1135,8 @@
         "operacoes": 29,
         "acerto": 0.276,
         "media_pct": -20.898,
+        "mediana_pct": -105.0,
+        "media_sem_5pct_extremos_pct": -28.876,
         "profit_factor": 0.73,
         "t_stat": -0.79,
         "anos_lucrativos": "3/8"
@@ -633,6 +1145,8 @@
         "operacoes": 20,
         "acerto": 0.25,
         "media_pct": -25.61,
+        "mediana_pct": -105.0,
+        "media_sem_5pct_extremos_pct": -36.758,
         "profit_factor": 0.67,
         "t_stat": -0.8,
         "anos_lucrativos": "1/4"
@@ -641,6 +1155,8 @@
         "operacoes": 9,
         "acerto": 0.333,
         "media_pct": -10.428,
+        "mediana_pct": -105.0,
+        "media_sem_5pct_extremos_pct": -10.428,
         "profit_factor": 0.85,
         "t_stat": -0.21,
         "anos_lucrativos": "2/4"
@@ -649,6 +1165,8 @@
         "operacoes": 29,
         "acerto": 0.276,
         "media_pct": -20.898,
+        "mediana_pct": -105.0,
+        "media_sem_5pct_extremos_pct": -28.876,
         "profit_factor": 0.73,
         "t_stat": -0.79,
         "anos_lucrativos": "3/8"
@@ -667,12 +1185,68 @@
         "por_mes_pct": -0.13,
         "pior_queda_da_conta_pct": 15.9
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2023-02-24",
+          "pct": 278.6
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-08-19",
+          "pct": 254.45
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2022-05-25",
+          "pct": 247.64
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-10-20",
+          "pct": 222.38
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2018-05-28",
+          "pct": 209.26
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2018-06-27",
+          "pct": -105.0
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2018-08-27",
+          "pct": -105.0
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2018-09-26",
+          "pct": -105.0
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-04-09",
+          "pct": -105.0
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-05-13",
+          "pct": -105.0
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "30+ operações em 10 anos": false,
         "média > 0 em 2016-2022": false,
         "média > 0 em 2023-hoje (fora da amostra)": false,
         "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": false,
+        "conta com 2% de risco termina no lucro": false,
         "lucrativa em 6+ de 10 anos": false,
         "média > 0 com o índice em baixa": false
       }
@@ -683,6 +1257,8 @@
         "operacoes": 4,
         "acerto": 1.0,
         "media_pct": 1.779,
+        "mediana_pct": 1.816,
+        "media_sem_5pct_extremos_pct": 1.779,
         "profit_factor": null,
         "t_stat": 3.33,
         "anos_lucrativos": "4/4"
@@ -691,6 +1267,8 @@
         "operacoes": 4,
         "acerto": 1.0,
         "media_pct": 1.779,
+        "mediana_pct": 1.816,
+        "media_sem_5pct_extremos_pct": 1.779,
         "profit_factor": null,
         "t_stat": 3.33,
         "anos_lucrativos": "4/4"
@@ -702,6 +1280,8 @@
         "operacoes": 4,
         "acerto": 1.0,
         "media_pct": 1.779,
+        "mediana_pct": 1.816,
+        "media_sem_5pct_extremos_pct": 1.779,
         "profit_factor": null,
         "t_stat": 3.33,
         "anos_lucrativos": "4/4"
@@ -720,12 +1300,58 @@
         "por_mes_pct": 0.0,
         "pior_queda_da_conta_pct": 0.0
       },
+      "maiores_ganhos": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-11",
+          "pct": 3.02
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-09-20",
+          "pct": 2.12
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2022-04-26",
+          "pct": 1.51
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2018-05-28",
+          "pct": 0.47
+        }
+      ],
+      "maiores_perdas": [
+        {
+          "ativo": "BOVA11",
+          "dia": "2018-05-28",
+          "pct": 0.47
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2022-04-26",
+          "pct": 1.51
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2021-09-20",
+          "pct": 2.12
+        },
+        {
+          "ativo": "BOVA11",
+          "dia": "2020-03-11",
+          "pct": 3.02
+        }
+      ],
       "aprovado": false,
       "criterios": {
         "30+ operações em 10 anos": false,
         "média > 0 em 2016-2022": true,
         "média > 0 em 2023-hoje (fora da amostra)": false,
         "profit factor >= 1,2": false,
+        "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+        "conta com 2% de risco termina no lucro": true,
         "lucrativa em 6+ de 10 anos": true,
         "média > 0 com o índice em baixa": true
       }
@@ -740,12 +1366,523 @@
   },
   "opcoes_reais": {
     "PETR4": {
+      "venda_de_put_mensal": {
+        "10_anos": {
+          "operacoes": 140,
+          "acerto": 0.821,
+          "media_pct": 0.404,
+          "mediana_pct": 2.088,
+          "media_sem_5pct_extremos_pct": 1.407,
+          "profit_factor": 1.24,
+          "t_stat": 0.68,
+          "anos_lucrativos": "6/10"
+        },
+        "2016_2022": {
+          "operacoes": 72,
+          "acerto": 0.806,
+          "media_pct": 0.018,
+          "mediana_pct": 2.547,
+          "media_sem_5pct_extremos_pct": 1.293,
+          "profit_factor": 1.01,
+          "t_stat": 0.02,
+          "anos_lucrativos": "2/6"
+        },
+        "2023_hoje": {
+          "operacoes": 68,
+          "acerto": 0.838,
+          "media_pct": 0.814,
+          "mediana_pct": 1.908,
+          "media_sem_5pct_extremos_pct": 1.291,
+          "profit_factor": 1.86,
+          "t_stat": 1.85,
+          "anos_lucrativos": "4/4"
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 32,
+          "acerto": 0.906,
+          "media_pct": 2.124,
+          "mediana_pct": 2.707,
+          "media_sem_5pct_extremos_pct": 2.172,
+          "profit_factor": 3.56,
+          "t_stat": 2.71,
+          "anos_lucrativos": "7/8"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 139,
+          "retorno_total_pct": 1.1,
+          "por_semana_pct": 0.002,
+          "por_mes_pct": 0.01,
+          "pior_queda_da_conta_pct": 1.1
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 32,
+          "retorno_total_pct": 1.4,
+          "por_semana_pct": 0.003,
+          "por_mes_pct": 0.01,
+          "pior_queda_da_conta_pct": 0.3
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "PETR4",
+            "dia": "2020-03-19",
+            "pct": 14.18
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-04-15",
+            "pct": 6.38
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-05-14",
+            "pct": 5.46
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-09-13",
+            "pct": 5.3
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-10-17",
+            "pct": 4.14
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "PETR4",
+            "dia": "2020-02-12",
+            "pct": -52.69
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-05-17",
+            "pct": -38.98
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2026-10-20",
+            "pct": -18.85
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-01-19",
+            "pct": -18.44
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-10-18",
+            "pct": -12.42
+          }
+        ],
+        "aprovado": true,
+        "criterios": {
+          "20+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": true,
+          "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 139,
+          "retorno_total_pct": 12.6,
+          "por_semana_pct": 0.023,
+          "por_mes_pct": 0.1,
+          "pior_queda_da_conta_pct": 13.7
+        },
+        "descricao": "todo mês vende put 5% abaixo; 25% da conta como garantia em caixa (rende CDI)"
+      },
+      "trava_de_alta_com_put_todo_mes": {
+        "10_anos": {
+          "operacoes": 126,
+          "acerto": 0.762,
+          "media_pct": -0.493,
+          "mediana_pct": 15.765,
+          "media_sem_5pct_extremos_pct": 2.073,
+          "profit_factor": 0.97,
+          "t_stat": -0.12,
+          "anos_lucrativos": "6/10"
+        },
+        "2016_2022": {
+          "operacoes": 72,
+          "acerto": 0.764,
+          "media_pct": 1.77,
+          "mediana_pct": 21.556,
+          "media_sem_5pct_extremos_pct": 3.8,
+          "profit_factor": 1.1,
+          "t_stat": 0.31,
+          "anos_lucrativos": "4/6"
+        },
+        "2023_hoje": {
+          "operacoes": 54,
+          "acerto": 0.759,
+          "media_pct": -3.51,
+          "mediana_pct": 11.388,
+          "media_sem_5pct_extremos_pct": -0.98,
+          "profit_factor": 0.76,
+          "t_stat": -0.66,
+          "anos_lucrativos": "2/4"
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 29,
+          "acerto": 0.828,
+          "media_pct": 9.678,
+          "mediana_pct": 20.077,
+          "media_sem_5pct_extremos_pct": 11.574,
+          "profit_factor": 1.83,
+          "t_stat": 1.25,
+          "anos_lucrativos": "6/8"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 126,
+          "retorno_total_pct": -1.7,
+          "por_semana_pct": -0.003,
+          "por_mes_pct": -0.01,
+          "pior_queda_da_conta_pct": 9.4
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 29,
+          "retorno_total_pct": 5.7,
+          "por_semana_pct": 0.013,
+          "por_mes_pct": 0.06,
+          "pior_queda_da_conta_pct": 4.5
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "PETR4",
+            "dia": "2020-03-19",
+            "pct": 68.16
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-04-22",
+            "pct": 56.49
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-09-13",
+            "pct": 51.98
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-10-17",
+            "pct": 42.13
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-05-14",
+            "pct": 41.74
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "PETR4",
+            "dia": "2017-02-15",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-05-17",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2019-07-19",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-02-12",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-09-17",
+            "pct": -100.0
+          }
+        ],
+        "aprovado": false,
+        "criterios": {
+          "20+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": false,
+          "profit factor >= 1,2": false,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": false,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 126,
+          "retorno_total_pct": -1.7,
+          "por_semana_pct": -0.003,
+          "por_mes_pct": -0.01,
+          "pior_queda_da_conta_pct": 9.4
+        },
+        "descricao": "todo mês: vende put 5% abaixo e compra put 10% abaixo; arrisca 2% da conta"
+      },
+      "trava_de_alta_com_put_apos_queda": {
+        "10_anos": {
+          "operacoes": 12,
+          "acerto": 0.75,
+          "media_pct": 4.348,
+          "mediana_pct": 20.627,
+          "media_sem_5pct_extremos_pct": 4.348,
+          "profit_factor": 1.36,
+          "t_stat": 0.4,
+          "anos_lucrativos": "4/5"
+        },
+        "2016_2022": {
+          "operacoes": 12,
+          "acerto": 0.75,
+          "media_pct": 4.348,
+          "mediana_pct": 20.627,
+          "media_sem_5pct_extremos_pct": 4.348,
+          "profit_factor": 1.36,
+          "t_stat": 0.4,
+          "anos_lucrativos": "4/5"
+        },
+        "2023_hoje": {
+          "operacoes": 0
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 3,
+          "acerto": 0.667,
+          "media_pct": 11.942,
+          "mediana_pct": 25.418,
+          "media_sem_5pct_extremos_pct": 11.942,
+          "profit_factor": 2.6,
+          "t_stat": 0.69,
+          "anos_lucrativos": "2/3"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 12,
+          "retorno_total_pct": 1.0,
+          "por_semana_pct": 0.004,
+          "por_mes_pct": 0.02,
+          "pior_queda_da_conta_pct": 2.4
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 3,
+          "retorno_total_pct": 0.7,
+          "por_semana_pct": 0.004,
+          "por_mes_pct": 0.02,
+          "pior_queda_da_conta_pct": 0.4
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "PETR4",
+            "dia": "2018-08-16",
+            "pct": 32.8
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2019-04-17",
+            "pct": 27.44
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-03-16",
+            "pct": 25.42
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2019-05-17",
+            "pct": 22.31
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2017-11-16",
+            "pct": 21.56
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "PETR4",
+            "dia": "2021-01-19",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2017-05-18",
+            "pct": -22.97
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-08-18",
+            "pct": -22.39
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-08-17",
+            "pct": 7.05
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-04-20",
+            "pct": 19.71
+          }
+        ],
+        "aprovado": false,
+        "criterios": {
+          "10+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": false,
+          "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 12,
+          "retorno_total_pct": 1.0,
+          "por_semana_pct": 0.004,
+          "por_mes_pct": 0.02,
+          "pior_queda_da_conta_pct": 2.4
+        },
+        "descricao": "só depois de queda de 5%+ em 5 pregões; arrisca 2% da conta"
+      },
+      "trava_de_alta_com_put_no_modo_defensivo": {
+        "10_anos": {
+          "operacoes": 29,
+          "acerto": 0.828,
+          "media_pct": 9.678,
+          "mediana_pct": 20.077,
+          "media_sem_5pct_extremos_pct": 11.574,
+          "profit_factor": 1.83,
+          "t_stat": 1.25,
+          "anos_lucrativos": "6/8"
+        },
+        "2016_2022": {
+          "operacoes": 21,
+          "acerto": 0.81,
+          "media_pct": 14.23,
+          "mediana_pct": 25.99,
+          "media_sem_5pct_extremos_pct": 17.404,
+          "profit_factor": 2.25,
+          "t_stat": 1.53,
+          "anos_lucrativos": "3/4"
+        },
+        "2023_hoje": {
+          "operacoes": 8,
+          "acerto": 0.875,
+          "media_pct": -2.271,
+          "mediana_pct": 10.565,
+          "media_sem_5pct_extremos_pct": -2.271,
+          "profit_factor": 0.82,
+          "t_stat": -0.16,
+          "anos_lucrativos": "3/4"
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 29,
+          "acerto": 0.828,
+          "media_pct": 9.678,
+          "mediana_pct": 20.077,
+          "media_sem_5pct_extremos_pct": 11.574,
+          "profit_factor": 1.83,
+          "t_stat": 1.25,
+          "anos_lucrativos": "6/8"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 29,
+          "retorno_total_pct": 5.7,
+          "por_semana_pct": 0.013,
+          "por_mes_pct": 0.06,
+          "pior_queda_da_conta_pct": 4.5
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 29,
+          "retorno_total_pct": 5.7,
+          "por_semana_pct": 0.013,
+          "por_mes_pct": 0.06,
+          "pior_queda_da_conta_pct": 4.5
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "PETR4",
+            "dia": "2020-03-19",
+            "pct": 68.16
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-09-13",
+            "pct": 51.98
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-05-14",
+            "pct": 41.74
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-06-14",
+            "pct": 41.11
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-04-15",
+            "pct": 36.24
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "PETR4",
+            "dia": "2022-05-18",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-11-17",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2023-02-14",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-08-18",
+            "pct": -22.39
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-10-19",
+            "pct": -17.05
+          }
+        ],
+        "aprovado": false,
+        "criterios": {
+          "10+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": false,
+          "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 29,
+          "retorno_total_pct": 5.7,
+          "por_semana_pct": 0.013,
+          "por_mes_pct": 0.06,
+          "pior_queda_da_conta_pct": 4.5
+        },
+        "descricao": "só com o índice abaixo da MM200; arrisca 2% da conta"
+      },
       "fonte": "REAL: prêmios de fechamento COTAHIST/B3 (PETR4), 232 vencimentos; custo 5% do prêmio",
       "trava_de_baixa_no_modo_defensivo": {
         "10_anos": {
           "operacoes": 27,
           "acerto": 0.333,
           "media_pct": -19.496,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -25.634,
           "profit_factor": 0.71,
           "t_stat": -0.85,
           "anos_lucrativos": "3/8"
@@ -754,6 +1891,8 @@
           "operacoes": 19,
           "acerto": 0.316,
           "media_pct": -22.435,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -22.435,
           "profit_factor": 0.67,
           "t_stat": -0.82,
           "anos_lucrativos": "2/4"
@@ -762,6 +1901,8 @@
           "operacoes": 8,
           "acerto": 0.375,
           "media_pct": -12.515,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -12.515,
           "profit_factor": 0.8,
           "t_stat": -0.28,
           "anos_lucrativos": "1/4"
@@ -770,6 +1911,8 @@
           "operacoes": 27,
           "acerto": 0.333,
           "media_pct": -19.496,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -25.634,
           "profit_factor": 0.71,
           "t_stat": -0.85,
           "anos_lucrativos": "3/8"
@@ -788,12 +1931,68 @@
           "por_mes_pct": -0.11,
           "pior_queda_da_conta_pct": 11.8
         },
+        "maiores_ganhos": [
+          {
+            "ativo": "PETR4",
+            "dia": "2022-05-18",
+            "pct": 214.47
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2023-04-18",
+            "pct": 169.54
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2023-02-14",
+            "pct": 164.55
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-02-15",
+            "pct": 160.42
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-10-19",
+            "pct": 155.1
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "PETR4",
+            "dia": "2018-06-14",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-08-16",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2018-09-13",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-03-19",
+            "pct": -100.0
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2020-04-15",
+            "pct": -100.0
+          }
+        ],
         "aprovado": false,
         "criterios": {
           "20+ operações em 10 anos": true,
           "média > 0 em 2016-2022": false,
           "média > 0 em 2023-hoje (fora da amostra)": false,
           "profit factor >= 1,2": false,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": false,
+          "conta com 2% de risco termina no lucro": false,
           "lucrativa em 6+ de 10 anos": false,
           "média > 0 com o índice em baixa": false
         }
@@ -803,6 +2002,8 @@
           "operacoes": 14,
           "acerto": 0.929,
           "media_pct": 1.029,
+          "mediana_pct": 2.534,
+          "media_sem_5pct_extremos_pct": 1.029,
           "profit_factor": 1.78,
           "t_stat": 0.68,
           "anos_lucrativos": "6/7"
@@ -811,6 +2012,8 @@
           "operacoes": 12,
           "acerto": 0.917,
           "media_pct": 1.005,
+          "mediana_pct": 2.621,
+          "media_sem_5pct_extremos_pct": 1.005,
           "profit_factor": 1.65,
           "t_stat": 0.56,
           "anos_lucrativos": "4/5"
@@ -819,6 +2022,8 @@
           "operacoes": 2,
           "acerto": 1.0,
           "media_pct": 1.174,
+          "mediana_pct": 1.174,
+          "media_sem_5pct_extremos_pct": 1.174,
           "profit_factor": null,
           "t_stat": 4.05,
           "anos_lucrativos": "2/2"
@@ -827,6 +2032,8 @@
           "operacoes": 4,
           "acerto": 1.0,
           "media_pct": 2.299,
+          "mediana_pct": 2.28,
+          "media_sem_5pct_extremos_pct": 2.299,
           "profit_factor": null,
           "t_stat": 2.61,
           "anos_lucrativos": "4/4"
@@ -845,24 +2052,551 @@
           "por_mes_pct": 0.0,
           "pior_queda_da_conta_pct": 0.0
         },
+        "maiores_ganhos": [
+          {
+            "ativo": "PETR4",
+            "dia": "2018-08-16",
+            "pct": 3.96
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-03-16",
+            "pct": 3.67
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2017-03-16",
+            "pct": 3.65
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2017-05-18",
+            "pct": 3.57
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2022-08-17",
+            "pct": 2.8
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "PETR4",
+            "dia": "2021-01-19",
+            "pct": -18.44
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2021-08-18",
+            "pct": 0.67
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2025-04-07",
+            "pct": 0.88
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2026-06-18",
+            "pct": 1.46
+          },
+          {
+            "ativo": "PETR4",
+            "dia": "2017-11-16",
+            "pct": 2.16
+          }
+        ],
         "aprovado": false,
         "criterios": {
           "20+ operações em 10 anos": false,
           "média > 0 em 2016-2022": true,
           "média > 0 em 2023-hoje (fora da amostra)": true,
           "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
           "lucrativa em 6+ de 10 anos": true,
           "média > 0 com o índice em baixa": true
         }
       }
     },
     "BOVA11": {
+      "venda_de_put_mensal": {
+        "10_anos": {
+          "operacoes": 141,
+          "acerto": 0.936,
+          "media_pct": 0.96,
+          "mediana_pct": 1.41,
+          "media_sem_5pct_extremos_pct": 1.414,
+          "profit_factor": 2.82,
+          "t_stat": 3.06,
+          "anos_lucrativos": "8/10"
+        },
+        "2016_2022": {
+          "operacoes": 70,
+          "acerto": 0.943,
+          "media_pct": 0.993,
+          "mediana_pct": 1.559,
+          "media_sem_5pct_extremos_pct": 1.507,
+          "profit_factor": 2.49,
+          "t_stat": 1.72,
+          "anos_lucrativos": "5/6"
+        },
+        "2023_hoje": {
+          "operacoes": 71,
+          "acerto": 0.93,
+          "media_pct": 0.927,
+          "mediana_pct": 1.386,
+          "media_sem_5pct_extremos_pct": 1.28,
+          "profit_factor": 3.37,
+          "t_stat": 3.62,
+          "anos_lucrativos": "3/4"
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 30,
+          "acerto": 1.0,
+          "media_pct": 2.099,
+          "mediana_pct": 1.69,
+          "media_sem_5pct_extremos_pct": 1.794,
+          "profit_factor": null,
+          "t_stat": 5.55,
+          "anos_lucrativos": "8/8"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 140,
+          "retorno_total_pct": 2.7,
+          "por_semana_pct": 0.005,
+          "por_mes_pct": 0.02,
+          "pior_queda_da_conta_pct": 0.7
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 30,
+          "retorno_total_pct": 1.3,
+          "por_semana_pct": 0.003,
+          "por_mes_pct": 0.01,
+          "pior_queda_da_conta_pct": 0.0
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 12.48
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-04-15",
+            "pct": 3.97
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-05-14",
+            "pct": 3.22
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-09-10",
+            "pct": 2.7
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-06-19",
+            "pct": 2.55
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-02-12",
+            "pct": -34.57
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-10-20",
+            "pct": -12.47
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2018-05-17",
+            "pct": -11.88
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-10-14",
+            "pct": -7.96
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-04-14",
+            "pct": -4.36
+          }
+        ],
+        "aprovado": true,
+        "criterios": {
+          "20+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": true,
+          "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 140,
+          "retorno_total_pct": 39.0,
+          "por_semana_pct": 0.065,
+          "por_mes_pct": 0.28,
+          "pior_queda_da_conta_pct": 8.6
+        },
+        "descricao": "todo mês vende put 5% abaixo; 25% da conta como garantia em caixa (rende CDI)"
+      },
+      "trava_de_alta_com_put_todo_mes": {
+        "10_anos": {
+          "operacoes": 109,
+          "acerto": 0.881,
+          "media_pct": 8.749,
+          "mediana_pct": 6.581,
+          "media_sem_5pct_extremos_pct": 7.165,
+          "profit_factor": 2.78,
+          "t_stat": 1.56,
+          "anos_lucrativos": "9/10"
+        },
+        "2016_2022": {
+          "operacoes": 54,
+          "acerto": 0.87,
+          "media_pct": 19.666,
+          "mediana_pct": 13.475,
+          "media_sem_5pct_extremos_pct": 11.761,
+          "profit_factor": 7.22,
+          "t_stat": 1.85,
+          "anos_lucrativos": "6/6"
+        },
+        "2023_hoje": {
+          "operacoes": 55,
+          "acerto": 0.891,
+          "media_pct": -1.968,
+          "mediana_pct": 4.121,
+          "media_sem_5pct_extremos_pct": 1.101,
+          "profit_factor": 0.7,
+          "t_stat": -0.59,
+          "anos_lucrativos": "3/4"
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 26,
+          "acerto": 0.885,
+          "media_pct": 30.567,
+          "mediana_pct": 10.443,
+          "media_sem_5pct_extremos_pct": 10.41,
+          "profit_factor": 25.78,
+          "t_stat": 1.42,
+          "anos_lucrativos": "8/8"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 109,
+          "retorno_total_pct": 20.2,
+          "por_semana_pct": 0.037,
+          "por_mes_pct": 0.16,
+          "pior_queda_da_conta_pct": 5.5
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 26,
+          "retorno_total_pct": 16.5,
+          "por_semana_pct": 0.036,
+          "por_mes_pct": 0.16,
+          "pior_queda_da_conta_pct": 0.5
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 567.78
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-05-14",
+            "pct": 29.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-04-15",
+            "pct": 27.96
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-06-19",
+            "pct": 23.75
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2019-06-12",
+            "pct": 20.23
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-02-12",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-04-14",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-10-14",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-10-20",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-02-19",
+            "pct": -24.37
+          }
+        ],
+        "aprovado": false,
+        "criterios": {
+          "20+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": false,
+          "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 109,
+          "retorno_total_pct": 20.2,
+          "por_semana_pct": 0.037,
+          "por_mes_pct": 0.16,
+          "pior_queda_da_conta_pct": 5.5
+        },
+        "descricao": "todo mês: vende put 5% abaixo e compra put 10% abaixo; arrisca 2% da conta"
+      },
+      "trava_de_alta_com_put_apos_queda": {
+        "10_anos": {
+          "operacoes": 1,
+          "acerto": 1.0,
+          "media_pct": 567.78,
+          "mediana_pct": 567.78,
+          "media_sem_5pct_extremos_pct": 567.78,
+          "profit_factor": null,
+          "t_stat": null,
+          "anos_lucrativos": "1/1"
+        },
+        "2016_2022": {
+          "operacoes": 1,
+          "acerto": 1.0,
+          "media_pct": 567.78,
+          "mediana_pct": 567.78,
+          "media_sem_5pct_extremos_pct": 567.78,
+          "profit_factor": null,
+          "t_stat": null,
+          "anos_lucrativos": "1/1"
+        },
+        "2023_hoje": {
+          "operacoes": 0
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 1,
+          "acerto": 1.0,
+          "media_pct": 567.78,
+          "mediana_pct": 567.78,
+          "media_sem_5pct_extremos_pct": 567.78,
+          "profit_factor": null,
+          "t_stat": null,
+          "anos_lucrativos": "1/1"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 1,
+          "retorno_total_pct": 11.4,
+          "por_semana_pct": 2.381,
+          "por_mes_pct": 10.72,
+          "pior_queda_da_conta_pct": 0.0
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 1,
+          "retorno_total_pct": 11.4,
+          "por_semana_pct": 2.381,
+          "por_mes_pct": 10.72,
+          "pior_queda_da_conta_pct": 0.0
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 567.78
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 567.78
+          }
+        ],
+        "aprovado": false,
+        "criterios": {
+          "10+ operações em 10 anos": false,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": false,
+          "profit factor >= 1,2": false,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 1,
+          "retorno_total_pct": 11.4,
+          "por_semana_pct": 2.381,
+          "por_mes_pct": 10.72,
+          "pior_queda_da_conta_pct": 0.0
+        },
+        "descricao": "só depois de queda de 5%+ em 5 pregões; arrisca 2% da conta"
+      },
+      "trava_de_alta_com_put_no_modo_defensivo": {
+        "10_anos": {
+          "operacoes": 26,
+          "acerto": 0.885,
+          "media_pct": 30.567,
+          "mediana_pct": 10.443,
+          "media_sem_5pct_extremos_pct": 10.41,
+          "profit_factor": 25.78,
+          "t_stat": 1.42,
+          "anos_lucrativos": "8/8"
+        },
+        "2016_2022": {
+          "operacoes": 18,
+          "acerto": 0.833,
+          "media_pct": 41.642,
+          "mediana_pct": 13.171,
+          "media_sem_5pct_extremos_pct": 41.642,
+          "profit_factor": 24.37,
+          "t_stat": 1.34,
+          "anos_lucrativos": "4/4"
+        },
+        "2023_hoje": {
+          "operacoes": 8,
+          "acerto": 1.0,
+          "media_pct": 5.648,
+          "mediana_pct": 5.483,
+          "media_sem_5pct_extremos_pct": 5.648,
+          "profit_factor": null,
+          "t_stat": 5.83,
+          "anos_lucrativos": "4/4"
+        },
+        "so_com_indice_em_baixa": {
+          "operacoes": 26,
+          "acerto": 0.885,
+          "media_pct": 30.567,
+          "mediana_pct": 10.443,
+          "media_sem_5pct_extremos_pct": 10.41,
+          "profit_factor": 25.78,
+          "t_stat": 1.42,
+          "anos_lucrativos": "8/8"
+        },
+        "conta_2pct_risco": {
+          "operacoes_na_conta": 26,
+          "retorno_total_pct": 16.5,
+          "por_semana_pct": 0.036,
+          "por_mes_pct": 0.16,
+          "pior_queda_da_conta_pct": 0.5
+        },
+        "conta_so_em_baixa": {
+          "operacoes_na_conta": 26,
+          "retorno_total_pct": 16.5,
+          "por_semana_pct": 0.036,
+          "por_mes_pct": 0.16,
+          "pior_queda_da_conta_pct": 0.5
+        },
+        "maiores_ganhos": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 567.78
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-05-14",
+            "pct": 29.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-04-15",
+            "pct": 27.96
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-06-19",
+            "pct": 23.75
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2021-11-18",
+            "pct": 17.4
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2021-10-19",
+            "pct": -22.88
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2022-05-18",
+            "pct": -4.76
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2022-06-15",
+            "pct": -4.43
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2022-11-17",
+            "pct": 2.62
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2024-11-21",
+            "pct": 2.77
+          }
+        ],
+        "aprovado": true,
+        "criterios": {
+          "10+ operações em 10 anos": true,
+          "média > 0 em 2016-2022": true,
+          "média > 0 em 2023-hoje (fora da amostra)": true,
+          "profit factor >= 1,2": true,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
+          "lucrativa em 6+ de 10 anos": true,
+          "média > 0 com o índice em baixa": true
+        },
+        "conta": {
+          "operacoes_na_conta": 26,
+          "retorno_total_pct": 16.5,
+          "por_semana_pct": 0.036,
+          "por_mes_pct": 0.16,
+          "pior_queda_da_conta_pct": 0.5
+        },
+        "descricao": "só com o índice abaixo da MM200; arrisca 2% da conta"
+      },
       "fonte": "REAL: prêmios de fechamento COTAHIST/B3 (BOVA11), 232 vencimentos; custo 5% do prêmio",
       "trava_de_baixa_no_modo_defensivo": {
         "10_anos": {
           "operacoes": 28,
           "acerto": 0.321,
           "media_pct": -0.843,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -7.524,
           "profit_factor": 0.99,
           "t_stat": -0.03,
           "anos_lucrativos": "4/8"
@@ -871,6 +2605,8 @@
           "operacoes": 20,
           "acerto": 0.3,
           "media_pct": -7.475,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -17.545,
           "profit_factor": 0.89,
           "t_stat": -0.23,
           "anos_lucrativos": "2/4"
@@ -879,6 +2615,8 @@
           "operacoes": 8,
           "acerto": 0.375,
           "media_pct": 15.737,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": 15.737,
           "profit_factor": 1.25,
           "t_stat": 0.26,
           "anos_lucrativos": "2/4"
@@ -887,6 +2625,8 @@
           "operacoes": 28,
           "acerto": 0.321,
           "media_pct": -0.843,
+          "mediana_pct": -100.0,
+          "media_sem_5pct_extremos_pct": -7.524,
           "profit_factor": 0.99,
           "t_stat": -0.03,
           "anos_lucrativos": "4/8"
@@ -905,12 +2645,68 @@
           "por_mes_pct": -0.02,
           "pior_queda_da_conta_pct": 13.0
         },
+        "maiores_ganhos": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2023-02-14",
+            "pct": 272.02
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2022-06-15",
+            "pct": 266.3
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2024-11-21",
+            "pct": 265.45
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2022-05-18",
+            "pct": 252.73
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2021-10-19",
+            "pct": 215.71
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2018-06-14",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2018-08-16",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2018-09-13",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-04-15",
+            "pct": -100.0
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-05-14",
+            "pct": -100.0
+          }
+        ],
         "aprovado": false,
         "criterios": {
           "20+ operações em 10 anos": true,
           "média > 0 em 2016-2022": false,
           "média > 0 em 2023-hoje (fora da amostra)": true,
           "profit factor >= 1,2": false,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": false,
+          "conta com 2% de risco termina no lucro": false,
           "lucrativa em 6+ de 10 anos": false,
           "média > 0 com o índice em baixa": false
         }
@@ -920,6 +2716,8 @@
           "operacoes": 2,
           "acerto": 1.0,
           "media_pct": 7.148,
+          "mediana_pct": 7.148,
+          "media_sem_5pct_extremos_pct": 7.148,
           "profit_factor": null,
           "t_stat": 1.34,
           "anos_lucrativos": "2/2"
@@ -928,6 +2726,8 @@
           "operacoes": 1,
           "acerto": 1.0,
           "media_pct": 12.48,
+          "mediana_pct": 12.48,
+          "media_sem_5pct_extremos_pct": 12.48,
           "profit_factor": null,
           "t_stat": null,
           "anos_lucrativos": "1/1"
@@ -936,6 +2736,8 @@
           "operacoes": 1,
           "acerto": 1.0,
           "media_pct": 1.817,
+          "mediana_pct": 1.817,
+          "media_sem_5pct_extremos_pct": 1.817,
           "profit_factor": null,
           "t_stat": null,
           "anos_lucrativos": "1/1"
@@ -944,6 +2746,8 @@
           "operacoes": 2,
           "acerto": 1.0,
           "media_pct": 7.148,
+          "mediana_pct": 7.148,
+          "media_sem_5pct_extremos_pct": 7.148,
           "profit_factor": null,
           "t_stat": 1.34,
           "anos_lucrativos": "2/2"
@@ -962,12 +2766,38 @@
           "por_mes_pct": 0.0,
           "pior_queda_da_conta_pct": 0.0
         },
+        "maiores_ganhos": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 12.48
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-08-12",
+            "pct": 1.82
+          }
+        ],
+        "maiores_perdas": [
+          {
+            "ativo": "BOVA11",
+            "dia": "2026-08-12",
+            "pct": 1.82
+          },
+          {
+            "ativo": "BOVA11",
+            "dia": "2020-03-19",
+            "pct": 12.48
+          }
+        ],
         "aprovado": false,
         "criterios": {
           "20+ operações em 10 anos": false,
           "média > 0 em 2016-2022": true,
           "média > 0 em 2023-hoje (fora da amostra)": true,
           "profit factor >= 1,2": false,
+          "média sem extremos > 0 (não depende de 1 ou 2 operações)": true,
+          "conta com 2% de risco termina no lucro": true,
           "lucrativa em 6+ de 10 anos": true,
           "média > 0 com o índice em baixa": true
         }
