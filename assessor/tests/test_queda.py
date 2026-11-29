@@ -54,3 +54,14 @@ def test_segments_cut_on_split_jump():
     bars = [Bar(f"d{i:04d}", 100, 101, 99, 100, 1.0) for i in range(300)] + [Bar(f"e{i:04d}", 50, 51, 49, 50, 1.0) for i in range(300)]
     segs = queda.segments(bars)
     assert len(segs) == 2 and len(segs[0]) == 300 and len(segs[1]) == 300
+
+
+def test_vix_turn_signal_fires_and_not():
+    from advisor.orchestrator import vix_turn_signal
+    days = [f"d{i:02d}" for i in range(30)]
+    bova = [(d, 0, 100 + i * 0.1) for i, d in enumerate(days)]
+    vix = [20.0] * 22 + [32, 30, 28, 27, 26, 26, 25.5, 24]
+    s = vix_turn_signal(vix, days, bova)
+    assert s["posicao"] == "SINAL DE COMPRA" and s["disparou_em"] == "d29" and s["stop"] < s["preco_ref"]
+    calm = [18.0] * 30
+    assert vix_turn_signal(calm, days, bova)["posicao"] == "sem sinal"

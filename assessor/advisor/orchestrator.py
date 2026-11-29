@@ -56,6 +56,26 @@ def _closes(db, t):
     return db.conn.execute("SELECT day, open, close FROM prices WHERE ticker=? ORDER BY day", (t,)).fetchall()
 
 
+def vix_turn_signal(vix: list[float], days: list[str], bova: list, window: int = 3) -> dict:
+    """Virada de regime aprovada no laboratório de 10 anos (advisor.queda): o VIX passou de 30
+    nos 20 pregões anteriores e fecha abaixo de 25 -> comprar BOVA11 na abertura seguinte,
+    segurar 20 pregões, stop 2 ATR. A janela fica ativa por 3 pregões após o sinal."""
+    fired = None
+    for i in range(max(21, len(vix) - window), len(vix)):
+        prev = vix[max(0, i - 20):i]
+        if prev and max(prev) >= 30 and vix[i] < 25 <= vix[i - 1]:
+            fired = i
+    c = [x[2] for x in bova]
+    tr = [abs(c[k] - c[k - 1]) for k in range(len(c) - 14, len(c))]
+    atr_ = sum(tr) / len(tr) if tr else 0
+    base = {"vix": round(vix[-1], 2), "pico_20d": round(max(vix[-21:-1]), 2), "regra": "VIX > 30 nos últimos 20 pregões e fecha abaixo de 25: compra BOVA11, segura 20 pregões, stop 2 ATR (10 anos: 17 casos, 59% de acerto, média +0,7%)"}
+    if fired is None:
+        return {**base, "posicao": "sem sinal"}
+    px = c[-1]
+    return {**base, "posicao": "SINAL DE COMPRA", "disparou_em": days[fired], "preco_ref": round(px, 2),
+            "stop": round(px - 2 * atr_, 2), "risco_por_cota": round(2 * atr_, 2), "segurar_ate": "20 pregões"}
+
+
 def current_signals(db, cdi: dict[str, float] | None = None) -> dict:
     """Sinal de HOJE de cada estratégia, com os mesmos parâmetros do backtest."""
     out = {}
@@ -71,6 +91,9 @@ def current_signals(db, cdi: dict[str, float] | None = None) -> dict:
         rf = math.prod(1 + cdi.get(d, 0.0) for d, _, _ in bova[-210:]) - 1
         out["bova11_momentum_vs_cdi"] = {"posicao": "BOVA11" if r > rf else "CDI", "retorno_10m": round(r, 4), "cdi_10m": round(rf, 4),
                                          "rebalanceia": "1º pregão do mês"}
+    vix = _closes(db, "^VIX")
+    if len(vix) >= 25 and len(bova) >= 20:
+        out["bova11_virada_vix"] = vix_turn_signal([v[2] for v in vix], [d for d, _, _ in vix], bova)
     approved = Path("data/cases/estrategias-10-anos.json")
     if approved.exists():
         rep = json.loads(approved.read_text(encoding="utf-8"))
