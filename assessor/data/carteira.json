@@ -55,11 +55,11 @@
           "tendencia": "neutro",
           "analogos": "a_favor",
           "balanco": "a_favor",
-          "noticias": null,
+          "noticias": "neutro",
           "intradia": "neutro"
         },
         "tendencia": "lateral 45",
-        "ultimo": 62.9
+        "ultimo": 63.05
       },
       "status": "validade encerrada em 27/11 (ordem do dia); não renovar para segunda: porteiro reprovou no fechamento e OPEP+ na segunda"
     },
@@ -96,7 +96,9 @@
       "condicao": "volta a ser ordem quando: regressão de 60 dias deixar de ser negativa (t-stat > -1) OU estabilização (fechamento acima da máxima de 3 dias e da média de 5) E 2 camadas a favor",
       "porteiro": {
         "aprovada": false,
-        "motivos": [],
+        "motivos": [
+          "análogos com n=7 < 8: não contam como evidência"
+        ],
         "bloqueios": [
           "votação insuficiente: 0 a favor, 0 contra (precisa 2+ a favor e 0 contra)"
         ],
@@ -104,13 +106,13 @@
         "stop_estrutural": 48.57,
         "votos": {
           "tendencia": "neutro",
-          "analogos": "neutro",
+          "analogos": "contra",
           "balanco": "neutro",
           "noticias": null,
           "intradia": "neutro"
         },
-        "tendencia": "baixa 35",
-        "ultimo": 50.15
+        "tendencia": "baixa 25",
+        "ultimo": 50.43
       }
     },
     {
@@ -151,19 +153,19 @@
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 59032.2386,
+        "stop_estrutural": 58625.2558,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 59962.5388
+        "ultimo": 59551.7276
       }
     },
     {
@@ -202,16 +204,16 @@
           "votação insuficiente: 2 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 40.1879,
+        "stop_estrutural": 40.2179,
         "votos": {
           "tendencia": "contra",
           "analogos": "a_favor",
           "balanco": "a_favor",
-          "noticias": null,
+          "noticias": "neutro",
           "intradia": "neutro"
         },
         "tendencia": "baixa 85",
-        "ultimo": 41.8
+        "ultimo": 41.83
       }
     },
     {
@@ -258,7 +260,7 @@
           "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.98
+        "ultimo": 8.96
       }
     },
     {
@@ -289,19 +291,19 @@
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 59032.2386,
+        "stop_estrutural": 58625.2558,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 59962.5388
+        "ultimo": 59551.7276
       },
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)"
     }
