@@ -28,3 +28,10 @@ Preços diários do monitor.db; stop na mínima do dia, alvo na máxima; Foxbit 
 - O porteiro evitou ~R$ 14,50 de perdas (B − A), mas ficou de fora da alta de 26/11 (BOVA11 +6,4% na semana).
 - Todas as ordens eram compras num mercado em queda; os stops funcionaram (perda máxima por operação ≤ R$ 7).
 - Amostra de 2,4 semanas: não serve para concluir nada sobre o modelo; serve para calibrar.
+
+## Atualização em 02/12 (fechamento de 01/12; 14 pregões ≈ 2,8 semanas)
+- A) com porteiro: −R$ 6,10 (semana 1) + PRIO3 27/11 2 ações 62,60 → 63,80 = +R$ 2,40; ordem de 01/12 não executaria (mínima 63,56 > limite 63,30).
+  Total −R$ 3,70 (−0,74%) ≈ −0,26%/semana ≈ −1,1%/mês.
+- B) tudo sem porteiro: −R$ 19,27 (−3,85%) ≈ −1,4%/semana ≈ −5,9%/mês (WEGE3 −2,70 aberta; BTC −6,98 e −4,59; PETR4 −1,46; MXRF11 −5,94; PRIO3 +2,40).
+- BOVA11 comprar e segurar desde 11/11: +2,0% (≈ +0,7%/semana). CDI ≈ +0,7%.
+- Alerta sobre venda de put: BOVA11 caiu de 205 (20/10) para 163,6 (19/11). Uma venda de put mensal 5% abaixo aberta em 22/10 teria perdido ≈ 13-15% da garantia; é o "perde grande de vez em quando" da estratégia. A trava de alta (risco limitado) não teria entrado em outubro (índice acima da MM200).
