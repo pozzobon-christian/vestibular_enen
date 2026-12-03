@@ -1,22 +1,5 @@
 [
   {
-    "data": "2026-12-02",
-    "hora_brt": "12:30",
-    "evento": "Estoques de petróleo dos EUA (EIA)",
-    "fonte": "EIA",
-    "categoria": "commodities",
-    "ativos": [
-      "PETR4",
-      "PRIO3",
-      "CL=F",
-      "BZ=F"
-    ],
-    "impacto": "medio",
-    "o_que_esperar": "Queda de estoque acima do esperado = petróleo sobe.",
-    "preparacao": "Evitar abrir petróleo 30 min antes.",
-    "confirmar": false
-  },
-  {
     "data": "2026-12-03",
     "hora_brt": "10:30",
     "evento": "Pedidos de seguro-desemprego dos EUA",
@@ -451,6 +434,21 @@
     "impacto": "medio",
     "o_que_esperar": "Queda de estoque acima do esperado = petróleo sobe.",
     "preparacao": "Evitar abrir petróleo 30 min antes.",
+    "confirmar": false
+  },
+  {
+    "data": "2027-01-07",
+    "hora_brt": "10:30",
+    "evento": "Pedidos de seguro-desemprego dos EUA",
+    "fonte": "Dept. of Labor",
+    "categoria": "macro_us",
+    "ativos": [
+      "SPY",
+      "QQQ"
+    ],
+    "impacto": "baixo",
+    "o_que_esperar": "Surpresas grandes mexem com Treasury e dólar.",
+    "preparacao": "Só observar.",
     "confirmar": false
   }
 ]
