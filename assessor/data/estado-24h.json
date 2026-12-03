@@ -1,14 +1,17 @@
 {
-  "gerado_em": "2026-12-03T08:59:08.872663+00:00",
+  "gerado_em": "2026-12-03T20:51:03.676415+00:00",
   "sessoes": {
-    "agora_brasilia": "2026-12-03 05:59",
+    "agora_brasilia": "2026-12-03 17:51",
     "cripto": true,
-    "b3_aberta": false,
-    "eua_abertos": false,
+    "b3_aberta": true,
+    "eua_abertos": true,
     "fim_de_semana": false
   },
   "tarefas_agora": [
-    "cripto"
+    "cripto",
+    "b3_intradia",
+    "efeito_noite",
+    "eua"
   ],
   "plano_24h": [
     {
@@ -65,12 +68,12 @@
     },
     "bova11_momentum_vs_cdi": {
       "posicao": "CDI",
-      "retorno_10m": -0.0607,
-      "cdi_10m": 0.1115,
+      "retorno_10m": -0.0646,
+      "cdi_10m": 0.1109,
       "rebalanceia": "1º pregão do mês"
     },
     "bova11_virada_vix": {
-      "vix": 18.94,
+      "vix": 18.73,
       "pico_20d": 35.89,
       "regra": "VIX > 30 nos últimos 20 pregões e fecha abaixo de 25: compra BOVA11, segura 20 pregões, stop 2 ATR (10 anos: 17 casos, 59% de acerto, média +0,7%)",
       "posicao": "sem sinal"
