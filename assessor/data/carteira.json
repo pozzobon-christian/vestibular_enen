@@ -45,19 +45,20 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "regime defensivo: compra só com tendência própria de alta ou estabilização"
+          "regime defensivo: compra só com tendência própria de alta ou estabilização",
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 59.4914,
+        "stop_estrutural": 58.3671,
         "votos": {
           "tendencia": "neutro",
           "analogos": "neutro",
           "balanco": "a_favor",
-          "noticias": null,
-          "intradia": "a_favor"
+          "noticias": "neutro",
+          "intradia": "contra"
         },
         "tendencia": "lateral 40",
-        "ultimo": 61.53
+        "ultimo": 60.45
       },
       "status": "não executou em 01/12 (mínima do dia R$ 63,56 acima do limite R$ 63,30); não renovada: regime voltou a defensivo e porteiro reprovou no fechamento"
     },
@@ -97,19 +98,19 @@
         "motivos": [],
         "bloqueios": [
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 0 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 47.48,
+        "stop_estrutural": 48.15,
         "votos": {
           "tendencia": "neutro",
-          "analogos": "neutro",
+          "analogos": "contra",
           "balanco": "neutro",
           "noticias": null,
           "intradia": "a_favor"
         },
-        "tendencia": "baixa 35",
-        "ultimo": 48.95
+        "tendencia": "baixa 20",
+        "ultimo": 49.76
       }
     },
     {
@@ -200,19 +201,19 @@
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 2 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 3 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 39.9379,
+        "stop_estrutural": 40.315,
         "votos": {
           "tendencia": "contra",
           "analogos": "a_favor",
           "balanco": "a_favor",
-          "noticias": null,
-          "intradia": "neutro"
+          "noticias": "neutro",
+          "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 41.39
+        "ultimo": 41.76
       }
     },
     {
@@ -244,23 +245,25 @@
       "prazo_esperado": "4 a 10 semanas para R$ 9,50; rendimento mensal começa no mês seguinte à compra",
       "porteiro": {
         "aprovada": false,
-        "motivos": [],
+        "motivos": [
+          "análogos com n=7 < 8: não contam como evidência"
+        ],
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 8.6286,
+        "stop_estrutural": 8.6207,
         "votos": {
           "tendencia": "contra",
-          "analogos": "neutro",
+          "analogos": "contra",
           "balanco": null,
           "noticias": null,
-          "intradia": "neutro"
+          "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.8
+        "ultimo": 8.79
       }
     },
     {

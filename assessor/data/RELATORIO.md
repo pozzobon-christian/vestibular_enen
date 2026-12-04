@@ -1,10 +1,10 @@
 # Monitor de influenciadores
 
-Atualizado em 2026-12-04 08:59 UTC
+Atualizado em 2026-12-04 20:51 UTC
 
 | Posts | Autores | Campanhas | Sinais | Preços |
 |---|---|---|---|---|
-| 5951 | 2167 | 312 | 7274 | 20750 |
+| 6075 | 2222 | 319 | 7593 | 20777 |
 
 ## Campanhas nos últimos 30 dias
 
@@ -54,13 +54,13 @@ Atualizado em 2026-12-04 08:59 UTC
 | MU | compra | 3 | stocktwits:maribor | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
 | QQQ | compra | 4 | stocktwits:maribor | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.50 |
 | SNDK | compra | 3 | stocktwits:maribor | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
-| SPCX | venda | 3 | stocktwits:feedmaster | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.50 |
+| SPCX | venda | 3 | stocktwits:feedmaster | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
 | AAPL | venda | 25 | stocktwits:mdominion | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.60 |
 | AAPL | compra | 13 | stocktwits:tesla5000 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 | NVDA | compra | 21 | stocktwits:beaniebaby | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.25 |
 | TSLA | compra | 16 | stocktwits:nuclear_elvis | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
 | SPCX | compra | 6 | stocktwits:nuclear_elvis | ignorar | observar; sem ordem | 0.40 |
-| TSLA | venda | 5 | stocktwits:flywithfitz81 | ignorar | observar; sem ordem | 0.40 |
+| TSLA | venda | 5 | stocktwits:flywithfitz81 | ignorar | observar; sem ordem | 0.30 |
 | BTC | compra | 17 | stocktwits:natoshisakomato | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
 | BTC | venda | 12 | stocktwits:jutski_bipolar | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
 | NVDA | venda | 13 | stocktwits:tombell2023 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
@@ -82,14 +82,14 @@ Atualizado em 2026-12-04 08:59 UTC
 | SPCX | compra | 4 | stocktwits:nzbro | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
 | SPY | compra | 9 | stocktwits:bitcoin20k | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.15 |
 | QQQ | compra | 7 | stocktwits:bitcoin20k | ignorar | observar; sem ordem | 0.30 |
-| TSLA | venda | 13 | stocktwits:themadogtrader | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
+| TSLA | venda | 13 | stocktwits:themadogtrader | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 | NVDA | venda | 19 | stocktwits:themadogtrader | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
 | BTC | compra | 21 | stocktwits:jaredsotken | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
 | BTC | venda | 13 | stocktwits:tbh2013 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 | MSTR | compra | 5 | stocktwits:web30 | ignorar | observar; sem ordem | 0.10 |
-| SPY | venda | 10 | stocktwits:scisector9 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
+| SPY | venda | 10 | stocktwits:scisector9 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
 | QQQ | venda | 7 | stocktwits:scisector9 | ignorar | observar; sem ordem | 0.40 |
-| SPCX | venda | 3 | stocktwits:scisector9 | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.50 |
+| SPCX | venda | 3 | stocktwits:scisector9 | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
 | SNDK | venda | 3 | stocktwits:wallstreetbman | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
 | MU | venda | 5 | stocktwits:starrbarr | ignorar | observar; sem ordem | 0.30 |
 | MU | compra | 3 | stocktwits:need_more_memory | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
@@ -212,19 +212,19 @@ Atualizado em 2026-12-04 08:59 UTC
 | BTC | venda | 9 | stocktwits:viratkohli | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
 | NVDA | venda | 15 | stocktwits:getmoney305 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 | BTC | compra | 16 | stocktwits:weili5454 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
-| QQQ | venda | 4 | stocktwits:activetrader777 | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.35 |
+| QQQ | venda | 4 | stocktwits:activetrader777 | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.25 |
 | SPCX | compra | 8 | stocktwits:lvup | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.15 |
 | ANT | compra | 4 | stocktwits:lvup | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
 | AAPL | venda | 7 | stocktwits:grindtime | ignorar | observar; sem ordem | 0.30 |
 | AAPL | compra | 13 | stocktwits:squawkalley | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
 | TSLA | compra | 18 | stocktwits:openclassaction2 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.20 |
 | TSLA | venda | 7 | stocktwits:ospreyeye | ignorar | observar; sem ordem | 0.40 |
-| SPY | venda | 6 | stocktwits:ospreyeye | ignorar | observar; sem ordem | 0.45 |
+| SPY | venda | 6 | stocktwits:ospreyeye | ignorar | observar; sem ordem | 0.35 |
 | SPCX | venda | 3 | stocktwits:ospreyeye | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
 | NVDA | compra | 26 | stocktwits:natoshisakomato | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.25 |
 | QQQ | compra | 8 | stocktwits:natoshisakomato | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
 | BTC | venda | 3 | stocktwits:elliottwave_trading | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
-| NVDA | venda | 10 | stocktwits:flywithfitz81 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
+| NVDA | venda | 10 | stocktwits:flywithfitz81 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
 | ETH | compra | 4 | stocktwits:jessiemad | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.10 |
 | XRP | compra | 3 | stocktwits:jessiemad | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
 | SOL | compra | 3 | stocktwits:jessiemad | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.15 |
@@ -250,15 +250,15 @@ Atualizado em 2026-12-04 08:59 UTC
 | BTC | compra | 5 | stocktwits:royaldiamondworldwide | ignorar | observar; sem ordem | 0.10 |
 | BTC | venda | 6 | stocktwits:crispdry | ignorar | observar; sem ordem | 0.50 |
 | AAPL | venda | 18 | stocktwits:beamen216 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
-| TSLA | venda | 10 | stocktwits:rk39842 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
-| QQQ | venda | 5 | stocktwits:rk39842 | ignorar | observar; sem ordem | 0.40 |
+| TSLA | venda | 10 | stocktwits:rk39842 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
+| QQQ | venda | 5 | stocktwits:rk39842 | ignorar | observar; sem ordem | 0.30 |
 | NVDA | venda | 8 | stocktwits:rk39842 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
 | SPY | compra | 5 | stocktwits:glps4life | ignorar | observar; sem ordem | 0.15 |
 | AAPL | compra | 13 | stocktwits:jujets | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 | TSLA | compra | 18 | stocktwits:toxicflow | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 | NVDA | compra | 29 | stocktwits:pureland | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.25 |
 | BTC | compra | 20 | stocktwits:trustbutverifii | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
-| SPY | venda | 6 | stocktwits:frankiesmilez | ignorar | observar; sem ordem | 0.40 |
+| SPY | venda | 6 | stocktwits:frankiesmilez | ignorar | observar; sem ordem | 0.30 |
 | BTC | venda | 15 | stocktwits:frankiesmilez | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.25 |
 | QQQ | compra | 3 | stocktwits:hendersanalytics | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.15 |
 | DJT | compra | 3 | stocktwits:zenagain | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.10 |
@@ -313,75 +313,83 @@ Atualizado em 2026-12-04 08:59 UTC
 | BTC | venda | 29 | stocktwits:iskie | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.60 |
 | BTC | compra | 20 | youtube:economistasincero | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
 | SPY | compra | 8 | stocktwits:kansascash | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.10 |
-| SPY | venda | 7 | stocktwits:frankiesmilez | ignorar | observar; sem ordem | 0.40 |
-| QQQ | venda | 4 | stocktwits:frankiesmilez | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.50 |
+| SPY | venda | 8 | stocktwits:frankiesmilez | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
+| QQQ | venda | 4 | stocktwits:frankiesmilez | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
 | AMD | compra | 3 | stocktwits:chase10xx | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
 | QQQ | compra | 5 | stocktwits:alphabull_10m | ignorar | observar; sem ordem | 0.25 |
-| AAPL | venda | 4 | stocktwits:clear123 | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
-| TSLA | venda | 5 | stocktwits:cptichimoku | ignorar | observar; sem ordem | 0.40 |
-| TSLA | compra | 13 | stocktwits:52evergreen | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.40 |
-| NVDA | compra | 5 | stocktwits:bullishaaff | ignorar | observar; sem ordem | 0.40 |
-| NVDA | venda | 8 | stocktwits:alexx013 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
+| DJT | venda | 3 | stocktwits:thecomedian1111 | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
+| MSTR | compra | 3 | stocktwits:naif210 | inicio | entrar a favor (compra) com tamanho pelo RiskBudget | 0.40 |
+| AAPL | venda | 10 | stocktwits:clear123 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
+| AAPL | compra | 8 | stocktwits:americanninja | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.50 |
+| TSLA | venda | 12 | stocktwits:cptichimoku | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
+| TSLA | compra | 19 | stocktwits:52evergreen | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.25 |
+| NVDA | compra | 16 | stocktwits:bullishaaff | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.25 |
+| NVDA | venda | 14 | stocktwits:alexx013 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
+| SPCX | venda | 3 | stocktwits:flywithfitz81 | inicio | entrar a favor (venda) com tamanho pelo RiskBudget | 0.40 |
+| BTC | venda | 11 | stocktwits:likeitshort | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
+| SPY | compra | 3 | stocktwits:nelsonwaters0110 | inicio | scalp a favor com alvo curto e stop curto, ou ignorar | 0.15 |
+| BTC | compra | 14 | stocktwits:scalpboy7587 | lotada | não entrar; se posicionado, realizar 50% e subir o stop para o custo | 0.30 |
 
 ## Grupos descobertos (postam juntos em 2+ campanhas)
 
-- stocktwits:15fingers, stocktwits:2026bear, stocktwits:212broke, stocktwits:_thumper_, stocktwits:aa906814, stocktwits:abbeykhan, stocktwits:abour, stocktwits:activetrader777, stocktwits:afonsoev_, stocktwits:ai_bubble_, stocktwits:albertaft, stocktwits:aldogg, stocktwits:alphabull_10m, stocktwits:alphatrader30000, stocktwits:altev, stocktwits:amberajax2point0, stocktwits:amishboy, stocktwits:analystnick, stocktwits:analystnick121, stocktwits:analystnick3, stocktwits:annie_preferred, stocktwits:apesthot, stocktwits:asm, stocktwits:audrey7688, stocktwits:august_west, stocktwits:avgomysugardaddy, stocktwits:baazigar123, stocktwits:baddb, stocktwits:bagholdking, stocktwits:beestmod516, stocktwits:bennyboy18, stocktwits:bernardbaruch1, stocktwits:betacuckoptions, stocktwits:beto1239, stocktwits:bigbreakingwire, stocktwits:bigpapatahir, stocktwits:billionaire2025, stocktwits:billybobcleetus, stocktwits:billypouli, stocktwits:bio_investor_, stocktwits:bitcoin20k, stocktwits:blacknigiri, stocktwits:blanka_, stocktwits:blatter, stocktwits:blueblood12, stocktwits:bobipatra, stocktwits:bobky2030, stocktwits:boilingpoint, stocktwits:boomskitothemoonski, stocktwits:bosstrade, stocktwits:bruh5, stocktwits:btcc_exchange, stocktwits:bugdug, stocktwits:buhbye, stocktwits:bullboardtrend, stocktwits:bulldogrecap, stocktwits:bullishaaff, stocktwits:bulllvsbear, stocktwits:bullsbearsrtds, stocktwits:bullseyegains, stocktwits:bumbaclot, stocktwits:buyhighselllowger, stocktwits:cali001, stocktwits:candlesbackedsecurities, stocktwits:canoo2, stocktwits:championinvestor, stocktwits:chantal1, stocktwits:charizardforlife, stocktwits:chartistmind, stocktwits:chase10xx, stocktwits:cjjay, stocktwits:cjspoe, stocktwits:ck2050, stocktwits:clear123, stocktwits:cmonmangivemeabreak, stocktwits:cngllc, stocktwits:cocoland, stocktwits:coffeerocks, stocktwits:contwits, stocktwits:cookie_m, stocktwits:coolandfast, stocktwits:corderooptions, stocktwits:cpstrag, stocktwits:craigsanon, stocktwits:creamcityjw, stocktwits:cryptoaudiking, stocktwits:cryptomartin, stocktwits:cubie, stocktwits:cuddlesthestripperindex, stocktwits:cyberboss, stocktwits:dagher007, stocktwits:danglino, stocktwits:davidmichery12345, stocktwits:dcos, stocktwits:deadpresidentstrader, stocktwits:deer_admin, stocktwits:deltax10, stocktwits:djrick, stocktwits:doctorwho, stocktwits:doggo991, stocktwits:donjuancapistran, stocktwits:doozio, stocktwits:doubleup2022, stocktwits:doubleupwithchuck, stocktwits:dreamtankstv, stocktwits:drmohoney, stocktwits:dru123, stocktwits:dsaad11, stocktwits:dumbassmoney, stocktwits:durocali, stocktwits:earleeretirement, stocktwits:easytenprcnt, stocktwits:easyvictor, stocktwits:eballyn, stocktwits:ebbeeebeerus, stocktwits:econometrics101, stocktwits:economyengine, stocktwits:eddierod22, stocktwits:edgeleaking, stocktwits:elliottwaveforecast, stocktwits:elonmusk101, stocktwits:elonswifey, stocktwits:epiccomeback, stocktwits:equityclock, stocktwits:eretheum, stocktwits:eu_lern, stocktwits:evanmedeiros, stocktwits:ewaveplayer, stocktwits:fahzadahza, stocktwits:fatkat69, stocktwits:fawl3r, stocktwits:feedmaster, stocktwits:fennicktradings, stocktwits:ffdseh, stocktwits:fidelco, stocktwits:fjohnson, stocktwits:flickted, stocktwits:flowanomaly, stocktwits:flywithfitz81, stocktwits:frankiesmilez, stocktwits:franking71, stocktwits:friends4eva, stocktwits:funkymonkey_, stocktwits:futesrip, stocktwits:futon, stocktwits:gaineous, stocktwits:galaxy_class_investor, stocktwits:gayforsanjay, stocktwits:georgeabraham, stocktwits:getmoney305, stocktwits:ghbhhjc, stocktwits:glps4life, stocktwits:goodmeyer83, stocktwits:goodnewsbull, stocktwits:gordongekko888, stocktwits:graphtistics, stocktwits:greateststockpicker, stocktwits:greenecotrader, stocktwits:gridirongainz, stocktwits:grinkk, stocktwits:gta_terminal, stocktwits:gypsygirl2, stocktwits:hal9000x, stocktwits:hendersanalytics, stocktwits:highlife718, stocktwits:hn20, stocktwits:holymofgod, stocktwits:homedec, stocktwits:honest_abe, stocktwits:honeybadgerdgaf, stocktwits:hoodrichinvestor, stocktwits:hootertrades, stocktwits:hotzenplotz5, stocktwits:hownow, stocktwits:hyde1634, stocktwits:hydrogenh2, stocktwits:ihatemylifesavings, stocktwits:impatient_investor, stocktwits:intutivetrader, stocktwits:investing_dans_valeur, stocktwits:iplaysmart, stocktwits:iseeshit, stocktwits:ithaca2018, stocktwits:itsagamble, stocktwits:itsallaboutheoptions, stocktwits:iwannagofast1, stocktwits:j0hncandlewick, stocktwits:jacksanders68, stocktwits:jaredsotken, stocktwits:jasonleer, stocktwits:jay767, stocktwits:jay_trades_, stocktwits:jbtradez254, stocktwits:jdrebel, stocktwits:jedi_master, stocktwits:jenbunn, stocktwits:jensennvda, stocktwits:jeremymartin007, stocktwits:jerrycharlesthethird, stocktwits:jessdog77, stocktwits:jessiemad, stocktwits:jesushatespedos, stocktwits:jewducris, stocktwits:jimsonlima, stocktwits:jlinvest, stocktwits:jmoneyline, stocktwits:jobtrader, stocktwits:joe_mama, stocktwits:joecoolio, stocktwits:joemon, stocktwits:joeyz6194, stocktwits:jondotcom, stocktwits:josros, stocktwits:jp4025, stocktwits:jrh34, stocktwits:jrquiz, stocktwits:jtsxlr, stocktwits:judy11, stocktwits:jujets, stocktwits:jumper567, stocktwits:justwin100, stocktwits:jutski_bipolar, stocktwits:jvilla2023, stocktwits:k_money11, stocktwits:kai99, stocktwits:kansascash, stocktwits:kashing01, stocktwits:keepcalmcarryon, stocktwits:keepthefireburning, stocktwits:keir09, stocktwits:kevinohwarsh, stocktwits:kingofstockmarket, stocktwits:kittywithmonies, stocktwits:kmoz19, stocktwits:koditrump, stocktwits:konabear22, stocktwits:ksbear, stocktwits:kyzw, stocktwits:layahheilpern_, stocktwits:layerz, stocktwits:lekamaci, stocktwits:leonardobonacci, stocktwits:leonx, stocktwits:lieutenantjoe, stocktwits:lighthouseprofit, stocktwits:lionking, stocktwits:liquidationstation, stocktwits:littlecat, stocktwits:lizlovesreddit, stocktwits:ljmoney, stocktwits:lolplayerbad, stocktwits:losing2winning, stocktwits:lotharchoo, stocktwits:lovelylee, stocktwits:lowkeygenius, stocktwits:lowkeyoptions, stocktwits:ltraderbob, stocktwits:luvtoretire, stocktwits:lvup, stocktwits:madstockalerts1, stocktwits:magewizard, stocktwits:manojaggarwal, stocktwits:manzi, stocktwits:marcusmccord, stocktwits:maribor, stocktwits:marione, stocktwits:marketmachiavelli, stocktwits:marketwatcher2525, stocktwits:marti837, stocktwits:masonato, stocktwits:mb1881, stocktwits:mcbullrib, stocktwits:meandu2, stocktwits:meatballtrades, stocktwits:mentallyill_, stocktwits:mergerinfo, stocktwits:merid, stocktwits:metropolitans1986, stocktwits:mf__doom, stocktwits:mibr111, stocktwits:michaelm2136, stocktwits:milkingalgoseverymonday, stocktwits:millennial12345, stocktwits:millplay, stocktwits:mistergreen, stocktwits:mobjm, stocktwits:moebash, stocktwits:momentumwins, stocktwits:money_gainz2210, stocktwits:moneyblisss, stocktwits:moneyflow_trader, stocktwits:moneymannow, stocktwits:monkeyclown, stocktwits:moonship, stocktwits:morgangj, stocktwits:mos543, stocktwits:mr_ben_signal, stocktwits:mrappleseed23, stocktwits:mrbullsociety, stocktwits:mrnobody617, stocktwits:mrrodgersneighborhood, stocktwits:mykasi, stocktwits:n8willlams00, stocktwits:natoshisakomato, stocktwits:naveen4u, stocktwits:nedflandersiii, stocktwits:nelsonwaters0110, stocktwits:nhd, stocktwits:nine2five, stocktwits:nobleoracle, stocktwits:nofacetutoro, stocktwits:nomadicnoah953, stocktwits:noregerts, stocktwits:northman1, stocktwits:notfinancialadvicedummy, stocktwits:nuclear_elvis, stocktwits:nvidiato85, stocktwits:nychichas, stocktwits:nzbro, stocktwits:oldfngmagictape, stocktwits:onlybuysdips, stocktwits:onlyfibs, stocktwits:onlytesla, stocktwits:openclassaction2, stocktwits:optionkingnode777, stocktwits:optionpredicktor, stocktwits:optionsplayers, stocktwits:ospreyeye, stocktwits:paddyooohhyeah, stocktwits:paidguruworstnightmare, stocktwits:painfultrade, stocktwits:pamptek, stocktwits:panicsellerr, stocktwits:pavlicek, stocktwits:peterdaguru, stocktwits:phoenixqueen, stocktwits:pizzabunny88, stocktwits:pottromonkey50, stocktwits:poundinburgers, stocktwits:pptrader3, stocktwits:predictionflo1, stocktwits:prettydeity, stocktwits:prophetmargins, stocktwits:pullbackalerts, stocktwits:pureland, stocktwits:puzzles32, stocktwits:qnt_bro, stocktwits:quantplay101, stocktwits:rabbidospx, stocktwits:ranthor, stocktwits:reaperblade2233, stocktwits:renheninvestments, stocktwits:retireby40club, stocktwits:richandbroke, stocktwits:rk39842, stocktwits:ro_patel, stocktwits:roar01, stocktwits:robinload, stocktwits:rodzilla01, stocktwits:ronitoni, stocktwits:runehold, stocktwits:sa449, stocktwits:salka, stocktwits:samsoncapital, stocktwits:saylorsponz, stocktwits:scisector9, stocktwits:shadowpawn, stocktwits:shadyaggie40, stocktwits:shamrocktrading, stocktwits:shanty84, stocktwits:shaodong, stocktwits:shirtburglar, stocktwits:silvertrader47, stocktwits:sithl0rd, stocktwits:skcots_13, stocktwits:skimman, stocktwits:skinnydipping, stocktwits:skumars, stocktwits:slippery_steve, stocktwits:slothtrades, stocktwits:smart_investment, stocktwits:smartcapita, stocktwits:smarttrade99, stocktwits:smellmyfingers, stocktwits:smokingrabbit, stocktwits:sniperpro, stocktwits:sol_meek, stocktwits:soooooooo000ooo000ooooor, stocktwits:sorossonossatoshi, stocktwits:souraapl, stocktwits:sovihabi, stocktwits:spdrman10, stocktwits:squawkalley, stocktwits:starrbarr, stocktwits:stay_woke, stocktwits:stevedabearrigger, stocktwits:stockadvisor07, stocktwits:stockhold_syndrome, stocktwits:stockit21, stocktwits:stockmarketinvest, stocktwits:stockmon, stocktwits:stockpivot, stocktwits:stockplaza, stocktwits:stocks_brannigan, stocktwits:stocktwits, stocktwits:stocktwitsnews, stocktwits:stowtrader, stocktwits:stronginvestor1994, stocktwits:stubbybrown, stocktwits:sub_zero0, stocktwits:sunman20201, stocktwits:sunnys88, stocktwits:supergreentoday, stocktwits:swarmofdogs, stocktwits:syntropic, stocktwits:talent_on_loan_from_god, stocktwits:talkmarkets, stocktwits:tapereader007, stocktwits:tbh2013, stocktwits:tcoins, stocktwits:techvested, stocktwits:teslaratiking, stocktwits:the_big_gains, stocktwits:thealliance, stocktwits:thecomedian1111, stocktwits:thefourwind, stocktwits:thegreekwizard, stocktwits:thekingofregards, stocktwits:themadogtrader, stocktwits:themagnificentferengi, stocktwits:thematrix2027, stocktwits:thenew_mr_investor, stocktwits:theoptionsplug, stocktwits:thepistolpete, stocktwits:thestocktraderhub, stocktwits:thesupine, stocktwits:theturdflusher, stocktwits:theultimatepayoff, stocktwits:theunmaker, stocktwits:thinking101, stocktwits:thomsquires, stocktwits:ticklemymacd, stocktwits:toejoe, stocktwits:tonysmu, stocktwits:topgandrew, stocktwits:topoptionsaierts, stocktwits:toppi, stocktwits:tradeforlifeking, stocktwits:traderdude69, stocktwits:tradernumber0, stocktwits:traderzenmouse, stocktwits:tradestyrone, stocktwits:trading105, stocktwits:tradova_markets, stocktwits:transcendasset, stocktwits:trendmastertrader, stocktwits:tribalsublime, stocktwits:triplecrownwinner, stocktwits:tripplett, stocktwits:trumpdisasterprez, stocktwits:trumpwon2024, stocktwits:tslahatersatbarrons, stocktwits:turtlebeach, stocktwits:ub3r5pank, stocktwits:unclesteven, stocktwits:unmaker, stocktwits:updownsidways, stocktwits:urduja13, stocktwits:us_stock_bubble2026, stocktwits:utreggg, stocktwits:ver13, stocktwits:vigilantetrader1, stocktwits:vikingsixty2, stocktwits:virdiluxviventium, stocktwits:waldo_5150, stocktwits:wallgoodman, stocktwits:wallstbetsdotcom, stocktwits:wallstreetbman, stocktwits:warrent_jr, stocktwits:web30, stocktwits:weeklyoptionstrading, stocktwits:weili5454, stocktwits:wes2020, stocktwits:wewontdissapoint, stocktwits:whatsupwhatsnot, stocktwits:whiplash_investor, stocktwits:whodo_voodoo_ido, stocktwits:wilsonmuskthesis, stocktwits:wisdon, stocktwits:wolfpack_alerts, stocktwits:wolverinevcapitalllc, stocktwits:worldwidewesley, stocktwits:xbt, stocktwits:xio8up, stocktwits:xxxfactor, stocktwits:yi_long_ma, stocktwits:yogomaster, stocktwits:youngmoneymachine, stocktwits:zenagain, stocktwits:zinged, stocktwits:zinminmg, stocktwits:zui898, stocktwits:zuluuu
+- stocktwits:15fingers, stocktwits:2026bear, stocktwits:212broke, stocktwits:_thumper_, stocktwits:aa906814, stocktwits:abbeykhan, stocktwits:abour, stocktwits:activetrader777, stocktwits:afonsoev_, stocktwits:ai_bubble_, stocktwits:albertaft, stocktwits:aldogg, stocktwits:alphabull_10m, stocktwits:alphatrader30000, stocktwits:altev, stocktwits:amberajax2point0, stocktwits:amishboy, stocktwits:analystnick, stocktwits:analystnick121, stocktwits:analystnick3, stocktwits:annie_preferred, stocktwits:apesthot, stocktwits:asm, stocktwits:audrey7688, stocktwits:august_west, stocktwits:avgomysugardaddy, stocktwits:baazigar123, stocktwits:baddb, stocktwits:bagholdking, stocktwits:barkingpuppy, stocktwits:beestmod516, stocktwits:bennyboy18, stocktwits:bernardbaruch1, stocktwits:betacuckoptions, stocktwits:beto1239, stocktwits:bigbreakingwire, stocktwits:bigpapatahir, stocktwits:billionaire2025, stocktwits:billybobcleetus, stocktwits:billypouli, stocktwits:bio_investor_, stocktwits:bitcoin20k, stocktwits:blacknigiri, stocktwits:blanka_, stocktwits:blatter, stocktwits:blueblood12, stocktwits:bobipatra, stocktwits:bobky2030, stocktwits:boilingpoint, stocktwits:boomskitothemoonski, stocktwits:bosstrade, stocktwits:bruh5, stocktwits:btcc_exchange, stocktwits:bugdug, stocktwits:buhbye, stocktwits:bullboardtrend, stocktwits:bulldogrecap, stocktwits:bullishaaff, stocktwits:bulllvsbear, stocktwits:bullsbearsrtds, stocktwits:bullseyegains, stocktwits:bumbaclot, stocktwits:buyhighselllowger, stocktwits:cali001, stocktwits:candlesbackedsecurities, stocktwits:canoo2, stocktwits:cclink, stocktwits:championinvestor, stocktwits:chantal1, stocktwits:charizardforlife, stocktwits:chartistmind, stocktwits:chase10xx, stocktwits:cjjay, stocktwits:cjspoe, stocktwits:ck2050, stocktwits:clear123, stocktwits:cmonmangivemeabreak, stocktwits:cngllc, stocktwits:cocoland, stocktwits:coffeerocks, stocktwits:contwits, stocktwits:cookie_m, stocktwits:coolandfast, stocktwits:corderooptions, stocktwits:cpstrag, stocktwits:cptichimoku, stocktwits:craigsanon, stocktwits:creamcityjw, stocktwits:cryptoaudiking, stocktwits:cryptomartin, stocktwits:cubie, stocktwits:cuddlesthestripperindex, stocktwits:cyberboss, stocktwits:dagher007, stocktwits:danglino, stocktwits:davidmichery12345, stocktwits:dcos, stocktwits:deadpresidentstrader, stocktwits:deer_admin, stocktwits:deltax10, stocktwits:djrick, stocktwits:doctorwho, stocktwits:doggo991, stocktwits:donjuancapistran, stocktwits:doozio, stocktwits:doubleup2022, stocktwits:doubleupwithchuck, stocktwits:dreamtankstv, stocktwits:drmohoney, stocktwits:dru123, stocktwits:dsaad11, stocktwits:dumbassmoney, stocktwits:durocali, stocktwits:earleeretirement, stocktwits:easytenprcnt, stocktwits:easyvictor, stocktwits:eballyn, stocktwits:ebbeeebeerus, stocktwits:econometrics101, stocktwits:economyengine, stocktwits:eddierod22, stocktwits:edgeleaking, stocktwits:elliottwaveforecast, stocktwits:elonmusk101, stocktwits:elonswifey, stocktwits:epiccomeback, stocktwits:equityclock, stocktwits:eretheum, stocktwits:eu_lern, stocktwits:evanmedeiros, stocktwits:ewaveplayer, stocktwits:fahzadahza, stocktwits:fatkat69, stocktwits:fawl3r, stocktwits:feedmaster, stocktwits:fennicktradings, stocktwits:ffdseh, stocktwits:fidelco, stocktwits:fjohnson, stocktwits:flickted, stocktwits:flowanomaly, stocktwits:flywithfitz81, stocktwits:frankiesmilez, stocktwits:franking71, stocktwits:fraudstermarketmakers, stocktwits:free43ver, stocktwits:friends4eva, stocktwits:funkymonkey_, stocktwits:futesrip, stocktwits:futon, stocktwits:gaineous, stocktwits:galaxy_class_investor, stocktwits:gayforsanjay, stocktwits:georgeabraham, stocktwits:getmoney305, stocktwits:ghbhhjc, stocktwits:glps4life, stocktwits:goodmeyer83, stocktwits:goodnewsbull, stocktwits:gordongekko888, stocktwits:graphtistics, stocktwits:greateststockpicker, stocktwits:greenecotrader, stocktwits:gridirongainz, stocktwits:grinkk, stocktwits:gta_terminal, stocktwits:gypsygirl2, stocktwits:hal9000x, stocktwits:hendersanalytics, stocktwits:highlife718, stocktwits:hn20, stocktwits:holymofgod, stocktwits:homedec, stocktwits:honest_abe, stocktwits:honeybadgerdgaf, stocktwits:hoodrichinvestor, stocktwits:hootertrades, stocktwits:hotzenplotz5, stocktwits:hownow, stocktwits:hyde1634, stocktwits:hydrogenh2, stocktwits:ihatemylifesavings, stocktwits:impatient_investor, stocktwits:intutivetrader, stocktwits:investing_dans_valeur, stocktwits:iplaysmart, stocktwits:iseeshit, stocktwits:ithaca2018, stocktwits:itsagamble, stocktwits:itsallaboutheoptions, stocktwits:iwannagofast1, stocktwits:j0hncandlewick, stocktwits:jacksanders68, stocktwits:jaredsotken, stocktwits:jasonleer, stocktwits:jay767, stocktwits:jay_trades_, stocktwits:jbtradez254, stocktwits:jdrebel, stocktwits:jedi_master, stocktwits:jenbunn, stocktwits:jensennvda, stocktwits:jeremymartin007, stocktwits:jerrycharlesthethird, stocktwits:jessdog77, stocktwits:jessiemad, stocktwits:jesushatespedos, stocktwits:jewducris, stocktwits:jimsonlima, stocktwits:jlinvest, stocktwits:jmoneyline, stocktwits:jobtrader, stocktwits:joe_mama, stocktwits:joecoolio, stocktwits:joemon, stocktwits:joeyz6194, stocktwits:jondotcom, stocktwits:josros, stocktwits:jp4025, stocktwits:jrh34, stocktwits:jrquiz, stocktwits:jtsxlr, stocktwits:judy11, stocktwits:jujets, stocktwits:jumper567, stocktwits:justwin100, stocktwits:jutski_bipolar, stocktwits:jvilla2023, stocktwits:k_money11, stocktwits:kai99, stocktwits:kansascash, stocktwits:kashing01, stocktwits:keepcalmcarryon, stocktwits:keepthefireburning, stocktwits:keir09, stocktwits:kevinohwarsh, stocktwits:kingofstockmarket, stocktwits:kittywithmonies, stocktwits:kmoz19, stocktwits:koditrump, stocktwits:konabear22, stocktwits:ksbear, stocktwits:kyzw, stocktwits:layahheilpern_, stocktwits:layerz, stocktwits:lekamaci, stocktwits:leonardobonacci, stocktwits:leonx, stocktwits:lieutenantjoe, stocktwits:lighthouseprofit, stocktwits:lionking, stocktwits:liquidationstation, stocktwits:littlecat, stocktwits:lizlovesreddit, stocktwits:ljmoney, stocktwits:lolplayerbad, stocktwits:losing2winning, stocktwits:lotharchoo, stocktwits:lovelylee, stocktwits:lowkeygenius, stocktwits:lowkeyoptions, stocktwits:ltraderbob, stocktwits:luvtoretire, stocktwits:lvup, stocktwits:madstockalerts1, stocktwits:magewizard, stocktwits:manojaggarwal, stocktwits:manzi, stocktwits:marcusmccord, stocktwits:maribor, stocktwits:marione, stocktwits:marketmachiavelli, stocktwits:marketwatcher2525, stocktwits:marti837, stocktwits:martinez2k19, stocktwits:masonato, stocktwits:mb1881, stocktwits:mcbullrib, stocktwits:meandu2, stocktwits:meatballtrades, stocktwits:mentallyill_, stocktwits:mergerinfo, stocktwits:merid, stocktwits:metropolitans1986, stocktwits:mf__doom, stocktwits:mibr111, stocktwits:michaelm2136, stocktwits:milkingalgoseverymonday, stocktwits:millennial12345, stocktwits:millplay, stocktwits:mistergreen, stocktwits:mobjm, stocktwits:moebash, stocktwits:momentumwins, stocktwits:money_gainz2210, stocktwits:moneyblisss, stocktwits:moneyflow_trader, stocktwits:moneymannow, stocktwits:monkeyclown, stocktwits:moonship, stocktwits:morgangj, stocktwits:mos543, stocktwits:mr_ben_signal, stocktwits:mrappleseed23, stocktwits:mrbullsociety, stocktwits:mrnobody617, stocktwits:mrrodgersneighborhood, stocktwits:mykasi, stocktwits:n8willlams00, stocktwits:natoshisakomato, stocktwits:naveen4u, stocktwits:nedflandersiii, stocktwits:nelsonwaters0110, stocktwits:nhd, stocktwits:nine2five, stocktwits:nobleoracle, stocktwits:nofacetutoro, stocktwits:nomadicnoah953, stocktwits:noregerts, stocktwits:northman1, stocktwits:notfinancialadvicedummy, stocktwits:nuclear_elvis, stocktwits:nvidiato85, stocktwits:nychichas, stocktwits:nzbro, stocktwits:oldfngmagictape, stocktwits:onlybuysdips, stocktwits:onlyfibs, stocktwits:onlytesla, stocktwits:openclassaction2, stocktwits:optionkingnode777, stocktwits:optionpredicktor, stocktwits:optionsplayers, stocktwits:ospreyeye, stocktwits:paddyooohhyeah, stocktwits:paidguruworstnightmare, stocktwits:painfultrade, stocktwits:pamptek, stocktwits:panicsellerr, stocktwits:pavlicek, stocktwits:peterdaguru, stocktwits:phoenixqueen, stocktwits:pizzabunny88, stocktwits:pottromonkey50, stocktwits:poundinburgers, stocktwits:pptrader3, stocktwits:predictionflo1, stocktwits:prettydeity, stocktwits:prophetmargins, stocktwits:pullbackalerts, stocktwits:pureland, stocktwits:puzzles32, stocktwits:qnt_bro, stocktwits:quantplay101, stocktwits:rabbidospx, stocktwits:ranthor, stocktwits:reaperblade2233, stocktwits:renheninvestments, stocktwits:retireby40club, stocktwits:richandbroke, stocktwits:rk39842, stocktwits:ro_patel, stocktwits:roar01, stocktwits:robinload, stocktwits:rodzilla01, stocktwits:ronitoni, stocktwits:runehold, stocktwits:sa449, stocktwits:salka, stocktwits:samsoncapital, stocktwits:saylorsponz, stocktwits:scisector9, stocktwits:shadowpawn, stocktwits:shadyaggie40, stocktwits:shamrocktrading, stocktwits:shanty84, stocktwits:shaodong, stocktwits:shirtburglar, stocktwits:silvertrader47, stocktwits:sithl0rd, stocktwits:skcots_13, stocktwits:skimman, stocktwits:skinnydipping, stocktwits:skumars, stocktwits:slippery_steve, stocktwits:slothtrades, stocktwits:smart_investment, stocktwits:smartcapita, stocktwits:smarttrade99, stocktwits:smellmyfingers, stocktwits:smokingrabbit, stocktwits:sniperpro, stocktwits:sol_meek, stocktwits:soooooooo000ooo000ooooor, stocktwits:sorossonossatoshi, stocktwits:souraapl, stocktwits:sovihabi, stocktwits:spdrman10, stocktwits:squawkalley, stocktwits:starrbarr, stocktwits:stay_woke, stocktwits:stevedabearrigger, stocktwits:stockadvisor07, stocktwits:stockhold_syndrome, stocktwits:stockit21, stocktwits:stockmarketinvest, stocktwits:stockmon, stocktwits:stockpivot, stocktwits:stockplaza, stocktwits:stocks_brannigan, stocktwits:stocktwits, stocktwits:stocktwitsnews, stocktwits:stowtrader, stocktwits:stronginvestor1994, stocktwits:stubbybrown, stocktwits:sub_zero0, stocktwits:sunman20201, stocktwits:sunnys88, stocktwits:supergreentoday, stocktwits:swarmofdogs, stocktwits:syntropic, stocktwits:talent_on_loan_from_god, stocktwits:talkmarkets, stocktwits:tapereader007, stocktwits:tbh2013, stocktwits:tcoins, stocktwits:techvested, stocktwits:teslaratiking, stocktwits:the_big_gains, stocktwits:thealliance, stocktwits:thecomedian1111, stocktwits:thecryptofire, stocktwits:thefourwind, stocktwits:theghost33, stocktwits:thegreekwizard, stocktwits:thekingofregards, stocktwits:themadogtrader, stocktwits:themagnificentferengi, stocktwits:thematrix2027, stocktwits:thenew_mr_investor, stocktwits:theoptionsplug, stocktwits:thepistolpete, stocktwits:thestocktraderhub, stocktwits:thesupine, stocktwits:theturdflusher, stocktwits:theultimatepayoff, stocktwits:theunmaker, stocktwits:thinking101, stocktwits:thomsquires, stocktwits:ticklemymacd, stocktwits:toejoe, stocktwits:tonysmu, stocktwits:topgandrew, stocktwits:topoptionsaierts, stocktwits:toppi, stocktwits:tradeforlifeking, stocktwits:traderdude69, stocktwits:tradernumber0, stocktwits:traderzenmouse, stocktwits:tradestyrone, stocktwits:trading105, stocktwits:tradova_markets, stocktwits:transcendasset, stocktwits:trendmastertrader, stocktwits:tribalsublime, stocktwits:triplecrownwinner, stocktwits:tripplett, stocktwits:trumpdisasterprez, stocktwits:trumpwon2024, stocktwits:tslahatersatbarrons, stocktwits:turtlebeach, stocktwits:ub3r5pank, stocktwits:unclesteven, stocktwits:unmaker, stocktwits:updownsidways, stocktwits:urduja13, stocktwits:us_stock_bubble2026, stocktwits:utreggg, stocktwits:ver13, stocktwits:vigilantetrader1, stocktwits:vikingsixty2, stocktwits:virdiluxviventium, stocktwits:waldo_5150, stocktwits:wallgoodman, stocktwits:wallstbetsdotcom, stocktwits:wallstreetbman, stocktwits:wallstreetdiablo, stocktwits:warrent_jr, stocktwits:web30, stocktwits:weeklyoptionstrading, stocktwits:weili5454, stocktwits:wes2020, stocktwits:wewontdissapoint, stocktwits:whatsupwhatsnot, stocktwits:whiplash_investor, stocktwits:whodo_voodoo_ido, stocktwits:wilsonmuskthesis, stocktwits:wisdon, stocktwits:wolfpack_alerts, stocktwits:wolverinevcapitalllc, stocktwits:worldwidewesley, stocktwits:xbt, stocktwits:xio8up, stocktwits:xxxfactor, stocktwits:yi_long_ma, stocktwits:yogomaster, stocktwits:youngmoneymachine, stocktwits:zenagain, stocktwits:zinged, stocktwits:zinminmg, stocktwits:zui898, stocktwits:zuluuu
 - stocktwits:beaniebaby, stocktwits:jmoney20010, stocktwits:optiongenius, stocktwits:william914
 - stocktwits:akroller, stocktwits:buytheripsellthedipest, stocktwits:plzcease, stocktwits:torjaner
-- stocktwits:barkingpuppy, stocktwits:cclink, stocktwits:thecryptofire
-- stocktwits:mrstocks785, stocktwits:stockpikalliance
+- stocktwits:mikesterz7, stocktwits:papaknowsbest
 - stocktwits:docmp, stocktwits:realaloy
+- stocktwits:mrstocks785, stocktwits:stockpikalliance
+- stocktwits:electroyal, stocktwits:naif210
 
 ## Quem posta primeiro
 
 - stocktwits:nedflandersiii: +194
 - stocktwits:natoshisakomato: +163
 - stocktwits:charizardforlife: +144
+- stocktwits:bullishaaff: +132
 - stocktwits:sovihabi: +128
 - stocktwits:starrbarr: +126
 - stocktwits:themadogtrader: +118
-- stocktwits:bullishaaff: +115
 - stocktwits:iplaysmart: +109
 - stocktwits:maribor: +106
 - stocktwits:hyde1634: +103
 
 ## Autores mais ativos (total coletado)
 
-- youtube:professorbaroni: 212 posts
-- stocktwits:openclassaction2: 184 posts
-- youtube:oprimorico: 70 posts
-- youtube:tiofiis: 70 posts
-- youtube:brunoperini: 65 posts
-- youtube:economistasincero: 65 posts
+- youtube:professorbaroni: 213 posts
+- stocktwits:openclassaction2: 185 posts
+- youtube:oprimorico: 71 posts
+- youtube:tiofiis: 71 posts
+- youtube:brunoperini: 66 posts
+- youtube:economistasincero: 66 posts
 - stocktwits:jaredsotken: 63 posts
 - youtube:primopobre: 63 posts
 - youtube:nathfinancas: 59 posts
-- youtube:humphreytalks: 56 posts
+- youtube:humphreytalks: 57 posts
+- stocktwits:nelsonwaters0110: 54 posts
 - youtube:alexandrewinkler: 53 posts
 - youtube:investidorsardinha: 50 posts
-- stocktwits:nelsonwaters0110: 49 posts
 - youtube:faveladoinvestidor: 46 posts
-- youtube:curingaeconomico: 42 posts
+- youtube:curingaeconomico: 43 posts
 
 ## Ativos mais mencionados
 
-- NVDA: 1895
-- BTC: 1386
-- TSLA: 1296
-- AAPL: 1180
-- SPY: 699
-- QQQ: 469
-- SPCX: 299
-- MSTR: 133
-- AMD: 129
-- DJT: 125
-- ETH: 121
-- MU: 114
-- ANT: 90
-- MSFT: 87
-- GOOGL: 64
+- NVDA: 1933
+- BTC: 1420
+- TSLA: 1326
+- AAPL: 1210
+- SPY: 710
+- QQQ: 473
+- SPCX: 302
+- MSTR: 134
+- AMD: 130
+- DJT: 129
+- ETH: 122
+- MU: 115
+- ANT: 92
+- MSFT: 88
+- AMZN: 66
 
-## Última execução: 2026-12-04T08:59:01.861647+00:00 (213 posts novos, 16 erros)
+## Última execução: 2026-12-04T20:51:00.506595+00:00 (309 posts novos, 16 erros)
 
 - x:pablospyer x:@pablospyer: RuntimeError: defina X_BEARER_TOKEN (API v2 do X)
 - reddit:farialimabets reddit:farialimabets: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/farialimabets/new.json?limit=50
