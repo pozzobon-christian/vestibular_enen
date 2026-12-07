@@ -145,26 +145,24 @@
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "análogos com n=7 < 8: não contam como evidência"
-        ],
+        "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 100) sem estabilização",
-          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa, btc_abaixo_min20) sem estabilização",
+          "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 43850.8484,
+        "stop_estrutural": 43042.3858,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
-        "tendencia": "baixa 100",
-        "ultimo": 45365.0916
+        "tendencia": "baixa 85",
+        "ultimo": 46403.4591
       }
     },
     {
@@ -209,7 +207,7 @@
           "tendencia": "contra",
           "analogos": "a_favor",
           "balanco": "a_favor",
-          "noticias": "neutro",
+          "noticias": null,
           "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
@@ -288,26 +286,24 @@
       "prazo_esperado": "mesmo horizonte da grade: 4 a 12 semanas",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "análogos com n=7 < 8: não contam como evidência"
-        ],
+        "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 100) sem estabilização",
-          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa, btc_abaixo_min20) sem estabilização",
+          "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 43850.8484,
+        "stop_estrutural": 43042.3858,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
-        "tendencia": "baixa 100",
-        "ultimo": 45365.0916
+        "tendencia": "baixa 85",
+        "ultimo": 46403.4591
       },
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)"
     }

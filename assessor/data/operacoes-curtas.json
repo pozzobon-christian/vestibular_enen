@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T13:27:09.875280+00:00",
+  "gerado_em": "2026-12-07T08:58:57.450786+00:00",
   "setups": [
     {
       "ticker": "BBAS3",
@@ -305,7 +305,7 @@
           8.81,
           8.85
         ],
-        "volume_ratio": 0.67,
+        "volume_ratio": 0.65,
         "range_vs_atr": 0.65,
         "stop": 8.85,
         "target": 8.59,
@@ -448,13 +448,13 @@
         "direction": "venda",
         "last": 654.41,
         "gap_pct": -0.0169,
-        "vwap": 656.6235,
+        "vwap": 656.6234,
         "above_vwap": false,
         "opening_range": [
           656.21,
           663.9
         ],
-        "volume_ratio": 0.85,
+        "volume_ratio": 0.84,
         "range_vs_atr": 0.56,
         "stop": 663.9,
         "target": 633.17,
@@ -597,17 +597,19 @@
         "direction": "venda",
         "last": 728.08,
         "gap_pct": -0.0067,
-        "vwap": 729.7346,
+        "vwap": 730.376,
         "above_vwap": false,
         "opening_range": [
           730.47,
           736.2
         ],
-        "volume_ratio": 1.36,
+        "volume_ratio": 1.95,
         "range_vs_atr": 0.68,
         "stop": 736.2,
         "target": 712.51,
-        "notes": []
+        "notes": [
+          "volume 1.9x o normal para este horário"
+        ]
       }
     },
     {
@@ -757,7 +759,7 @@
           348.1,
           350.9199
         ],
-        "volume_ratio": 0.7,
+        "volume_ratio": 0.71,
         "range_vs_atr": 0.91,
         "stop": 350.92,
         "target": 338.53,
@@ -1203,13 +1205,13 @@
         "direction": "venda",
         "last": 167.55,
         "gap_pct": -0.0002,
-        "vwap": 168.5086,
+        "vwap": 168.4904,
         "above_vwap": false,
         "opening_range": [
           167.76,
           168.51
         ],
-        "volume_ratio": 0.77,
+        "volume_ratio": 0.79,
         "range_vs_atr": 0.48,
         "stop": 168.51,
         "target": 163.79,
@@ -1221,18 +1223,18 @@
     {
       "ticker": "BTC",
       "mercado": "cripto",
-      "ultimo": 45365.0916,
-      "atr": 1514.2433,
+      "ultimo": 46403.4591,
+      "atr": 1752.0782,
       "operacao": "nenhuma",
       "votos": {
         "balanco": null,
-        "analogos": "a_favor",
+        "analogos": "neutro",
         "noticias": "neutro",
         "tendencia": "contra",
-        "intradia": "contra"
+        "intradia": "a_favor"
       },
       "a_favor": 1,
-      "contra": 2,
+      "contra": 1,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -1246,97 +1248,97 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0449,
+            "media": 0.0416,
             "mediana": 0.0219,
             "p_positivo": 0.67,
-            "pior": -0.0813,
+            "pior": -0.0544,
             "melhor": 0.2054,
             "n": 15
           },
           "10": {
-            "media": 0.0482,
-            "mediana": 0.0479,
-            "p_positivo": 0.67,
-            "pior": -0.1154,
+            "media": 0.0318,
+            "mediana": 0.0428,
+            "p_positivo": 0.6,
+            "pior": -0.1095,
             "melhor": 0.2249,
             "n": 15
           },
           "20": {
-            "media": 0.0596,
-            "mediana": 0.0736,
-            "p_positivo": 0.67,
-            "pior": -0.1645,
+            "media": 0.0259,
+            "mediana": 0.0568,
+            "p_positivo": 0.6,
+            "pior": -0.2925,
             "melhor": 0.2481,
             "n": 15
           }
         },
         "examples": [
           {
-            "ativo": "TSLA",
-            "indice": 326,
-            "data": null,
-            "distancia": 0.482,
-            "ret_20d": 0.1592
-          },
-          {
             "ativo": "AMC",
             "indice": 202,
             "data": null,
-            "distancia": 0.483,
+            "distancia": 0.369,
             "ret_20d": -0.1533
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 326,
+            "data": null,
+            "distancia": 0.404,
+            "ret_20d": 0.1592
           },
           {
             "ativo": "COIN",
             "indice": 208,
             "data": null,
-            "distancia": 0.498,
+            "distancia": 0.428,
             "ret_20d": 0.21
           },
           {
+            "ativo": "MSFT",
+            "indice": 207,
+            "data": null,
+            "distancia": 0.448,
+            "ret_20d": 0.0388
+          },
+          {
             "ativo": "ETH",
-            "indice": 207,
+            "indice": 210,
             "data": null,
-            "distancia": 0.508,
-            "ret_20d": 0.0052
-          },
-          {
-            "ativo": "MSTR",
-            "indice": 207,
-            "data": null,
-            "distancia": 0.523,
-            "ret_20d": 0.2481
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 207,
-            "data": null,
-            "distancia": 0.542,
-            "ret_20d": 0.2088
-          },
-          {
-            "ativo": "SOL",
-            "indice": 211,
-            "data": null,
-            "distancia": 0.547,
-            "ret_20d": 0.1643
+            "distancia": 0.488,
+            "ret_20d": -0.0177
           },
           {
             "ativo": "PLTR",
             "indice": 303,
             "data": null,
-            "distancia": 0.576,
+            "distancia": 0.492,
             "ret_20d": 0.1459
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 314,
+            "data": null,
+            "distancia": 0.506,
+            "ret_20d": 0.0568
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 207,
+            "data": null,
+            "distancia": 0.512,
+            "ret_20d": 0.2481
           }
         ],
         "state": null
       },
       "noticia": {
         "acao": "ignorar",
-        "score": -0.013,
+        "score": 0.028,
         "fontes": 6,
         "manchetes": [
-          "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 - Bloomberg.com",
-          "“O futuro do Bitcoin no longo prazo é positivo”, diz Elon Musk"
+          "Fireblocks apresenta o Post-Quantum Bitcoin, tornando as transações resistentes a quantum 20x mais econômicas",
+          "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica"
         ],
         "evidencia": [
           "sentimento fraco"
@@ -1344,30 +1346,30 @@
       },
       "tendencia": {
         "direcao": "baixa",
-        "score": 100,
-        "tstat": -18.71,
-        "adx": 46.1,
-        "rompimento": "rompimento_baixa_20d"
+        "score": 85,
+        "tstat": -17.46,
+        "adx": 48.7,
+        "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "BTC",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 41863.5508,
-        "gap_pct": -0.0008,
-        "vwap": 43721.9617,
-        "above_vwap": false,
+        "kind": "rompimento_faixa_alta",
+        "direction": "compra",
+        "last": 48568.2695,
+        "gap_pct": -0.0005,
+        "vwap": 47336.6594,
+        "above_vwap": true,
         "opening_range": [
-          44443.7695,
-          45842.9883
+          46330.7695,
+          46636.8086
         ],
-        "volume_ratio": 2.47,
-        "range_vs_atr": 3.28,
-        "stop": 45842.99,
-        "target": 40349.31,
+        "volume_ratio": 0.66,
+        "range_vs_atr": 1.59,
+        "stop": 46330.77,
+        "target": 50320.35,
         "notes": [
-          "volume 2.5x o normal para este horário",
-          "dia já andou 3.3x o ATR: entrada tardia"
+          "volume fraco: setup sem confirmação",
+          "dia já andou 1.6x o ATR: entrada tardia"
         ]
       }
     },
@@ -1414,15 +1416,15 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0438,
-            "mediana": 0.0172,
-            "p_positivo": 0.53,
+            "media": 0.0532,
+            "mediana": 0.0403,
+            "p_positivo": 0.6,
             "pior": -0.0914,
             "melhor": 0.3263,
             "n": 15
           },
           "10": {
-            "media": 0.0723,
+            "media": 0.0791,
             "mediana": 0.0402,
             "p_positivo": 0.6,
             "pior": -0.1305,
@@ -1430,7 +1432,7 @@
             "n": 15
           },
           "20": {
-            "media": 0.0885,
+            "media": 0.0845,
             "mediana": 0.083,
             "p_positivo": 0.67,
             "pior": -0.2049,
@@ -1489,11 +1491,11 @@
             "ret_20d": 0.0729
           },
           {
-            "ativo": "ETH",
-            "indice": 207,
+            "ativo": "SOL",
+            "indice": 368,
             "data": null,
-            "distancia": 0.443,
-            "ret_20d": 0.0052
+            "distancia": 0.439,
+            "ret_20d": -0.1808
           }
         ],
         "state": null
@@ -1511,7 +1513,7 @@
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
         "last": 91.32,
-        "gap_pct": -0.0216,
+        "gap_pct": -0.0203,
         "vwap": 92.6063,
         "above_vwap": false,
         "opening_range": [
@@ -1523,25 +1525,25 @@
         "stop": 98.08,
         "target": 83.43,
         "notes": [
-          "gap de -2.2% na abertura"
+          "gap de -2.0% na abertura"
         ]
       }
     },
     {
       "ticker": "ETH",
       "mercado": "cripto",
-      "ultimo": 1412.1916,
-      "atr": 33.6949,
+      "ultimo": 1431.2826,
+      "atr": 39.7194,
       "operacao": "nenhuma",
       "votos": {
         "balanco": null,
-        "analogos": "a_favor",
+        "analogos": "neutro",
         "noticias": "neutro",
         "tendencia": "contra",
-        "intradia": "contra"
+        "intradia": "a_favor"
       },
       "a_favor": 1,
-      "contra": 2,
+      "contra": 1,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -1555,97 +1557,97 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.045,
-            "mediana": 0.0219,
+            "media": 0.0355,
+            "mediana": 0.0366,
             "p_positivo": 0.67,
-            "pior": -0.0813,
+            "pior": -0.1172,
             "melhor": 0.2054,
             "n": 15
           },
           "10": {
-            "media": 0.0504,
+            "media": 0.0311,
             "mediana": 0.0479,
             "p_positivo": 0.67,
-            "pior": -0.1154,
-            "melhor": 0.2249,
+            "pior": -0.1095,
+            "melhor": 0.182,
             "n": 15
           },
           "20": {
-            "media": 0.0672,
-            "mediana": 0.1459,
-            "p_positivo": 0.67,
-            "pior": -0.1645,
-            "melhor": 0.2481,
+            "media": 0.0293,
+            "mediana": 0.0761,
+            "p_positivo": 0.6,
+            "pior": -0.2758,
+            "melhor": 0.2245,
             "n": 15
           }
         },
         "examples": [
           {
-            "ativo": "ETH",
-            "indice": 207,
-            "data": "2026-06-07",
-            "distancia": 0.363,
-            "ret_20d": 0.0052
-          },
-          {
             "ativo": "AMC",
             "indice": 202,
             "data": null,
-            "distancia": 0.388,
+            "distancia": 0.23,
             "ret_20d": -0.1533
           },
           {
-            "ativo": "SOL",
-            "indice": 211,
-            "data": null,
-            "distancia": 0.389,
-            "ret_20d": 0.1643
-          },
-          {
             "ativo": "COIN",
-            "indice": 208,
+            "indice": 209,
             "data": null,
-            "distancia": 0.391,
-            "ret_20d": 0.21
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 207,
-            "data": null,
-            "distancia": 0.392,
-            "ret_20d": 0.2088
+            "distancia": 0.268,
+            "ret_20d": 0.175
           },
           {
             "ativo": "TSLA",
             "indice": 326,
             "data": null,
-            "distancia": 0.41,
+            "distancia": 0.306,
             "ret_20d": 0.1592
           },
           {
             "ativo": "PLTR",
             "indice": 303,
             "data": null,
-            "distancia": 0.436,
+            "distancia": 0.312,
             "ret_20d": 0.1459
           },
           {
-            "ativo": "GME",
-            "indice": 340,
+            "ativo": "ETH",
+            "indice": 210,
+            "data": "2026-06-10",
+            "distancia": 0.323,
+            "ret_20d": -0.0177
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 314,
             "data": null,
-            "distancia": 0.476,
-            "ret_20d": 0.2245
+            "distancia": 0.327,
+            "ret_20d": 0.0568
+          },
+          {
+            "ativo": "PLTR",
+            "indice": 212,
+            "data": null,
+            "distancia": 0.341,
+            "ret_20d": 0.169
+          },
+          {
+            "ativo": "SOL",
+            "indice": 210,
+            "data": null,
+            "distancia": 0.372,
+            "ret_20d": 0.1554
           }
         ],
         "state": null
       },
       "noticia": {
         "acao": "ignorar",
-        "score": 0.091,
-        "fontes": 2,
+        "score": 0.159,
+        "fontes": 3,
         "manchetes": [
-          "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-          "Bitcoin (BTC) derrete mais 15%, se aproxima dos US$ 40 mil e liquidações superam os US$ 4 bilhões; veja o que mexe com as criptomoedas hoje (5)"
+          "OKX promete US$ 10 milhões para Bitcoin Core e Ethereum e propõe aliança cripto contra computação quântica",
+          "Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6)"
         ],
         "evidencia": [
           "sentimento fraco"
@@ -1653,30 +1655,30 @@
       },
       "tendencia": {
         "direcao": "baixa",
-        "score": 100,
-        "tstat": -24.39,
-        "adx": 43.5,
-        "rompimento": "rompimento_baixa_20d"
+        "score": 85,
+        "tstat": -23.63,
+        "adx": 45.2,
+        "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "ETH",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 1290.24,
-        "gap_pct": -0.0007,
-        "vwap": 1365.1452,
-        "above_vwap": false,
+        "kind": "rompimento_faixa_alta",
+        "direction": "compra",
+        "last": 1503.71,
+        "gap_pct": -0.0004,
+        "vwap": 1471.6567,
+        "above_vwap": true,
         "opening_range": [
-          1396.6,
-          1426.58
+          1427.1,
+          1435.3101
         ],
-        "volume_ratio": 3.2,
-        "range_vs_atr": 5.35,
-        "stop": 1426.58,
-        "target": 1256.55,
+        "volume_ratio": 0.52,
+        "range_vs_atr": 2.31,
+        "stop": 1427.1,
+        "target": 1543.43,
         "notes": [
-          "volume 3.2x o normal para este horário",
-          "dia já andou 5.4x o ATR: entrada tardia"
+          "volume fraco: setup sem confirmação",
+          "dia já andou 2.3x o ATR: entrada tardia"
         ]
       }
     },
@@ -1691,10 +1693,10 @@
         "analogos": "neutro",
         "noticias": null,
         "tendencia": "a_favor",
-        "intradia": "contra"
+        "intradia": "neutro"
       },
       "a_favor": 1,
-      "contra": 1,
+      "contra": 0,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -1709,9 +1711,9 @@
         "seguranca": 25,
         "crescimento": 0,
         "alertas": [],
-        "P/L": 16.2,
+        "P/L": 17.0,
         "EV/EBITDA": 23.7,
-        "ROE": 0.114,
+        "ROE": 0.108,
         "div_liq/EBITDA": -1.44,
         "FCF_yield": 0.055,
         "fonte": [
@@ -1817,20 +1819,20 @@
       },
       "intradia": {
         "ticker": "GME",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
+        "kind": "nenhum",
+        "direction": "neutro",
         "last": 25.2,
         "gap_pct": -0.0008,
-        "vwap": 25.2438,
-        "above_vwap": false,
+        "vwap": 25.17,
+        "above_vwap": true,
         "opening_range": [
           25.28,
           25.74
         ],
-        "volume_ratio": 1.07,
+        "volume_ratio": 1.6,
         "range_vs_atr": 1.02,
-        "stop": 25.74,
-        "target": 24.23,
+        "stop": null,
+        "target": null,
         "notes": []
       }
     },
@@ -1966,7 +1968,7 @@
           142.5,
           143.35
         ],
-        "volume_ratio": 1.15,
+        "volume_ratio": 1.13,
         "range_vs_atr": 0.49,
         "stop": null,
         "target": null,
@@ -1982,7 +1984,7 @@
       "votos": {
         "balanco": "contra",
         "analogos": "a_favor",
-        "noticias": "neutro",
+        "noticias": null,
         "tendencia": "contra",
         "intradia": "neutro"
       },
@@ -2103,17 +2105,7 @@
         ],
         "state": null
       },
-      "noticia": {
-        "acao": "ignorar",
-        "score": 0.244,
-        "fontes": 1,
-        "manchetes": [
-          "Dividendos: as melhores ações para ter na carteira agora, segundo BTG"
-        ],
-        "evidencia": [
-          "uma única fonte"
-        ]
-      },
+      "noticia": null,
       "tendencia": {
         "direcao": "baixa",
         "score": 65,
@@ -2127,13 +2119,13 @@
         "direction": "neutro",
         "last": 40.81,
         "gap_pct": 0.0027,
-        "vwap": 40.8623,
+        "vwap": 40.8603,
         "above_vwap": false,
         "opening_range": [
           40.45,
           40.65
         ],
-        "volume_ratio": 0.86,
+        "volume_ratio": 0.83,
         "range_vs_atr": 0.55,
         "stop": null,
         "target": null,
@@ -2272,7 +2264,7 @@
           147.74,
           149.32
         ],
-        "volume_ratio": 1.07,
+        "volume_ratio": 1.06,
         "range_vs_atr": 0.68,
         "stop": null,
         "target": null,
@@ -2422,13 +2414,13 @@
         "direction": "neutro",
         "last": 9.92,
         "gap_pct": -0.005,
-        "vwap": 9.8754,
+        "vwap": 9.8748,
         "above_vwap": true,
         "opening_range": [
           9.81,
           10.29
         ],
-        "volume_ratio": 0.59,
+        "volume_ratio": 0.58,
         "range_vs_atr": 0.68,
         "stop": null,
         "target": null,
@@ -2575,14 +2567,14 @@
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
         "last": 450.0,
-        "gap_pct": -0.0195,
-        "vwap": 451.8746,
+        "gap_pct": -0.0197,
+        "vwap": 451.8021,
         "above_vwap": false,
         "opening_range": [
           453.2,
           459.16
         ],
-        "volume_ratio": 1.11,
+        "volume_ratio": 1.65,
         "range_vs_atr": 0.79,
         "stop": 459.16,
         "target": 433.64,
@@ -2637,15 +2629,15 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0705,
+            "media": 0.0822,
             "mediana": 0.0658,
-            "p_positivo": 0.6,
-            "pior": -0.0813,
+            "p_positivo": 0.67,
+            "pior": -0.0344,
             "melhor": 0.3263,
             "n": 15
           },
           "10": {
-            "media": 0.1048,
+            "media": 0.1138,
             "mediana": 0.1189,
             "p_positivo": 0.73,
             "pior": -0.1305,
@@ -2653,7 +2645,7 @@
             "n": 15
           },
           "20": {
-            "media": 0.1256,
+            "media": 0.1191,
             "mediana": 0.155,
             "p_positivo": 0.73,
             "pior": -0.2049,
@@ -2698,6 +2690,13 @@
             "ret_20d": 0.155
           },
           {
+            "ativo": "SOL",
+            "indice": 368,
+            "data": null,
+            "distancia": 0.566,
+            "ret_20d": -0.1808
+          },
+          {
             "ativo": "ETH",
             "indice": 207,
             "data": null,
@@ -2710,13 +2709,6 @@
             "data": null,
             "distancia": 0.602,
             "ret_20d": 0.7368
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 207,
-            "data": null,
-            "distancia": 0.625,
-            "ret_20d": 0.2088
           }
         ],
         "state": null
@@ -2888,19 +2880,20 @@
         "kind": "reversao_vwap",
         "direction": "compra",
         "last": 138.81,
-        "gap_pct": -0.0723,
-        "vwap": 138.5383,
+        "gap_pct": -0.0692,
+        "vwap": 138.5472,
         "above_vwap": true,
         "opening_range": [
           138.33,
           141.18
         ],
-        "volume_ratio": 0.93,
+        "volume_ratio": 1.81,
         "range_vs_atr": 0.36,
         "stop": 136.51,
         "target": 150.47,
         "notes": [
-          "gap de -7.2% na abertura"
+          "gap de -6.9% na abertura",
+          "volume 1.8x o normal para este horário"
         ]
       }
     },
@@ -2913,7 +2906,7 @@
       "votos": {
         "balanco": "a_favor",
         "analogos": "a_favor",
-        "noticias": "neutro",
+        "noticias": null,
         "tendencia": "contra",
         "intradia": "a_favor"
       },
@@ -3031,18 +3024,7 @@
         ],
         "state": null
       },
-      "noticia": {
-        "acao": "ignorar",
-        "score": 0.122,
-        "fontes": 1,
-        "manchetes": [
-          "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
-          "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade"
-        ],
-        "evidencia": [
-          "uma única fonte"
-        ]
-      },
+      "noticia": null,
       "tendencia": {
         "direcao": "baixa",
         "score": 85,
@@ -3056,7 +3038,7 @@
         "direction": "compra",
         "last": 41.78,
         "gap_pct": -0.0012,
-        "vwap": 41.4394,
+        "vwap": 41.4385,
         "above_vwap": true,
         "opening_range": [
           41.12,
@@ -3366,7 +3348,7 @@
         "direction": "venda",
         "last": 60.0,
         "gap_pct": -0.0132,
-        "vwap": 60.5731,
+        "vwap": 60.5803,
         "above_vwap": false,
         "opening_range": [
           60.69,
@@ -3382,18 +3364,18 @@
     {
       "ticker": "SOL",
       "mercado": "cripto",
-      "ultimo": 57.5391,
-      "atr": 1.8332,
+      "ultimo": 61.1489,
+      "atr": 2.0968,
       "operacao": "nenhuma",
       "votos": {
         "balanco": null,
-        "analogos": "a_favor",
+        "analogos": "neutro",
         "noticias": "neutro",
         "tendencia": "contra",
-        "intradia": "contra"
+        "intradia": "a_favor"
       },
       "a_favor": 1,
-      "contra": 2,
+      "contra": 1,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -3407,128 +3389,127 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0433,
-            "mediana": 0.0484,
-            "p_positivo": 0.67,
-            "pior": -0.0813,
+            "media": 0.0336,
+            "mediana": 0.028,
+            "p_positivo": 0.53,
+            "pior": -0.1172,
             "melhor": 0.2054,
             "n": 15
           },
           "10": {
-            "media": 0.0476,
-            "mediana": 0.0479,
-            "p_positivo": 0.73,
-            "pior": -0.1154,
+            "media": 0.0227,
+            "mediana": -0.0312,
+            "p_positivo": 0.47,
+            "pior": -0.1119,
             "melhor": 0.182,
             "n": 15
           },
           "20": {
-            "media": 0.0754,
-            "mediana": 0.083,
-            "p_positivo": 0.73,
-            "pior": -0.1645,
-            "melhor": 0.2245,
+            "media": 0.0273,
+            "mediana": 0.0761,
+            "p_positivo": 0.6,
+            "pior": -0.2758,
+            "melhor": 0.2073,
             "n": 15
           }
         },
         "examples": [
           {
             "ativo": "AMC",
-            "indice": 202,
+            "indice": 201,
             "data": null,
-            "distancia": 0.295,
-            "ret_20d": -0.1533
+            "distancia": 0.19,
+            "ret_20d": -0.2028
           },
           {
             "ativo": "COIN",
-            "indice": 208,
+            "indice": 209,
             "data": null,
-            "distancia": 0.312,
-            "ret_20d": 0.21
-          },
-          {
-            "ativo": "ETH",
-            "indice": 210,
-            "data": null,
-            "distancia": 0.399,
-            "ret_20d": -0.0177
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 207,
-            "data": null,
-            "distancia": 0.413,
-            "ret_20d": 0.2088
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 303,
-            "data": null,
-            "distancia": 0.416,
-            "ret_20d": 0.1459
+            "distancia": 0.288,
+            "ret_20d": 0.175
           },
           {
             "ativo": "MSTR",
             "indice": 314,
             "data": null,
-            "distancia": 0.419,
+            "distancia": 0.314,
             "ret_20d": 0.0568
+          },
+          {
+            "ativo": "ETH",
+            "indice": 225,
+            "data": null,
+            "distancia": 0.314,
+            "ret_20d": 0.1664
+          },
+          {
+            "ativo": "PLTR",
+            "indice": 303,
+            "data": null,
+            "distancia": 0.325,
+            "ret_20d": 0.1459
+          },
+          {
+            "ativo": "PLTR",
+            "indice": 208,
+            "data": null,
+            "distancia": 0.363,
+            "ret_20d": 0.1511
           },
           {
             "ativo": "TSLA",
             "indice": 326,
             "data": null,
-            "distancia": 0.421,
+            "distancia": 0.374,
             "ret_20d": 0.1592
           },
           {
-            "ativo": "MSTR",
-            "indice": 206,
+            "ativo": "ETH",
+            "indice": 369,
             "data": null,
-            "distancia": 0.426,
-            "ret_20d": 0.083
+            "distancia": 0.401,
+            "ret_20d": -0.2758
           }
         ],
         "state": null
       },
       "noticia": {
         "acao": "ignorar",
-        "score": -0.119,
-        "fontes": 2,
+        "score": 0.492,
+        "fontes": 1,
         "manchetes": [
-          "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-          "Bitcoin (BTC) derrete mais 15%, se aproxima dos US$ 40 mil e liquidações superam os US$ 4 bilhões; veja o que mexe com as criptomoedas hoje (5)"
+          "Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6)"
         ],
         "evidencia": [
-          "sentimento fraco"
+          "uma única fonte"
         ]
       },
       "tendencia": {
         "direcao": "baixa",
-        "score": 100,
-        "tstat": -28.11,
-        "adx": 39.0,
-        "rompimento": "rompimento_baixa_20d"
+        "score": 85,
+        "tstat": -27.22,
+        "adx": 40.3,
+        "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "SOL",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 54.41,
-        "gap_pct": -0.0024,
-        "vwap": 56.2762,
-        "above_vwap": false,
+        "kind": "rompimento_faixa_alta",
+        "direction": "compra",
+        "last": 62.66,
+        "gap_pct": -0.0003,
+        "vwap": 62.0387,
+        "above_vwap": true,
         "opening_range": [
-          56.3,
-          57.79
+          61.01,
+          61.37
         ],
-        "volume_ratio": 1.99,
-        "range_vs_atr": 2.74,
-        "stop": 57.79,
-        "target": 52.58,
+        "volume_ratio": 0.33,
+        "range_vs_atr": 1.23,
+        "stop": 61.01,
+        "target": 64.76,
         "notes": [
-          "volume 2.0x o normal para este horário",
-          "dia já andou 2.7x o ATR: entrada tardia"
+          "volume fraco: setup sem confirmação",
+          "dia já andou 1.2x o ATR: entrada tardia"
         ]
       }
     },
@@ -3672,18 +3653,20 @@
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
         "last": 410.65,
-        "gap_pct": -0.0107,
+        "gap_pct": -0.0012,
         "vwap": 412.4801,
         "above_vwap": false,
         "opening_range": [
           412.12,
           424.57
         ],
-        "volume_ratio": 0.86,
+        "volume_ratio": 0.72,
         "range_vs_atr": 0.85,
         "stop": 424.57,
         "target": 391.47,
-        "notes": []
+        "notes": [
+          "volume fraco: setup sem confirmação"
+        ]
       }
     },
     {
@@ -3695,7 +3678,7 @@
       "votos": {
         "balanco": "neutro",
         "analogos": "neutro",
-        "noticias": "neutro",
+        "noticias": null,
         "tendencia": "contra",
         "intradia": "a_favor"
       },
@@ -3813,17 +3796,7 @@
         ],
         "state": null
       },
-      "noticia": {
-        "acao": "ignorar",
-        "score": 0.244,
-        "fontes": 1,
-        "manchetes": [
-          "Dividendos: as melhores ações para ter na carteira agora, segundo BTG"
-        ],
-        "evidencia": [
-          "uma única fonte"
-        ]
-      },
+      "noticia": null,
       "tendencia": {
         "direcao": "baixa",
         "score": 65,
@@ -3837,7 +3810,7 @@
         "direction": "compra",
         "last": 58.4,
         "gap_pct": 0.0017,
-        "vwap": 58.16,
+        "vwap": 58.1486,
         "above_vwap": true,
         "opening_range": [
           57.4,
@@ -3993,7 +3966,7 @@
         "direction": "compra",
         "last": 49.59,
         "gap_pct": 0.0018,
-        "vwap": 49.3406,
+        "vwap": 49.3408,
         "above_vwap": true,
         "opening_range": [
           48.89,
@@ -4138,7 +4111,7 @@
           88.98,
           89.59
         ],
-        "volume_ratio": 0.57,
+        "volume_ratio": 0.55,
         "range_vs_atr": 0.37,
         "stop": null,
         "target": null,
@@ -4155,7 +4128,7 @@
       "preco_vs_mm200": -0.0553,
       "drawdown_120d": -0.1849,
       "tstat_60d": -5.25,
-      "vix": 21.670000076293945,
+      "vix": 22.049999237060547,
       "regras": "sem compras novas em ações; caixa 50%+; proteção (dólar, ouro, puts quando liberadas); vendas a favor da tendência com risco definido"
     },
     "US": {
@@ -4165,17 +4138,17 @@
       "preco_vs_mm200": -0.0089,
       "drawdown_120d": -0.0655,
       "tstat_60d": -7.82,
-      "vix": 21.670000076293945,
+      "vix": 22.049999237060547,
       "regras": "metade do tamanho; preferir operações curtas e FIIs de papel; caixa 30%+"
     },
     "cripto": {
       "regime": "baixa",
       "modo": "defensivo",
-      "preco_vs_mm50": -0.3577,
-      "preco_vs_mm200": -0.3614,
-      "drawdown_120d": -0.4761,
-      "tstat_60d": -18.71,
-      "vix": 21.670000076293945,
+      "preco_vs_mm50": -0.329,
+      "preco_vs_mm200": -0.3438,
+      "drawdown_120d": -0.4641,
+      "tstat_60d": -17.46,
+      "vix": 22.049999237060547,
       "regras": "sem compras novas em ações; caixa 50%+; proteção (dólar, ouro, puts quando liberadas); vendas a favor da tendência com risco definido"
     }
   },
@@ -4183,10 +4156,10 @@
     "flags": {
       "ibit_saindo": true,
       "proxies_em_baixa": true,
-      "btc_abaixo_min20": true
+      "btc_abaixo_min20": false
     },
     "negativo": true,
-    "n": 3
+    "n": 2
   },
   "ordens_planejadas": [
     {
@@ -4326,26 +4299,24 @@
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "análogos com n=7 < 8: não contam como evidência"
-        ],
+        "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 100) sem estabilização",
-          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa, btc_abaixo_min20) sem estabilização",
+          "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 43850.8484,
+        "stop_estrutural": 43042.3858,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
-        "tendencia": "baixa 100",
-        "ultimo": 45365.0916
+        "tendencia": "baixa 85",
+        "ultimo": 46403.4591
       }
     },
     {
@@ -4390,7 +4361,7 @@
           "tendencia": "contra",
           "analogos": "a_favor",
           "balanco": "a_favor",
-          "noticias": "neutro",
+          "noticias": null,
           "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
@@ -4469,26 +4440,24 @@
       "prazo_esperado": "mesmo horizonte da grade: 4 a 12 semanas",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "análogos com n=7 < 8: não contam como evidência"
-        ],
+        "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 100) sem estabilização",
-          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa, btc_abaixo_min20) sem estabilização",
+          "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 43850.8484,
+        "stop_estrutural": 43042.3858,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
-        "tendencia": "baixa 100",
-        "ultimo": 45365.0916
+        "tendencia": "baixa 85",
+        "ultimo": 46403.4591
       },
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)"
     }
