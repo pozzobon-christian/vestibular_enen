@@ -1,19 +1,5 @@
 [
   {
-    "data": "2026-12-08",
-    "hora_brt": "",
-    "evento": "Resultado trimestral: GME",
-    "fonte": "RI / CVM / SEC",
-    "categoria": "empresas",
-    "ativos": [
-      "GME"
-    ],
-    "impacto": "alto",
-    "o_que_esperar": "Maior movimento do trimestre no ativo; vol implícita alta antes, crush depois.",
-    "preparacao": "Nunca atravessar resultado alavancado; posição normal só com stop; ler release e call.",
-    "confirmar": true
-  },
-  {
     "data": "2026-12-09",
     "hora_brt": "12:30",
     "evento": "Estoques de petróleo dos EUA (EIA)",
@@ -468,5 +454,40 @@
     "o_que_esperar": "Estimativa de produção de grãos.",
     "preparacao": "Observar para agro.",
     "confirmar": true
+  },
+  {
+    "data": "2027-01-13",
+    "hora_brt": "10:30",
+    "evento": "CPI (inflação dos EUA)",
+    "fonte": "BLS",
+    "categoria": "macro_us",
+    "ativos": [
+      "SPY",
+      "QQQ",
+      "NVDA",
+      "BTC",
+      "GC=F"
+    ],
+    "impacto": "alto",
+    "o_que_esperar": "Acima do esperado = Treasury sobe = tudo cai, cripto mais.",
+    "preparacao": "Reduzir cripto na véspera; esperar 10h35.",
+    "confirmar": true
+  },
+  {
+    "data": "2027-01-13",
+    "hora_brt": "12:30",
+    "evento": "Estoques de petróleo dos EUA (EIA)",
+    "fonte": "EIA",
+    "categoria": "commodities",
+    "ativos": [
+      "PETR4",
+      "PRIO3",
+      "CL=F",
+      "BZ=F"
+    ],
+    "impacto": "medio",
+    "o_que_esperar": "Queda de estoque acima do esperado = petróleo sobe.",
+    "preparacao": "Evitar abrir petróleo 30 min antes.",
+    "confirmar": false
   }
 ]
