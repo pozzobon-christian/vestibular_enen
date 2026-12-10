@@ -45,12 +45,13 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 50) sem estabilização",
+          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "contra a tendência (baixa 70) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 57.2307,
+        "stop_estrutural": 57.2371,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
@@ -58,8 +59,8 @@
           "noticias": null,
           "intradia": "neutro"
         },
-        "tendencia": "baixa 50",
-        "ultimo": 59.32
+        "tendencia": "baixa 70",
+        "ultimo": 59.19
       },
       "status": "não executou em 01/12 (mínima do dia R$ 63,56 acima do limite R$ 63,30); não renovada: regime voltou a defensivo e porteiro reprovou no fechamento"
     },
@@ -98,20 +99,22 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
+          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "contra a tendência (baixa 50) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 47.0971,
+        "stop_estrutural": 46.3471,
         "votos": {
-          "tendencia": "neutro",
-          "analogos": "neutro",
+          "tendencia": "contra",
+          "analogos": "a_favor",
           "balanco": "neutro",
           "noticias": null,
           "intradia": "contra"
         },
-        "tendencia": "baixa 35",
-        "ultimo": 48.62
+        "tendencia": "baixa 50",
+        "ultimo": 47.79
       }
     },
     {
@@ -150,6 +153,7 @@
           "contra a tendência, mas com estabilização confirmada: tamanho reduzido à metade"
         ],
         "bloqueios": [
+          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": true,
@@ -197,21 +201,22 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
+          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 2 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 39.7364,
+        "stop_estrutural": 40.1279,
         "votos": {
           "tendencia": "contra",
-          "analogos": "a_favor",
+          "analogos": "neutro",
           "balanco": "a_favor",
-          "noticias": "neutro",
-          "intradia": "neutro"
+          "noticias": null,
+          "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 41.18
+        "ultimo": 41.55
       }
     },
     {
@@ -243,25 +248,24 @@
       "prazo_esperado": "4 a 10 semanas para R$ 9,50; rendimento mensal começa no mês seguinte à compra",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "análogos com n=7 < 8: não contam como evidência"
-        ],
+        "motivos": [],
         "bloqueios": [
+          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 8.5107,
+        "stop_estrutural": 8.3471,
         "votos": {
           "tendencia": "contra",
-          "analogos": "contra",
+          "analogos": "neutro",
           "balanco": null,
           "noticias": null,
           "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.67
+        "ultimo": 8.51
       }
     },
     {
@@ -290,6 +294,7 @@
           "contra a tendência, mas com estabilização confirmada: tamanho reduzido à metade"
         ],
         "bloqueios": [
+          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": true,
