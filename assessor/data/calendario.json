@@ -1,87 +1,5 @@
 [
   {
-    "data": "2026-12-10",
-    "hora_brt": "",
-    "evento": "Boletim ENSO (El Niño / La Niña)",
-    "fonte": "NOAA",
-    "categoria": "clima",
-    "ativos": [
-      "SLCE3",
-      "SMTO3",
-      "ZS=F",
-      "ELET3"
-    ],
-    "impacto": "baixo",
-    "o_que_esperar": "La Niña = seca no Sul e chuva no Norte; afeta safra e hidrelétricas.",
-    "preparacao": "Agro e energia em prazo de meses.",
-    "confirmar": false
-  },
-  {
-    "data": "2026-12-10",
-    "hora_brt": "09:00",
-    "evento": "IPCA do mês anterior",
-    "fonte": "IBGE",
-    "categoria": "macro_br",
-    "ativos": [
-      "BOVA11",
-      "MXRF11",
-      "HGLG11",
-      "BRL=X"
-    ],
-    "impacto": "alto",
-    "o_que_esperar": "Inflação acima do esperado = juros futuros sobem = FIIs e bolsa caem; FIIs IPCA+ ganham no rendimento.",
-    "preparacao": "Conferir consenso no Focus; sem ordem de B3 entre 9h e 10h15.",
-    "confirmar": true
-  },
-  {
-    "data": "2026-12-10",
-    "hora_brt": "09:00",
-    "evento": "Levantamento de safra (Conab)",
-    "fonte": "Conab",
-    "categoria": "commodities",
-    "ativos": [
-      "SLCE3",
-      "SMTO3",
-      "BRL=X"
-    ],
-    "impacto": "baixo",
-    "o_que_esperar": "Estimativa de produção de grãos.",
-    "preparacao": "Observar para agro.",
-    "confirmar": true
-  },
-  {
-    "data": "2026-12-10",
-    "hora_brt": "10:30",
-    "evento": "Pedidos de seguro-desemprego dos EUA",
-    "fonte": "Dept. of Labor",
-    "categoria": "macro_us",
-    "ativos": [
-      "SPY",
-      "QQQ"
-    ],
-    "impacto": "baixo",
-    "o_que_esperar": "Surpresas grandes mexem com Treasury e dólar.",
-    "preparacao": "Só observar.",
-    "confirmar": false
-  },
-  {
-    "data": "2026-12-10",
-    "hora_brt": "13:00",
-    "evento": "WASDE: oferta e demanda agrícola mundial",
-    "fonte": "USDA",
-    "categoria": "commodities",
-    "ativos": [
-      "SLCE3",
-      "SMTO3",
-      "ZS=F",
-      "ZC=F"
-    ],
-    "impacto": "medio",
-    "o_que_esperar": "Safra e estoques de soja/milho; move agro e câmbio no Brasil.",
-    "preparacao": "Relevante para agro e para o real (exportações).",
-    "confirmar": true
-  },
-  {
     "data": "2026-12-14",
     "hora_brt": "08:25",
     "evento": "Boletim Focus (expectativas Selic, IPCA, câmbio)",
@@ -465,6 +383,24 @@
     "impacto": "baixo",
     "o_que_esperar": "Surpresas grandes mexem com Treasury e dólar.",
     "preparacao": "Só observar.",
+    "confirmar": false
+  },
+  {
+    "data": "2027-01-15",
+    "hora_brt": "",
+    "evento": "Vencimento mensal de opções (B3 e EUA, 3ª sexta)",
+    "fonte": "B3 / CBOE",
+    "categoria": "mercado",
+    "ativos": [
+      "PETR4",
+      "VALE3",
+      "BOVA11",
+      "SPY",
+      "NVDA"
+    ],
+    "impacto": "medio",
+    "o_que_esperar": "Gamma alto: preço gravita para strikes com mais aberto; volatilidade na última hora.",
+    "preparacao": "Não iniciar swing no dia; stops mais largos ou ficar fora.",
     "confirmar": false
   }
 ]

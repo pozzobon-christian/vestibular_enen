@@ -45,13 +45,13 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "VIX 27.2 >= 25: sem compras novas (regra de pânico)",
           "contra a tendência (baixa 70) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 57.2371,
+        "stop_estrutural": 56.9471,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
@@ -60,7 +60,7 @@
           "intradia": "neutro"
         },
         "tendencia": "baixa 70",
-        "ultimo": 59.19
+        "ultimo": 58.9
       },
       "status": "não executou em 01/12 (mínima do dia R$ 63,56 acima do limite R$ 63,30); não renovada: regime voltou a defensivo e porteiro reprovou no fechamento"
     },
@@ -99,22 +99,22 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
-          "contra a tendência (baixa 50) sem estabilização",
+          "VIX 27.2 >= 25: sem compras novas (regra de pânico)",
+          "contra a tendência (baixa 65) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 46.3471,
+        "stop_estrutural": 46.0743,
         "votos": {
           "tendencia": "contra",
-          "analogos": "a_favor",
+          "analogos": "neutro",
           "balanco": "neutro",
           "noticias": null,
           "intradia": "contra"
         },
-        "tendencia": "baixa 50",
-        "ultimo": 47.79
+        "tendencia": "baixa 65",
+        "ultimo": 47.53
       }
     },
     {
@@ -149,15 +149,16 @@
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "contra a tendência, mas com estabilização confirmada: tamanho reduzido à metade"
-        ],
+        "motivos": [],
         "bloqueios": [
-          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "VIX 27.2 >= 25: sem compras novas (regra de pânico)",
+          "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
+          "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
-        "estabilizacao": true,
-        "stop_estrutural": 43042.3858,
+        "estabilizacao": false,
+        "stop_estrutural": 44754.0854,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
@@ -166,7 +167,7 @@
           "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 50425.1565
+        "ultimo": 46899.5361
       }
     },
     {
@@ -201,22 +202,22 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "VIX 27.2 >= 25: sem compras novas (regra de pânico)",
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 2 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 40.1279,
+        "stop_estrutural": 39.9979,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": "a_favor",
-          "noticias": null,
-          "intradia": "a_favor"
+          "noticias": "neutro",
+          "intradia": "neutro"
         },
         "tendencia": "baixa 85",
-        "ultimo": 41.55
+        "ultimo": 41.42
       }
     },
     {
@@ -250,13 +251,13 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "VIX 27.2 >= 25: sem compras novas (regra de pânico)",
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 8.3471,
+        "stop_estrutural": 8.3371,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
@@ -265,7 +266,7 @@
           "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.51
+        "ultimo": 8.5
       }
     },
     {
@@ -290,15 +291,16 @@
       "prazo_esperado": "mesmo horizonte da grade: 4 a 12 semanas",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "contra a tendência, mas com estabilização confirmada: tamanho reduzido à metade"
-        ],
+        "motivos": [],
         "bloqueios": [
-          "VIX 25.6 >= 25: sem compras novas (regra de pânico)",
+          "VIX 27.2 >= 25: sem compras novas (regra de pânico)",
+          "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
+          "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
-        "estabilizacao": true,
-        "stop_estrutural": 43042.3858,
+        "estabilizacao": false,
+        "stop_estrutural": 44754.0854,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
@@ -307,7 +309,7 @@
           "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 50425.1565
+        "ultimo": 46899.5361
       },
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)"
     }
