@@ -1,25 +1,25 @@
 {
-  "gerado_em": "2026-12-14T08:59:27.591646+00:00",
+  "gerado_em": "2026-12-14T20:55:05.570849+00:00",
   "janela_horas": 14.0,
   "regime": {
     "BOVA11": {
       "regime": "baixa",
       "modo": "defensivo",
-      "preco_vs_mm50": -0.0885,
-      "preco_vs_mm200": -0.0801,
-      "drawdown_120d": -0.2086,
-      "tstat_60d": -6.56,
-      "vix": 22.920000076293945,
+      "preco_vs_mm50": -0.0926,
+      "preco_vs_mm200": -0.0859,
+      "drawdown_120d": -0.2142,
+      "tstat_60d": -6.9,
+      "vix": 24.18000030517578,
       "regras": "sem compras novas em ações; caixa 50%+; proteção (dólar, ouro, puts quando liberadas); vendas a favor da tendência com risco definido"
     },
     "SPY": {
       "regime": "lateral",
       "modo": "neutro",
-      "preco_vs_mm50": -0.0583,
-      "preco_vs_mm200": -0.0409,
-      "drawdown_120d": -0.0947,
-      "tstat_60d": -11.27,
-      "vix": 22.920000076293945,
+      "preco_vs_mm50": -0.0637,
+      "preco_vs_mm200": -0.0483,
+      "drawdown_120d": -0.1016,
+      "tstat_60d": -12.1,
+      "vix": 24.18000030517578,
       "regras": "metade do tamanho; preferir operações curtas e FIIs de papel; caixa 30%+"
     }
   },
@@ -27,26 +27,26 @@
     {
       "simbolo": "ES=F",
       "nome": "S&P 500 futuro",
-      "ultimo": 7111.75,
+      "ultimo": 7078.0,
       "data": "2026-12-14",
-      "var_1d": 0.0061,
-      "var_5d": -0.0165
+      "var_1d": 0.0013,
+      "var_5d": -0.0212
     },
     {
       "simbolo": "NQ=F",
       "nome": "Nasdaq futuro",
-      "ultimo": 26447.75,
+      "ultimo": 26391.75,
       "data": "2026-12-14",
-      "var_1d": 0.0048,
-      "var_5d": -0.0016
+      "var_1d": 0.0026,
+      "var_5d": -0.0037
     },
     {
       "simbolo": "YM=F",
       "nome": "Dow futuro",
-      "ultimo": 49760.0,
+      "ultimo": 49062.0,
       "data": "2026-12-14",
-      "var_1d": 0.0148,
-      "var_5d": -0.0143
+      "var_1d": 0.0006,
+      "var_5d": -0.0281
     },
     {
       "simbolo": "^N225",
@@ -75,50 +75,50 @@
     {
       "simbolo": "^STOXX50E",
       "nome": "Euro Stoxx 50",
-      "ultimo": 6084.1,
+      "ultimo": 6075.15,
       "data": "2026-12-14",
-      "var_1d": 0.0014,
-      "var_5d": -0.0169
+      "var_1d": -0.0,
+      "var_5d": -0.0183
     },
     {
       "simbolo": "^FTSE",
       "nome": "FTSE 100",
-      "ultimo": 10801.32,
+      "ultimo": 10757.71,
       "data": "2026-12-14",
-      "var_1d": 0.001,
-      "var_5d": -0.016
+      "var_1d": -0.0031,
+      "var_5d": -0.02
     },
     {
       "simbolo": "CL=F",
       "nome": "WTI",
-      "ultimo": 77.93,
+      "ultimo": 77.49,
       "data": "2026-12-14",
-      "var_1d": 0.0095,
-      "var_5d": -0.0449
+      "var_1d": 0.0038,
+      "var_5d": -0.0503
     },
     {
       "simbolo": "BZ=F",
       "nome": "Brent",
-      "ultimo": 83.79,
+      "ultimo": 84.77,
       "data": "2026-12-14",
-      "var_1d": -0.0116,
-      "var_5d": -0.0679
+      "var_1d": 0.0,
+      "var_5d": -0.057
     },
     {
       "simbolo": "GC=F",
       "nome": "Ouro",
-      "ultimo": 3710.5,
+      "ultimo": 3687.8,
       "data": "2026-12-14",
-      "var_1d": -0.0089,
-      "var_5d": -0.0196
+      "var_1d": -0.0149,
+      "var_5d": -0.0256
     },
     {
       "simbolo": "HG=F",
       "nome": "Cobre",
-      "ultimo": 5.4,
+      "ultimo": 5.31,
       "data": "2026-12-14",
-      "var_1d": 0.0023,
-      "var_5d": -0.0123
+      "var_1d": -0.0148,
+      "var_5d": -0.0293
     },
     {
       "simbolo": "TIO=F",
@@ -131,158 +131,102 @@
     {
       "simbolo": "DX-Y.NYB",
       "nome": "Índice dólar",
-      "ultimo": 105.69,
+      "ultimo": 105.92,
       "data": "2026-12-14",
-      "var_1d": 0.0018,
-      "var_5d": 0.0101
+      "var_1d": 0.0038,
+      "var_5d": 0.0122
     },
     {
       "simbolo": "^TNX",
       "nome": "Treasury 10 anos",
-      "ultimo": 4.88,
-      "data": "2026-12-11",
-      "var_1d": -0.0093,
-      "var_5d": -0.0277
+      "ultimo": 4.86,
+      "data": "2026-12-14",
+      "var_1d": -0.0049,
+      "var_5d": -0.029
     },
     {
       "simbolo": "^VIX",
       "nome": "VIX",
-      "ultimo": 22.92,
+      "ultimo": 24.18,
       "data": "2026-12-14",
-      "var_1d": -0.0142,
-      "var_5d": -0.0146
+      "var_1d": 0.04,
+      "var_5d": 0.0396
     },
     {
       "simbolo": "EWZ",
       "nome": "ETF Brasil (NY)",
-      "ultimo": 30.24,
-      "data": "2026-12-11",
-      "var_1d": 0.0027,
-      "var_5d": -0.0292
+      "ultimo": 29.86,
+      "data": "2026-12-14",
+      "var_1d": -0.0124,
+      "var_5d": -0.0369
     },
     {
       "simbolo": "PBR",
       "nome": "Petrobras ADR",
-      "ultimo": 15.56,
-      "data": "2026-12-11",
-      "var_1d": -0.0419,
-      "var_5d": -0.0564
+      "ultimo": 15.47,
+      "data": "2026-12-14",
+      "var_1d": -0.0058,
+      "var_5d": -0.0703
     },
     {
       "simbolo": "VALE",
       "nome": "Vale ADR",
-      "ultimo": 10.08,
-      "data": "2026-12-11",
-      "var_1d": 0.0141,
-      "var_5d": -0.0147
+      "ultimo": 9.6,
+      "data": "2026-12-14",
+      "var_1d": -0.0481,
+      "var_5d": -0.0612
     },
     {
       "simbolo": "ITUB",
       "nome": "Itaú ADR",
-      "ultimo": 6.73,
-      "data": "2026-12-11",
-      "var_1d": 0.0105,
-      "var_5d": -0.0601
+      "ultimo": 6.61,
+      "data": "2026-12-14",
+      "var_1d": -0.0171,
+      "var_5d": -0.0536
     },
     {
       "simbolo": "BBD",
       "nome": "Bradesco ADR",
-      "ultimo": 2.38,
-      "data": "2026-12-11",
-      "var_1d": 0.0085,
-      "var_5d": -0.048
+      "ultimo": 2.34,
+      "data": "2026-12-14",
+      "var_1d": -0.0168,
+      "var_5d": -0.041
     },
     {
       "simbolo": "IBIT",
       "nome": "ETF Bitcoin iShares",
-      "ultimo": 26.28,
-      "data": "2026-12-11",
-      "var_1d": -0.0178,
-      "var_5d": -0.0461
+      "ultimo": 26.34,
+      "data": "2026-12-14",
+      "var_1d": 0.0025,
+      "var_5d": -0.0228
     }
   ],
   "tendencias": [
-    {
-      "ticker": "PETR4",
-      "mercado": "BR",
-      "direction": "baixa",
-      "score": 100,
-      "slope_annual_pct": -70.4,
-      "tstat": -7.32,
-      "adx": 37.2,
-      "above_sma50": false,
-      "above_sma200": false,
-      "breakout": "rompimento_baixa_20d",
-      "momentum": {
-        "m_12_1": 0.3392,
-        "m_3": -0.1899,
-        "m_1": -0.0863,
-        "m_1w": -0.0476
-      },
-      "vol": {
-        "vol_20d": 0.3395,
-        "vol_100d": 0.3821,
-        "razao": 0.8886
-      },
-      "notes": [
-        "inclinação 60d significativa (t=-7.3)",
-        "ADX 37: tendência com força",
-        "rompimento_baixa_20d"
-      ]
-    },
-    {
-      "ticker": "PRIO3",
-      "mercado": "BR",
-      "direction": "baixa",
-      "score": 100,
-      "slope_annual_pct": -23.1,
-      "tstat": -2.13,
-      "adx": 26.9,
-      "above_sma50": false,
-      "above_sma200": false,
-      "breakout": "rompimento_baixa_20d",
-      "momentum": {
-        "m_12_1": 0.5527,
-        "m_3": -0.1421,
-        "m_1": -0.1041,
-        "m_1w": -0.0822
-      },
-      "vol": {
-        "vol_20d": 0.4134,
-        "vol_100d": 0.4046,
-        "razao": 1.0218
-      },
-      "notes": [
-        "inclinação 60d significativa (t=-2.1)",
-        "ADX 27: tendência com força",
-        "rompimento_baixa_20d"
-      ]
-    },
     {
       "ticker": "MSFT",
       "mercado": "US",
       "direction": "baixa",
       "score": 100,
-      "slope_annual_pct": -35.6,
-      "tstat": -5.21,
-      "adx": 27.2,
+      "slope_annual_pct": -40.8,
+      "tstat": -6.08,
+      "adx": 28.3,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "rompimento_baixa_20d",
       "momentum": {
-        "m_12_1": 0.089,
-        "m_3": -0.1296,
-        "m_1": -0.1559,
-        "m_1w": -0.0224
+        "m_12_1": 0.0818,
+        "m_3": -0.1374,
+        "m_1": -0.1801,
+        "m_1w": -0.0649
       },
       "vol": {
-        "vol_20d": 0.3295,
-        "vol_100d": 0.3857,
-        "razao": 0.8544
+        "vol_20d": 0.3325,
+        "vol_100d": 0.3862,
+        "razao": 0.8609
       },
       "notes": [
-        "inclinação 60d significativa (t=-5.2)",
-        "ADX 27: tendência com força",
+        "inclinação 60d significativa (t=-6.1)",
+        "ADX 28: tendência com força",
         "rompimento_baixa_20d"
       ]
     },
@@ -291,27 +235,54 @@
       "mercado": "US",
       "direction": "baixa",
       "score": 100,
-      "slope_annual_pct": -98.6,
-      "tstat": -18.71,
-      "adx": 45.4,
+      "slope_annual_pct": -98.8,
+      "tstat": -19.87,
+      "adx": 46.0,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "rompimento_baixa_20d",
       "momentum": {
-        "m_12_1": -0.3374,
-        "m_3": -0.5607,
-        "m_1": -0.5083,
-        "m_1w": -0.0658
+        "m_12_1": -0.3758,
+        "m_3": -0.5425,
+        "m_1": -0.4818,
+        "m_1w": -0.0888
       },
       "vol": {
-        "vol_20d": 1.0413,
-        "vol_100d": 0.9056,
-        "razao": 1.1498
+        "vol_20d": 1.0425,
+        "vol_100d": 0.9006,
+        "razao": 1.1576
       },
       "notes": [
-        "inclinação 60d significativa (t=-18.7)",
-        "ADX 45: tendência com força",
+        "inclinação 60d significativa (t=-19.9)",
+        "ADX 46: tendência com força",
         "rompimento_baixa_20d"
+      ]
+    },
+    {
+      "ticker": "PETR4",
+      "mercado": "BR",
+      "direction": "baixa",
+      "score": 85,
+      "slope_annual_pct": -72.5,
+      "tstat": -7.92,
+      "adx": 37.2,
+      "above_sma50": false,
+      "above_sma200": false,
+      "breakout": "nenhum",
+      "momentum": {
+        "m_12_1": 0.4249,
+        "m_3": -0.1912,
+        "m_1": -0.1134,
+        "m_1w": -0.0605
+      },
+      "vol": {
+        "vol_20d": 0.3321,
+        "vol_100d": 0.3816,
+        "razao": 0.8703
+      },
+      "notes": [
+        "inclinação 60d significativa (t=-7.9)",
+        "ADX 37: tendência com força"
       ]
     },
     {
@@ -319,26 +290,53 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 85,
-      "slope_annual_pct": -53.8,
-      "tstat": -6.56,
-      "adx": 30.7,
+      "slope_annual_pct": -55.2,
+      "tstat": -6.9,
+      "adx": 30.4,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": 0.049,
-        "m_3": -0.1217,
-        "m_1": -0.0386,
+        "m_12_1": 0.0932,
+        "m_3": -0.1214,
+        "m_1": -0.0416,
+        "m_1w": -0.029
+      },
+      "vol": {
+        "vol_20d": 0.2919,
+        "vol_100d": 0.3336,
+        "razao": 0.8749
+      },
+      "notes": [
+        "inclinação 60d significativa (t=-6.9)",
+        "ADX 30: tendência com força"
+      ]
+    },
+    {
+      "ticker": "PRIO3",
+      "mercado": "BR",
+      "direction": "baixa",
+      "score": 85,
+      "slope_annual_pct": -27.4,
+      "tstat": -2.57,
+      "adx": 28.4,
+      "above_sma50": false,
+      "above_sma200": false,
+      "breakout": "nenhum",
+      "momentum": {
+        "m_12_1": 0.6123,
+        "m_3": -0.127,
+        "m_1": -0.1147,
         "m_1w": -0.0291
       },
       "vol": {
-        "vol_20d": 0.293,
-        "vol_100d": 0.3334,
-        "razao": 0.8787
+        "vol_20d": 0.4218,
+        "vol_100d": 0.4054,
+        "razao": 1.0406
       },
       "notes": [
-        "inclinação 60d significativa (t=-6.6)",
-        "ADX 31: tendência com força"
+        "inclinação 60d significativa (t=-2.6)",
+        "ADX 28: tendência com força"
       ]
     },
     {
@@ -346,25 +344,25 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 85,
-      "slope_annual_pct": -29.7,
-      "tstat": -6.99,
-      "adx": 26.9,
+      "slope_annual_pct": -30.6,
+      "tstat": -7.29,
+      "adx": 27.1,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.0641,
-        "m_3": -0.0688,
-        "m_1": -0.0416,
-        "m_1w": -0.0263
+        "m_12_1": -0.0832,
+        "m_3": -0.0667,
+        "m_1": -0.0195,
+        "m_1w": -0.0251
       },
       "vol": {
-        "vol_20d": 0.2207,
-        "vol_100d": 0.1787,
-        "razao": 1.2348
+        "vol_20d": 0.2194,
+        "vol_100d": 0.1786,
+        "razao": 1.2284
       },
       "notes": [
-        "inclinação 60d significativa (t=-7.0)",
+        "inclinação 60d significativa (t=-7.3)",
         "ADX 27: tendência com força"
       ]
     },
@@ -373,27 +371,26 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 85,
-      "slope_annual_pct": -58.1,
-      "tstat": -9.4,
+      "slope_annual_pct": -58.9,
+      "tstat": -9.69,
       "adx": 31.6,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.1508,
-        "m_3": -0.1663,
-        "m_1": -0.0552,
-        "m_1w": -0.032
+        "m_12_1": -0.1591,
+        "m_3": -0.1595,
+        "m_1": -0.0361,
+        "m_1w": -0.0306
       },
       "vol": {
-        "vol_20d": 0.3676,
-        "vol_100d": 0.2424,
-        "razao": 1.5165
+        "vol_20d": 0.351,
+        "vol_100d": 0.2422,
+        "razao": 1.4491
       },
       "notes": [
-        "inclinação 60d significativa (t=-9.4)",
-        "ADX 32: tendência com força",
-        "vol em expansão: reduzir tamanho"
+        "inclinação 60d significativa (t=-9.7)",
+        "ADX 32: tendência com força"
       ]
     },
     {
@@ -401,25 +398,25 @@
       "mercado": "US",
       "direction": "baixa",
       "score": 85,
-      "slope_annual_pct": -93.7,
-      "tstat": -19.17,
-      "adx": 44.4,
+      "slope_annual_pct": -94.3,
+      "tstat": -20.51,
+      "adx": 44.5,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.0547,
-        "m_3": -0.3955,
-        "m_1": -0.2659,
-        "m_1w": -0.0813
+        "m_12_1": -0.0815,
+        "m_3": -0.4108,
+        "m_1": -0.2478,
+        "m_1w": -0.0447
       },
       "vol": {
         "vol_20d": 1.3673,
-        "vol_100d": 0.7092,
-        "razao": 1.928
+        "vol_100d": 0.7094,
+        "razao": 1.9274
       },
       "notes": [
-        "inclinação 60d significativa (t=-19.2)",
+        "inclinação 60d significativa (t=-20.5)",
         "ADX 44: tendência com força",
         "vol em expansão: reduzir tamanho"
       ]
@@ -429,54 +426,27 @@
       "mercado": "US",
       "direction": "baixa",
       "score": 85,
-      "slope_annual_pct": -30.4,
-      "tstat": -11.27,
-      "adx": 29.5,
+      "slope_annual_pct": -32.0,
+      "tstat": -12.1,
+      "adx": 30.8,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": 0.1051,
-        "m_3": -0.0731,
-        "m_1": -0.0718,
-        "m_1w": -0.0313
+        "m_12_1": 0.0986,
+        "m_3": -0.0759,
+        "m_1": -0.0756,
+        "m_1w": -0.0294
       },
       "vol": {
-        "vol_20d": 0.2772,
-        "vol_100d": 0.1794,
-        "razao": 1.5458
+        "vol_20d": 0.2777,
+        "vol_100d": 0.1787,
+        "razao": 1.5536
       },
       "notes": [
-        "inclinação 60d significativa (t=-11.3)",
-        "ADX 30: tendência com força",
+        "inclinação 60d significativa (t=-12.1)",
+        "ADX 31: tendência com força",
         "vol em expansão: reduzir tamanho"
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "mercado": "US",
-      "direction": "baixa",
-      "score": 85,
-      "slope_annual_pct": -54.1,
-      "tstat": -16.34,
-      "adx": 25.5,
-      "above_sma50": false,
-      "above_sma200": false,
-      "breakout": "nenhum",
-      "momentum": {
-        "m_12_1": 0.1,
-        "m_3": -0.0967,
-        "m_1": -0.0721,
-        "m_1w": -0.0211
-      },
-      "vol": {
-        "vol_20d": 0.4197,
-        "vol_100d": 0.2812,
-        "razao": 1.4925
-      },
-      "notes": [
-        "inclinação 60d significativa (t=-16.3)",
-        "ADX 25: tendência com força"
       ]
     },
     {
@@ -484,26 +454,26 @@
       "mercado": "US",
       "direction": "baixa",
       "score": 85,
-      "slope_annual_pct": -97.0,
-      "tstat": -31.15,
-      "adx": 46.1,
+      "slope_annual_pct": -97.2,
+      "tstat": -32.64,
+      "adx": 45.5,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.5046,
-        "m_3": -0.4906,
-        "m_1": -0.2843,
-        "m_1w": 0.068
+        "m_12_1": -0.5143,
+        "m_3": -0.4461,
+        "m_1": -0.2704,
+        "m_1w": -0.0326
       },
       "vol": {
-        "vol_20d": 0.8471,
-        "vol_100d": 0.7658,
-        "razao": 1.1062
+        "vol_20d": 0.847,
+        "vol_100d": 0.7653,
+        "razao": 1.1068
       },
       "notes": [
-        "inclinação 60d significativa (t=-31.2)",
-        "ADX 46: tendência com força"
+        "inclinação 60d significativa (t=-32.6)",
+        "ADX 45: tendência com força"
       ]
     },
     {
@@ -594,25 +564,25 @@
       "direction": "baixa",
       "score": 65,
       "slope_annual_pct": -68.2,
-      "tstat": -21.45,
-      "adx": 19.2,
+      "tstat": -21.49,
+      "adx": 19.9,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.1041,
-        "m_3": -0.2587,
-        "m_1": -0.1,
-        "m_1w": -0.007
+        "m_12_1": -0.0893,
+        "m_3": -0.2899,
+        "m_1": -0.1317,
+        "m_1w": -0.0477
       },
       "vol": {
-        "vol_20d": 0.339,
-        "vol_100d": 0.2926,
-        "razao": 1.1587
+        "vol_20d": 0.3646,
+        "vol_100d": 0.2993,
+        "razao": 1.2184
       },
       "notes": [
         "inclinação 60d significativa (t=-21.5)",
-        "ADX 19: lateral"
+        "ADX 20: lateral"
       ]
     },
     {
@@ -620,25 +590,26 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 65,
-      "slope_annual_pct": -91.3,
-      "tstat": -11.5,
-      "adx": 21.1,
+      "slope_annual_pct": -91.4,
+      "tstat": -11.61,
+      "adx": 19.8,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.2582,
-        "m_3": -0.3289,
-        "m_1": -0.0941,
-        "m_1w": -0.002
+        "m_12_1": -0.2684,
+        "m_3": -0.3255,
+        "m_1": -0.02,
+        "m_1w": 0.0086
       },
       "vol": {
-        "vol_20d": 0.6572,
-        "vol_100d": 0.6632,
-        "razao": 0.991
+        "vol_20d": 0.6517,
+        "vol_100d": 0.6606,
+        "razao": 0.9864
       },
       "notes": [
-        "inclinação 60d significativa (t=-11.5)"
+        "inclinação 60d significativa (t=-11.6)",
+        "ADX 20: lateral"
       ]
     },
     {
@@ -646,53 +617,26 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 65,
-      "slope_annual_pct": -45.9,
-      "tstat": -4.65,
+      "slope_annual_pct": -48.4,
+      "tstat": -5.06,
       "adx": 18.4,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.0067,
-        "m_3": -0.0838,
-        "m_1": -0.07,
-        "m_1w": -0.0493
+        "m_12_1": 0.0405,
+        "m_3": -0.1006,
+        "m_1": -0.078,
+        "m_1w": -0.0342
       },
       "vol": {
-        "vol_20d": 0.341,
-        "vol_100d": 0.3883,
-        "razao": 0.8784
+        "vol_20d": 0.3352,
+        "vol_100d": 0.3884,
+        "razao": 0.8631
       },
       "notes": [
-        "inclinação 60d significativa (t=-4.6)",
+        "inclinação 60d significativa (t=-5.1)",
         "ADX 18: lateral"
-      ]
-    },
-    {
-      "ticker": "WEGE3",
-      "mercado": "BR",
-      "direction": "baixa",
-      "score": 65,
-      "slope_annual_pct": -11.0,
-      "tstat": -1.51,
-      "adx": 12.1,
-      "above_sma50": false,
-      "above_sma200": false,
-      "breakout": "rompimento_baixa_20d",
-      "momentum": {
-        "m_12_1": 0.1343,
-        "m_3": -0.0899,
-        "m_1": -0.08,
-        "m_1w": -0.0425
-      },
-      "vol": {
-        "vol_20d": 0.2521,
-        "vol_100d": 0.3374,
-        "razao": 0.7473
-      },
-      "notes": [
-        "ADX 12: lateral",
-        "rompimento_baixa_20d"
       ]
     },
     {
@@ -700,25 +644,25 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 65,
-      "slope_annual_pct": -26.5,
-      "tstat": -5.77,
-      "adx": 22.0,
+      "slope_annual_pct": -27.8,
+      "tstat": -6.2,
+      "adx": 22.2,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.0825,
-        "m_3": -0.0457,
-        "m_1": -0.0426,
-        "m_1w": -0.0214
+        "m_12_1": -0.0843,
+        "m_3": -0.0279,
+        "m_1": -0.0259,
+        "m_1w": -0.0006
       },
       "vol": {
-        "vol_20d": 0.1538,
-        "vol_100d": 0.1531,
-        "razao": 1.0046
+        "vol_20d": 0.1655,
+        "vol_100d": 0.1551,
+        "razao": 1.0669
       },
       "notes": [
-        "inclinação 60d significativa (t=-5.8)"
+        "inclinação 60d significativa (t=-6.2)"
       ]
     },
     {
@@ -726,25 +670,25 @@
       "mercado": "BR",
       "direction": "baixa",
       "score": 65,
-      "slope_annual_pct": -37.1,
-      "tstat": -7.59,
-      "adx": 17.2,
+      "slope_annual_pct": -37.4,
+      "tstat": -7.73,
+      "adx": 16.7,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.019,
-        "m_3": -0.0586,
-        "m_1": 0.0066,
-        "m_1w": -0.0036
+        "m_12_1": -0.0237,
+        "m_3": -0.0631,
+        "m_1": 0.0083,
+        "m_1w": -0.0178
       },
       "vol": {
-        "vol_20d": 0.3192,
-        "vol_100d": 0.2304,
-        "razao": 1.3855
+        "vol_20d": 0.2877,
+        "vol_100d": 0.2305,
+        "razao": 1.2483
       },
       "notes": [
-        "inclinação 60d significativa (t=-7.6)",
+        "inclinação 60d significativa (t=-7.7)",
         "ADX 17: lateral"
       ]
     },
@@ -753,27 +697,53 @@
       "mercado": "US",
       "direction": "alta",
       "score": 65,
-      "slope_annual_pct": 24.8,
-      "tstat": 7.89,
-      "adx": 12.7,
+      "slope_annual_pct": 21.9,
+      "tstat": 6.28,
+      "adx": 14.3,
       "above_sma50": false,
       "above_sma200": true,
       "breakout": "rompimento_baixa_20d",
       "momentum": {
-        "m_12_1": 0.2757,
-        "m_3": 0.0167,
-        "m_1": -0.0477,
-        "m_1w": -0.0209
+        "m_12_1": 0.2764,
+        "m_3": 0.0051,
+        "m_1": -0.0616,
+        "m_1w": -0.047
       },
       "vol": {
-        "vol_20d": 0.1929,
-        "vol_100d": 0.2488,
-        "razao": 0.7754
+        "vol_20d": 0.1978,
+        "vol_100d": 0.2493,
+        "razao": 0.7935
       },
       "notes": [
-        "inclinação 60d significativa (t=7.9)",
-        "ADX 13: lateral",
+        "inclinação 60d significativa (t=6.3)",
+        "ADX 14: lateral",
         "rompimento_baixa_20d"
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "mercado": "US",
+      "direction": "baixa",
+      "score": 65,
+      "slope_annual_pct": -55.1,
+      "tstat": -17.59,
+      "adx": 25.0,
+      "above_sma50": false,
+      "above_sma200": false,
+      "breakout": "nenhum",
+      "momentum": {
+        "m_12_1": 0.1001,
+        "m_3": -0.0985,
+        "m_1": -0.077,
+        "m_1w": -0.014
+      },
+      "vol": {
+        "vol_20d": 0.4189,
+        "vol_100d": 0.28,
+        "razao": 1.4962
+      },
+      "notes": [
+        "inclinação 60d significativa (t=-17.6)"
       ]
     },
     {
@@ -781,52 +751,26 @@
       "mercado": "US",
       "direction": "alta",
       "score": 65,
-      "slope_annual_pct": 78.7,
-      "tstat": 4.81,
-      "adx": 16.2,
+      "slope_annual_pct": 84.8,
+      "tstat": 4.92,
+      "adx": 17.8,
       "above_sma50": true,
       "above_sma200": true,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": 0.5475,
-        "m_3": 0.472,
-        "m_1": 0.076,
-        "m_1w": 0.1185
+        "m_12_1": 0.5463,
+        "m_3": 0.4872,
+        "m_1": 0.1354,
+        "m_1w": 0.1633
       },
       "vol": {
-        "vol_20d": 0.8584,
-        "vol_100d": 0.7008,
-        "razao": 1.2248
+        "vol_20d": 0.8531,
+        "vol_100d": 0.7018,
+        "razao": 1.2156
       },
       "notes": [
-        "inclinação 60d significativa (t=4.8)",
-        "ADX 16: lateral"
-      ]
-    },
-    {
-      "ticker": "MGLU3",
-      "mercado": "BR",
-      "direction": "alta",
-      "score": 50,
-      "slope_annual_pct": 192.8,
-      "tstat": 2.05,
-      "adx": 22.2,
-      "above_sma50": false,
-      "above_sma200": true,
-      "breakout": "nenhum",
-      "momentum": {
-        "m_12_1": -0.3096,
-        "m_3": 0.4529,
-        "m_1": 0.1266,
-        "m_1w": -0.13
-      },
-      "vol": {
-        "vol_20d": 1.1348,
-        "vol_100d": 1.4014,
-        "razao": 0.8098
-      },
-      "notes": [
-        "inclinação 60d significativa (t=2.0)"
+        "inclinação 60d significativa (t=4.9)",
+        "ADX 18: lateral"
       ]
     },
     {
@@ -834,141 +778,168 @@
       "mercado": "US",
       "direction": "baixa",
       "score": 40,
-      "slope_annual_pct": -48.9,
-      "tstat": -4.89,
-      "adx": 16.3,
+      "slope_annual_pct": -49.8,
+      "tstat": -5.09,
+      "adx": 15.5,
       "above_sma50": false,
       "above_sma200": true,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.0825,
-        "m_3": 0.0376,
-        "m_1": 0.0431,
-        "m_1w": 0.0107
+        "m_12_1": -0.0851,
+        "m_3": 0.0259,
+        "m_1": 0.0318,
+        "m_1w": -0.003
       },
       "vol": {
-        "vol_20d": 0.6631,
-        "vol_100d": 0.7166,
-        "razao": 0.9254
+        "vol_20d": 0.6608,
+        "vol_100d": 0.717,
+        "razao": 0.9217
       },
       "notes": [
-        "inclinação 60d significativa (t=-4.9)",
-        "ADX 16: lateral"
+        "inclinação 60d significativa (t=-5.1)",
+        "ADX 15: lateral"
+      ]
+    },
+    {
+      "ticker": "MGLU3",
+      "mercado": "BR",
+      "direction": "alta",
+      "score": 35,
+      "slope_annual_pct": 161.5,
+      "tstat": 1.84,
+      "adx": 20.7,
+      "above_sma50": false,
+      "above_sma200": true,
+      "breakout": "nenhum",
+      "momentum": {
+        "m_12_1": -0.2937,
+        "m_3": 0.4601,
+        "m_1": 0.1895,
+        "m_1w": -0.03
+      },
+      "vol": {
+        "vol_20d": 1.0876,
+        "vol_100d": 1.4023,
+        "razao": 0.7756
+      },
+      "notes": []
+    },
+    {
+      "ticker": "WEGE3",
+      "mercado": "BR",
+      "direction": "baixa",
+      "score": 35,
+      "slope_annual_pct": -11.2,
+      "tstat": -1.53,
+      "adx": 12.5,
+      "above_sma50": false,
+      "above_sma200": true,
+      "breakout": "nenhum",
+      "momentum": {
+        "m_12_1": 0.106,
+        "m_3": -0.0742,
+        "m_1": -0.0771,
+        "m_1w": -0.0291
+      },
+      "vol": {
+        "vol_20d": 0.2535,
+        "vol_100d": 0.3364,
+        "razao": 0.7537
+      },
+      "notes": [
+        "ADX 12: lateral"
       ]
     },
     {
       "ticker": "AMZN",
       "mercado": "US",
       "direction": "alta",
-      "score": 25,
-      "slope_annual_pct": 10.2,
-      "tstat": 1.97,
-      "adx": 8.8,
+      "score": 35,
+      "slope_annual_pct": 9.6,
+      "tstat": 1.87,
+      "adx": 9.0,
       "above_sma50": false,
       "above_sma200": true,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": 0.1484,
-        "m_3": -0.0045,
-        "m_1": -0.0518,
-        "m_1w": -0.0084
+        "m_12_1": 0.1614,
+        "m_3": 0.0235,
+        "m_1": -0.0493,
+        "m_1w": -0.0039
       },
       "vol": {
-        "vol_20d": 0.3964,
-        "vol_100d": 0.4157,
-        "razao": 0.9535
+        "vol_20d": 0.398,
+        "vol_100d": 0.4091,
+        "razao": 0.9726
       },
       "notes": [
         "ADX 9: lateral"
       ]
     },
     {
-      "ticker": "GME",
-      "mercado": "US",
-      "direction": "alta",
-      "score": 25,
-      "slope_annual_pct": 21.9,
-      "tstat": 1.97,
-      "adx": 17.8,
-      "above_sma50": false,
-      "above_sma200": false,
-      "breakout": "rompimento_baixa_20d",
-      "momentum": {
-        "m_12_1": 0.1551,
-        "m_3": -0.0379,
-        "m_1": -0.1859,
-        "m_1w": -0.1746
-      },
-      "vol": {
-        "vol_20d": 0.6802,
-        "vol_100d": 0.4895,
-        "razao": 1.3898
-      },
-      "notes": [
-        "ADX 18: lateral",
-        "rompimento_baixa_20d"
-      ]
-    },
-    {
       "ticker": "TSLA",
       "mercado": "US",
       "direction": "alta",
-      "score": 10,
-      "slope_annual_pct": 20.1,
-      "tstat": 1.93,
-      "adx": 16.0,
+      "score": 20,
+      "slope_annual_pct": 16.2,
+      "tstat": 1.56,
+      "adx": 15.9,
       "above_sma50": false,
       "above_sma200": false,
       "breakout": "nenhum",
       "momentum": {
-        "m_12_1": -0.1343,
-        "m_3": -0.0273,
-        "m_1": -0.1066,
-        "m_1w": -0.1497
+        "m_12_1": -0.1106,
+        "m_3": 0.0205,
+        "m_1": -0.0845,
+        "m_1w": -0.0115
       },
       "vol": {
-        "vol_20d": 0.7156,
-        "vol_100d": 0.5597,
-        "razao": 1.2786
+        "vol_20d": 0.7332,
+        "vol_100d": 0.5131,
+        "razao": 1.4292
       },
       "notes": [
         "ADX 16: lateral"
+      ]
+    },
+    {
+      "ticker": "GME",
+      "mercado": "US",
+      "direction": "lateral",
+      "score": 15,
+      "slope_annual_pct": 6.3,
+      "tstat": 0.53,
+      "adx": 20.6,
+      "above_sma50": false,
+      "above_sma200": false,
+      "breakout": "rompimento_baixa_20d",
+      "momentum": {
+        "m_12_1": 0.172,
+        "m_3": -0.0574,
+        "m_1": -0.2112,
+        "m_1w": -0.2136
+      },
+      "vol": {
+        "vol_20d": 0.6798,
+        "vol_100d": 0.4912,
+        "razao": 1.3839
+      },
+      "notes": [
+        "rompimento_baixa_20d"
       ]
     }
   ],
   "sinais_de_noticia": [
     {
-      "ticker": "CASH3",
-      "score": 0.136,
-      "n_items": 1,
-      "n_sources": 1,
-      "headlines": [
-        "BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações"
-      ],
-      "evidence": {
-        "ticker": "CASH3",
-        "n_pos": 0,
-        "n_neg": 0,
-        "ret1_after_pos": null,
-        "ret5_after_pos": null,
-        "ret1_after_neg": null,
-        "ret5_after_neg": null
-      },
-      "action": "ignorar",
-      "reasons": [
-        "uma única fonte"
-      ]
-    },
-    {
       "ticker": "BTC",
-      "score": -0.005,
-      "n_items": 9,
-      "n_sources": 3,
+      "score": 0.102,
+      "n_items": 20,
+      "n_sources": 5,
       "headlines": [
-        "BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações",
-        "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-        "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-        "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week"
+        "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+        "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+        "Worst December in 13 years? Three things to know in Bitcoin this week",
+        "Live updates: Bitcoin back on defense after snapping 9-week losing streak"
       ],
       "evidence": {
         "ticker": "BTC",
@@ -985,21 +956,21 @@
       ]
     },
     {
-      "ticker": "LINK",
-      "score": 0.0,
+      "ticker": "VALE3",
+      "score": -0.199,
       "n_items": 3,
       "n_sources": 2,
       "headlines": [
-        "Iraq's Oil Minister Rules Out Leaving OPEC — No Angle Wire™ - Howl.Link",
-        "Iraq stays in OPEC and seeks higher output despite the regional war | energynews.pro - Howl.Link",
-        "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout - Bloomberg.com"
+        "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
+        "Tempo real: Ibovespa cai e perde os 164 mil pontos com Vale (VALE3) e piora de NY; dólar sobe e fecha a R$ 5,77 - Money Times",
+        "Vale (VALE3) cai 4% e puxa Ibovespa para o negativo; o que está por trás da queda?"
       ],
       "evidence": {
-        "ticker": "LINK",
-        "n_pos": 0,
+        "ticker": "VALE3",
+        "n_pos": 4,
         "n_neg": 0,
-        "ret1_after_pos": null,
-        "ret5_after_pos": null,
+        "ret1_after_pos": -0.0044,
+        "ret5_after_pos": -0.0157,
         "ret1_after_neg": null,
         "ret5_after_neg": null
       },
@@ -1010,12 +981,14 @@
     },
     {
       "ticker": "ETH",
-      "score": 0.0,
-      "n_items": 2,
-      "n_sources": 2,
+      "score": 0.038,
+      "n_items": 4,
+      "n_sources": 4,
       "headlines": [
-        "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-        "Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters"
+        "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+        "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion – Company Announcement - Financial Times",
+        "Fundador do Ethereum afirma que não venderá suas moedas mesmo com ameaça da IA",
+        "Etherscan discloses server breach linked to Microsoft vulnerabilities"
       ],
       "evidence": {
         "ticker": "ETH",
@@ -1030,14 +1003,219 @@
       "reasons": [
         "sentimento fraco"
       ]
+    },
+    {
+      "ticker": "IVVB11",
+      "score": 0.029,
+      "n_items": 2,
+      "n_sources": 2,
+      "headlines": [
+        "De ações globais a ouro: ETFs superam 1 milhão de investidores na B3",
+        "ETFs chegam a um milhão de investidores na bolsa; veja os mais populares"
+      ],
+      "evidence": {
+        "ticker": "IVVB11",
+        "n_pos": 0,
+        "n_neg": 0,
+        "ret1_after_pos": null,
+        "ret5_after_pos": null,
+        "ret1_after_neg": null,
+        "ret5_after_neg": null
+      },
+      "action": "ignorar",
+      "reasons": [
+        "sentimento fraco"
+      ]
+    },
+    {
+      "ticker": "GOLD11",
+      "score": 0.058,
+      "n_items": 1,
+      "n_sources": 1,
+      "headlines": [
+        "ETFs chegam a um milhão de investidores na bolsa; veja os mais populares"
+      ],
+      "evidence": {
+        "ticker": "GOLD11",
+        "n_pos": 0,
+        "n_neg": 0,
+        "ret1_after_pos": null,
+        "ret5_after_pos": null,
+        "ret1_after_neg": null,
+        "ret5_after_neg": null
+      },
+      "action": "ignorar",
+      "reasons": [
+        "uma única fonte"
+      ]
+    },
+    {
+      "ticker": "BOVA11",
+      "score": 0.058,
+      "n_items": 1,
+      "n_sources": 1,
+      "headlines": [
+        "ETFs chegam a um milhão de investidores na bolsa; veja os mais populares"
+      ],
+      "evidence": {
+        "ticker": "BOVA11",
+        "n_pos": 0,
+        "n_neg": 0,
+        "ret1_after_pos": null,
+        "ret5_after_pos": null,
+        "ret1_after_neg": null,
+        "ret5_after_neg": null
+      },
+      "action": "ignorar",
+      "reasons": [
+        "uma única fonte"
+      ]
+    },
+    {
+      "ticker": "HASH11",
+      "score": 0.058,
+      "n_items": 1,
+      "n_sources": 1,
+      "headlines": [
+        "ETFs chegam a um milhão de investidores na bolsa; veja os mais populares"
+      ],
+      "evidence": {
+        "ticker": "HASH11",
+        "n_pos": 0,
+        "n_neg": 0,
+        "ret1_after_pos": null,
+        "ret5_after_pos": null,
+        "ret1_after_neg": null,
+        "ret5_after_neg": null
+      },
+      "action": "ignorar",
+      "reasons": [
+        "uma única fonte"
+      ]
+    },
+    {
+      "ticker": "LFTB11",
+      "score": 0.058,
+      "n_items": 1,
+      "n_sources": 1,
+      "headlines": [
+        "ETFs chegam a um milhão de investidores na bolsa; veja os mais populares"
+      ],
+      "evidence": {
+        "ticker": "LFTB11",
+        "n_pos": 0,
+        "n_neg": 0,
+        "ret1_after_pos": null,
+        "ret5_after_pos": null,
+        "ret1_after_neg": null,
+        "ret5_after_neg": null
+      },
+      "action": "ignorar",
+      "reasons": [
+        "uma única fonte"
+      ]
     }
   ],
   "manchetes": [
     {
-      "quando": "2026-12-14T04:45:20+00:00",
-      "fonte": "Reuters Business (via Google News)",
+      "quando": "2026-12-14T13:55:42+00:00",
+      "fonte": "Livecoins",
+      "mercado": "cripto",
+      "titulo": "Strategy compra 500 bitcoins, mas foco continua sendo recompra de STRC",
+      "sentimento": 0.55,
+      "tickers": [
+        "BTC"
+      ]
+    },
+    {
+      "quando": "2026-12-14T19:38:49+00:00",
+      "fonte": "InfoMoney",
+      "mercado": "BR",
+      "titulo": "Entidades pedem 15 dias entre divulgação e votação de relatório sobre regulação da IA",
+      "sentimento": -0.48,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T20:26:23+00:00",
+      "fonte": "Money Times",
+      "mercado": "BR",
+      "titulo": "Dólar fecha em alta de 0,41% com pressão fiscal no Brasil e expectativa de aperto monetário nos EUA",
+      "sentimento": 0.48,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T11:39:28+00:00",
+      "fonte": "Bloomberg (via Google News)",
       "mercado": "global",
-      "titulo": "Asia stocks rally into rate decisions, Nvidia test - Reuters",
+      "titulo": "India November Trade Deficit Hits Record High, Imports Surge - Bloomberg",
+      "sentimento": 0.48,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T19:24:12+00:00",
+      "fonte": "Money Times",
+      "mercado": "BR",
+      "titulo": "Ouro fecha em queda de 1,45% com dólar forte e perspectiva de alta dos juros nos EUA",
+      "sentimento": 0.39,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T19:24:46+00:00",
+      "fonte": "Money Times",
+      "mercado": "BR",
+      "titulo": "Rappi não está à venda, diz presidente",
+      "sentimento": 0.38,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T19:00:20+00:00",
+      "fonte": "Money Times",
+      "mercado": "BR",
+      "titulo": "Vale (VALE3) cai 4% e puxa Ibovespa para o negativo; o que está por trás da queda?",
+      "sentimento": -0.36,
+      "tickers": [
+        "VALE3"
+      ]
+    },
+    {
+      "quando": "2026-12-14T13:22:54+00:00",
+      "fonte": "Cointelegraph",
+      "mercado": "cripto",
+      "titulo": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+      "sentimento": 0.34,
+      "tickers": [
+        "BTC"
+      ]
+    },
+    {
+      "quando": "2026-12-14T16:45:07+00:00",
+      "fonte": "CoinDesk",
+      "mercado": "cripto",
+      "titulo": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+      "sentimento": -0.32,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T13:08:00+00:00",
+      "fonte": "Google News: petróleo e minério",
+      "mercado": "commodities",
+      "titulo": "OPEC keeps world growth projections unchanged - Breakingthenews.net",
+      "sentimento": 0.26,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T19:47:11+00:00",
+      "fonte": "InfoMoney",
+      "mercado": "BR",
+      "titulo": "Alta Energia prevê investimentos de R$ 800 milhões no Brasil",
+      "sentimento": 0.26,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T13:07:00+00:00",
+      "fonte": "Google News: petróleo e minério",
+      "mercado": "commodities",
+      "titulo": "OPEC cuts 2026 oil demand growth forecast - Breakingthenews.net",
       "sentimento": 0.26,
       "tickers": []
     },
@@ -1050,12 +1228,78 @@
       "tickers": []
     },
     {
-      "quando": "2026-12-14T04:16:25+00:00",
-      "fonte": "Financial Times (via Google News)",
+      "quando": "2026-12-14T13:16:00+00:00",
+      "fonte": "Google News Brasil: mercado",
+      "mercado": "BR",
+      "titulo": "Ibovespa abre em queda em meio ao Boletim Focus e à expectativa pela ata do Copom - TradeMap",
+      "sentimento": -0.25,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T17:49:14+00:00",
+      "fonte": "Bloomberg (via Google News)",
       "mercado": "global",
-      "titulo": "Stocks rise as traders hold out hope for ‘Santa rally’ - Financial Times",
+      "titulo": "Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles - Bloomberg",
+      "sentimento": 0.25,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T13:08:41+00:00",
+      "fonte": "Google News: petróleo e minério",
+      "mercado": "commodities",
+      "titulo": "OPEC cuts 2026 oil demand growth forecast as production rises - Crypto Briefing",
       "sentimento": 0.24,
       "tickers": []
+    },
+    {
+      "quando": "2026-12-14T20:40:59+00:00",
+      "fonte": "Money Times",
+      "mercado": "BR",
+      "titulo": "Petróleo fecha em leve alta em meio a novas tensões no Oriente Médio",
+      "sentimento": 0.24,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T18:12:04+00:00",
+      "fonte": "Bloomberg (via Google News)",
+      "mercado": "global",
+      "titulo": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001 - Bloomberg",
+      "sentimento": 0.24,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T15:21:20+00:00",
+      "fonte": "Reuters Business (via Google News)",
+      "mercado": "global",
+      "titulo": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns - Reuters",
+      "sentimento": 0.24,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T14:55:28+00:00",
+      "fonte": "Google News: petróleo e minério",
+      "mercado": "commodities",
+      "titulo": "Oil price today: OPEC cuts 2026 demand growth view as Saudi output falls - Invezz",
+      "sentimento": 0.24,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T18:30:36+00:00",
+      "fonte": "Financial Times (via Google News)",
+      "mercado": "global",
+      "titulo": "Wall Street banks bullish on Anthropic as quiet period ends - Financial Times",
+      "sentimento": 0.24,
+      "tickers": []
+    },
+    {
+      "quando": "2026-12-14T16:07:49+00:00",
+      "fonte": "Google News Brasil: mercado",
+      "mercado": "BR",
+      "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
+      "sentimento": -0.23,
+      "tickers": [
+        "VALE3"
+      ]
     },
     {
       "quando": "2026-12-14T07:17:01+00:00",
@@ -1066,181 +1310,20 @@
       "tickers": []
     },
     {
-      "quando": "2026-12-13T23:00:00+00:00",
-      "fonte": "Bloomberg (via Google News)",
-      "mercado": "global",
-      "titulo": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US - Bloomberg.com",
-      "sentimento": -0.23,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T07:15:00+00:00",
-      "fonte": "Bloomberg (via Google News)",
-      "mercado": "global",
-      "titulo": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Bloomberg.com",
+      "quando": "2026-12-14T20:16:26+00:00",
+      "fonte": "Google News Brasil: mercado",
+      "mercado": "BR",
+      "titulo": "Dólar fecha em alta, a R$ 5,77, acompanhando exterior; Bolsa recua com Vale - UOL Economia",
       "sentimento": 0.23,
       "tickers": []
     },
     {
-      "quando": "2026-12-14T06:28:01+00:00",
-      "fonte": "Google News Brasil: mercado",
-      "mercado": "BR",
-      "titulo": "Dólar cai a R$ 5,75, com inflação e ajuste fiscal; Ibovespa passa a cair - brasilagro.com.br",
+      "quando": "2026-12-14T11:17:25+00:00",
+      "fonte": "Bloomberg (via Google News)",
+      "mercado": "global",
+      "titulo": "Default Rate for Private Credit’s Small Borrowers Is Spiking Up - Bloomberg",
       "sentimento": -0.23,
       "tickers": []
-    },
-    {
-      "quando": "2026-12-14T04:53:11+00:00",
-      "fonte": "Google News: petróleo e minério",
-      "mercado": "commodities",
-      "titulo": "Brent crude oil price has formed a rare pattern pointing to a crash to $23 in 2027 - Invezz",
-      "sentimento": -0.22,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T06:29:54+00:00",
-      "fonte": "CoinDesk",
-      "mercado": "cripto",
-      "titulo": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-      "sentimento": -0.18,
-      "tickers": [
-        "BTC"
-      ]
-    },
-    {
-      "quando": "2026-12-14T00:47:38+00:00",
-      "fonte": "Google News: petróleo e minério",
-      "mercado": "commodities",
-      "titulo": "Oil Prices Today: Brent Crude Steadies After Slumping To $85 A Barrel As Oversupply Concerns Weigh On Market - NDTV Profit",
-      "sentimento": 0.17,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:43:35+00:00",
-      "fonte": "InfoMoney",
-      "mercado": "BR",
-      "titulo": "Dow Jones futuro inicia semana em alta, com balanços de Oracle e Micron no radar",
-      "sentimento": 0.17,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-13T22:02:59+00:00",
-      "fonte": "Livecoins",
-      "mercado": "cripto",
-      "titulo": "BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações",
-      "sentimento": 0.14,
-      "tickers": [
-        "CASH3",
-        "BTC"
-      ]
-    },
-    {
-      "quando": "2026-12-14T08:38:04+00:00",
-      "fonte": "Money Times",
-      "mercado": "BR",
-      "titulo": "AstraZeneca se aproxima de acordo para comprar Rhythm, de medicamentos para obesidade, por US$ 10 bilhões",
-      "sentimento": 0.12,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:00:00+00:00",
-      "fonte": "InfoMoney",
-      "mercado": "BR",
-      "titulo": "Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços",
-      "sentimento": 0.11,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-13T22:40:00+00:00",
-      "fonte": "InfoMoney",
-      "mercado": "BR",
-      "titulo": "Copersucar adota biometano no transporte de etanol marítimo",
-      "sentimento": -0.05,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:50:10+00:00",
-      "fonte": "Money Times",
-      "mercado": "BR",
-      "titulo": "Um Trump enfraquecido vai ao G20 na Flórida em busca de uma vitória",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:18:00+00:00",
-      "fonte": "Money Times",
-      "mercado": "BR",
-      "titulo": "Índia permite importação de açúcar irrestrita e isenta de impostos até julho de 2027",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:13:59+00:00",
-      "fonte": "Cointelegraph",
-      "mercado": "cripto",
-      "titulo": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "sentimento": 0,
-      "tickers": [
-        "BTC"
-      ]
-    },
-    {
-      "quando": "2026-12-14T08:05:26+00:00",
-      "fonte": "Money Times",
-      "mercado": "BR",
-      "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:03:00+00:00",
-      "fonte": "Google News: petróleo e minério",
-      "mercado": "commodities",
-      "titulo": "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year - WSJ",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:01:49+00:00",
-      "fonte": "Google News Brasil: mercado",
-      "mercado": "BR",
-      "titulo": "Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep - Exame",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:00:00+00:00",
-      "fonte": "InfoMoney",
-      "mercado": "BR",
-      "titulo": "Após tributação, Fiagros devem recorrer a “novas LCAs” em 2027",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T08:00:00+00:00",
-      "fonte": "Google News Brasil: mercado",
-      "mercado": "BR",
-      "titulo": "Ibovespa ‘de lado’ pode mascarar deterioração da bolsa em 2027 - Valor Econômico",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T07:55:02+00:00",
-      "fonte": "Money Times",
-      "mercado": "BR",
-      "titulo": "Petróleo se recupera das mínimas de quatro meses em meio ao temor de novos ataques dos Houthis",
-      "sentimento": 0,
-      "tickers": []
-    },
-    {
-      "quando": "2026-12-14T07:54:15+00:00",
-      "fonte": "CoinDesk",
-      "mercado": "cripto",
-      "titulo": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "sentimento": 0,
-      "tickers": [
-        "BTC"
-      ]
     }
   ]
 }
