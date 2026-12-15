@@ -35,3 +35,10 @@ Preços diários do monitor.db; stop na mínima do dia, alvo na máxima; Foxbit 
 - B) tudo sem porteiro: −R$ 19,27 (−3,85%) ≈ −1,4%/semana ≈ −5,9%/mês (WEGE3 −2,70 aberta; BTC −6,98 e −4,59; PETR4 −1,46; MXRF11 −5,94; PRIO3 +2,40).
 - BOVA11 comprar e segurar desde 11/11: +2,0% (≈ +0,7%/semana). CDI ≈ +0,7%.
 - Alerta sobre venda de put: BOVA11 caiu de 205 (20/10) para 163,6 (19/11). Uma venda de put mensal 5% abaixo aberta em 22/10 teria perdido ≈ 13-15% da garantia; é o "perde grande de vez em quando" da estratégia. A trava de alta (risco limitado) não teria entrado em outubro (índice acima da MM200).
+
+## Atualização em 15/12 (11/11 a 14/12; 23 pregões ≈ 4,6 semanas)
+- A) com porteiro: −R$ 6,10 (BTC 1ª parcela, semana 1) + PRIO3 27/11 (2 un. 62,60 → saída por prazo 04/12 a 60,00) −R$ 5,20; PRIO3 01/12 não executaria.
+  Total −R$ 11,30 (−2,26%) ≈ −0,5%/semana ≈ −2,1%/mês.
+- B) tudo sem porteiro: −R$ 36,33 (−7,27%) ≈ −1,6%/semana ≈ −6,8%/mês
+  (WEGE3 −6,72 aberta; BTC −7,11 e −9,89; PETR4 −1,46; MXRF11 −5,94; PRIO3 −5,20).
+- BOVA11 comprar e segurar: −4,5% (≈ −1,0%/semana). Tesouro Selic/CDI (13,75% a.a.): ≈ +1,2% (+R$ 5,90). Caixa parado sem aplicar: 0%.
