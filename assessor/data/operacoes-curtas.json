@@ -1,183 +1,34 @@
 {
-  "gerado_em": "2026-12-15T08:58:55.772731+00:00",
+  "gerado_em": "2026-12-15T20:55:50.497399+00:00",
   "setups": [
-    {
-      "ticker": "SPY",
-      "mercado": "US",
-      "ultimo": 697.43,
-      "atr": 11.5714,
-      "operacao": "venda",
-      "votos": {
-        "balanco": null,
-        "analogos": "contra",
-        "noticias": null,
-        "tendencia": "contra",
-        "intradia": "contra"
-      },
-      "a_favor": 0,
-      "contra": 3,
-      "stop": 727.64,
-      "alvo": 637.01,
-      "porteiro": {
-        "aprovada": true,
-        "motivos": [
-          "votação 0 a favor, 3 contra; tendência baixa 85; regime neutro"
-        ],
-        "bloqueios": [],
-        "estabilizacao": true,
-        "stop_estrutural": null
-      },
-      "ganho_pct": -0.0866,
-      "risco_pct": 0.0433,
-      "razao_ganho_risco": 2.0,
-      "prazo_esperado": "1 a 5 pregões",
-      "balanco": null,
-      "analogos": {
-        "ticker": "SPY",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0159,
-            "mediana": -0.0157,
-            "p_positivo": 0.4,
-            "pior": -0.1633,
-            "melhor": 0.0407,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0188,
-            "mediana": -0.0199,
-            "p_positivo": 0.27,
-            "pior": -0.1285,
-            "melhor": 0.0763,
-            "n": 15
-          },
-          "20": {
-            "media": -0.0131,
-            "mediana": -0.0132,
-            "p_positivo": 0.33,
-            "pior": -0.094,
-            "melhor": 0.0942,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "KNRI11",
-            "indice": 289,
-            "data": null,
-            "distancia": 0.095,
-            "ret_20d": -0.0132
-          },
-          {
-            "ativo": "MXRF11",
-            "indice": 393,
-            "data": null,
-            "distancia": 0.105,
-            "ret_20d": 0.0022
-          },
-          {
-            "ativo": "SPY",
-            "indice": 396,
-            "data": "2026-11-05",
-            "distancia": 0.113,
-            "ret_20d": -0.0067
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 399,
-            "data": null,
-            "distancia": 0.121,
-            "ret_20d": -0.0312
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 394,
-            "data": null,
-            "distancia": 0.122,
-            "ret_20d": -0.0171
-          },
-          {
-            "ativo": "HGLG11",
-            "indice": 309,
-            "data": null,
-            "distancia": 0.123,
-            "ret_20d": -0.0134
-          },
-          {
-            "ativo": "XPML11",
-            "indice": 392,
-            "data": null,
-            "distancia": 0.124,
-            "ret_20d": -0.0792
-          },
-          {
-            "ativo": "AAPL",
-            "indice": 213,
-            "data": null,
-            "distancia": 0.165,
-            "ret_20d": -0.0116
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 85,
-        "tstat": -12.08,
-        "adx": 30.8,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "SPY",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 697.43,
-        "gap_pct": 0.0031,
-        "vwap": 702.9561,
-        "above_vwap": false,
-        "opening_range": [
-          706.75,
-          711.64
-        ],
-        "volume_ratio": 0.9,
-        "range_vs_atr": 1.23,
-        "stop": 711.64,
-        "target": 685.86,
-        "notes": [
-          "dia já andou 1.2x o ATR: entrada tardia"
-        ]
-      }
-    },
     {
       "ticker": "BBAS3",
       "mercado": "BR",
-      "ultimo": 15.07,
-      "atr": 0.9271,
+      "ultimo": 15.01,
+      "atr": 0.8957,
       "operacao": "venda",
       "votos": {
         "balanco": "contra",
         "analogos": "neutro",
-        "noticias": null,
+        "noticias": "neutro",
         "tendencia": "contra",
         "intradia": "neutro"
       },
       "a_favor": 0,
       "contra": 2,
       "stop": 16.23,
-      "alvo": 12.75,
+      "alvo": 12.57,
       "porteiro": {
         "aprovada": true,
         "motivos": [
           "votação 0 a favor, 2 contra; tendência baixa 65; regime defensivo"
         ],
         "bloqueios": [],
-        "estabilizacao": true,
+        "estabilizacao": false,
         "stop_estrutural": null
       },
-      "ganho_pct": -0.1539,
-      "risco_pct": 0.077,
+      "ganho_pct": -0.1626,
+      "risco_pct": 0.0813,
       "razao_ganho_risco": 2.0,
       "prazo_esperado": "1 a 5 pregões",
       "balanco": {
@@ -191,7 +42,7 @@
         "EV/EBITDA": null,
         "ROE": 0.098,
         "div_liq/EBITDA": null,
-        "FCF_yield": 0.383,
+        "FCF_yield": 0.385,
         "fonte": [
           "fonte: Yahoo quoteSummary (BBAS3.SA); crescimento é o último ano, não CAGR 5 anos"
         ]
@@ -201,72 +52,72 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0356,
-            "mediana": 0.0294,
+            "media": 0.0312,
+            "mediana": 0.0459,
             "p_positivo": 0.73,
-            "pior": -0.0625,
-            "melhor": 0.1563,
+            "pior": -0.129,
+            "melhor": 0.1106,
             "n": 15
           },
           "10": {
-            "media": 0.0468,
-            "mediana": 0.0452,
+            "media": 0.0485,
+            "mediana": 0.0149,
             "p_positivo": 0.53,
-            "pior": -0.1965,
-            "melhor": 0.4014,
+            "pior": -0.1327,
+            "melhor": 0.3918,
             "n": 15
           },
           "20": {
-            "media": 0.0138,
-            "mediana": 0.0203,
-            "p_positivo": 0.6,
-            "pior": -0.3176,
-            "melhor": 0.4183,
+            "media": 0.0183,
+            "mediana": 0.01,
+            "p_positivo": 0.53,
+            "pior": -0.2849,
+            "melhor": 0.4375,
             "n": 15
           }
         },
         "examples": [
           {
             "ativo": "MGLU3",
-            "indice": 327,
+            "indice": 326,
             "data": null,
-            "distancia": 0.263,
-            "ret_20d": -0.1387
-          },
-          {
-            "ativo": "BBAS3",
-            "indice": 296,
-            "data": "2026-06-12",
-            "distancia": 0.361,
-            "ret_20d": 0.0576
+            "distancia": 0.257,
+            "ret_20d": -0.1054
           },
           {
             "ativo": "BBAS3",
             "indice": 344,
             "data": "2026-08-19",
-            "distancia": 0.371,
+            "distancia": 0.367,
             "ret_20d": 0.26
           },
           {
+            "ativo": "BBAS3",
+            "indice": 296,
+            "data": "2026-06-12",
+            "distancia": 0.368,
+            "ret_20d": 0.0576
+          },
+          {
             "ativo": "MGLU3",
-            "indice": 347,
+            "indice": 346,
             "data": null,
             "distancia": 0.374,
-            "ret_20d": 0.4183
+            "ret_20d": 0.4375
+          },
+          {
+            "ativo": "MGLU3",
+            "indice": 274,
+            "data": null,
+            "distancia": 0.382,
+            "ret_20d": -0.2849
           },
           {
             "ativo": "VALE3",
             "indice": 394,
             "data": null,
-            "distancia": 0.392,
+            "distancia": 0.397,
             "ret_20d": -0.0795
-          },
-          {
-            "ativo": "MGLU3",
-            "indice": 281,
-            "data": null,
-            "distancia": 0.398,
-            "ret_20d": -0.3176
           },
           {
             "ativo": "VALE3",
@@ -279,8 +130,165 @@
             "ativo": "VALE3",
             "indice": 343,
             "data": null,
-            "distancia": 0.433,
+            "distancia": 0.43,
             "ret_20d": 0.0203
+          }
+        ],
+        "state": null
+      },
+      "noticia": {
+        "acao": "ignorar",
+        "score": 0.089,
+        "fontes": 1,
+        "manchetes": [
+          "Comprar cripto no banco ou na exchange? O que muda com a regulação do BC"
+        ],
+        "evidencia": [
+          "uma única fonte"
+        ]
+      },
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 65,
+        "tstat": -11.73,
+        "adx": 18.7,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "BBAS3",
+        "kind": "nenhum",
+        "direction": "neutro",
+        "last": 15.0,
+        "gap_pct": -0.004,
+        "vwap": 15.0139,
+        "above_vwap": false,
+        "opening_range": [
+          14.97,
+          15.11
+        ],
+        "volume_ratio": 0.83,
+        "range_vs_atr": 0.32,
+        "stop": null,
+        "target": null,
+        "notes": []
+      }
+    },
+    {
+      "ticker": "KNRI11",
+      "mercado": "BR",
+      "ultimo": 146.48,
+      "atr": 2.9293,
+      "operacao": "venda",
+      "votos": {
+        "balanco": null,
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 149.4093,
+      "alvo": 140.62,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência baixa 65; regime defensivo"
+        ],
+        "bloqueios": [],
+        "estabilizacao": true,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.04,
+      "risco_pct": 0.02,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": null,
+      "analogos": {
+        "ticker": "KNRI11",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": 0.011,
+            "mediana": 0.0113,
+            "p_positivo": 0.6,
+            "pior": -0.0518,
+            "melhor": 0.0696,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0016,
+            "mediana": -0.006,
+            "p_positivo": 0.47,
+            "pior": -0.2437,
+            "melhor": 0.1944,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0287,
+            "mediana": 0.0046,
+            "p_positivo": 0.53,
+            "pior": -0.1697,
+            "melhor": 0.2447,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "XPML11",
+            "indice": 372,
+            "data": null,
+            "distancia": 0.063,
+            "ret_20d": -0.0119
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 358,
+            "data": null,
+            "distancia": 0.094,
+            "ret_20d": 0.0675
+          },
+          {
+            "ativo": "MSFT",
+            "indice": 316,
+            "data": null,
+            "distancia": 0.095,
+            "ret_20d": 0.2447
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 323,
+            "data": null,
+            "distancia": 0.097,
+            "ret_20d": -0.0262
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 343,
+            "data": "2026-08-18",
+            "distancia": 0.098,
+            "ret_20d": 0.0339
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 245,
+            "data": null,
+            "distancia": 0.114,
+            "ret_20d": 0.1428
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 312,
+            "data": null,
+            "distancia": 0.12,
+            "ret_20d": 0.0046
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 308,
+            "data": "2026-06-30",
+            "distancia": 0.122,
+            "ret_20d": 0.0185
           }
         ],
         "state": null
@@ -289,37 +297,664 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 65,
-        "tstat": -11.63,
-        "adx": 19.8,
+        "tstat": -7.83,
+        "adx": 16.5,
         "rompimento": "nenhum"
       },
       "intradia": {
-        "ticker": "BBAS3",
+        "ticker": "KNRI11",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 146.4,
+        "gap_pct": 0.0023,
+        "vwap": 147.3374,
+        "above_vwap": false,
+        "opening_range": [
+          146.95,
+          148.45
+        ],
+        "volume_ratio": 1.77,
+        "range_vs_atr": 0.79,
+        "stop": 148.45,
+        "target": 143.47,
+        "notes": []
+      }
+    },
+    {
+      "ticker": "MGLU3",
+      "mercado": "BR",
+      "ultimo": 8.84,
+      "atr": 1.0207,
+      "operacao": "venda",
+      "votos": {
+        "balanco": "contra",
+        "analogos": "contra",
+        "noticias": null,
+        "tendencia": "neutro",
+        "intradia": "neutro"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 9.8607,
+      "alvo": 6.8,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência alta 35; regime defensivo"
+        ],
+        "bloqueios": [],
+        "estabilizacao": false,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.2308,
+      "risco_pct": 0.1155,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": {
+        "score": 21,
+        "valuation": 11,
+        "qualidade": 0,
+        "seguranca": 10,
+        "crescimento": 0,
+        "alertas": [
+          "alavancagem alta: dívida líquida/EBITDA = 5.2x"
+        ],
+        "P/L": 33.5,
+        "EV/EBITDA": 10.4,
+        "ROE": 0.018,
+        "div_liq/EBITDA": 5.16,
+        "FCF_yield": 2.849,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (MGLU3.SA); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "MGLU3",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0143,
+            "mediana": -0.0079,
+            "p_positivo": 0.47,
+            "pior": -0.1418,
+            "melhor": 0.1061,
+            "n": 15
+          },
+          "10": {
+            "media": -0.0313,
+            "mediana": -0.0451,
+            "p_positivo": 0.27,
+            "pior": -0.1446,
+            "melhor": 0.1678,
+            "n": 15
+          },
+          "20": {
+            "media": -0.051,
+            "mediana": -0.0273,
+            "p_positivo": 0.2,
+            "pior": -0.3014,
+            "melhor": 0.3137,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "MGLU3",
+            "indice": 211,
+            "data": "2026-02-05",
+            "distancia": 0.437,
+            "ret_20d": -0.0135
+          },
+          {
+            "ativo": "PRIO3",
+            "indice": 281,
+            "data": null,
+            "distancia": 0.478,
+            "ret_20d": -0.1588
+          },
+          {
+            "ativo": "PRIO3",
+            "indice": 393,
+            "data": null,
+            "distancia": 0.5,
+            "ret_20d": -0.1053
+          },
+          {
+            "ativo": "PETR4",
+            "indice": 373,
+            "data": null,
+            "distancia": 0.524,
+            "ret_20d": 0.0627
+          },
+          {
+            "ativo": "PRIO3",
+            "indice": 364,
+            "data": null,
+            "distancia": 0.527,
+            "ret_20d": 0.1076
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 254,
+            "data": null,
+            "distancia": 0.527,
+            "ret_20d": -0.0273
+          },
+          {
+            "ativo": "PETR4",
+            "indice": 279,
+            "data": null,
+            "distancia": 0.53,
+            "ret_20d": -0.1632
+          },
+          {
+            "ativo": "BBAS3",
+            "indice": 256,
+            "data": null,
+            "distancia": 0.534,
+            "ret_20d": -0.182
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "alta",
+        "score": 35,
+        "tstat": 1.65,
+        "adx": 19.7,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "MGLU3",
         "kind": "nenhum",
         "direction": "neutro",
-        "last": 15.07,
-        "gap_pct": -0.0104,
-        "vwap": 15.0677,
-        "above_vwap": true,
+        "last": 8.83,
+        "gap_pct": 0.0024,
+        "vwap": 8.892,
+        "above_vwap": false,
         "opening_range": [
-          15.05,
-          15.31
+          8.43,
+          8.68
         ],
-        "volume_ratio": 0.42,
-        "range_vs_atr": 0.43,
+        "volume_ratio": 1.3,
+        "range_vs_atr": 0.74,
         "stop": null,
         "target": null,
         "notes": []
       }
     },
     {
-      "ticker": "ETH",
-      "mercado": "cripto",
-      "ultimo": 1383.6217,
-      "atr": 50.9777,
+      "ticker": "QQQ",
+      "mercado": "US",
+      "ultimo": 628.66,
+      "atr": 15.3743,
       "operacao": "venda",
       "votos": {
         "balanco": null,
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 657.43,
+      "alvo": 571.12,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência baixa 65; regime neutro"
+        ],
+        "bloqueios": [],
+        "estabilizacao": true,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.0915,
+      "risco_pct": 0.0458,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": null,
+      "analogos": {
+        "ticker": "QQQ",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0196,
+            "mediana": -0.019,
+            "p_positivo": 0.4,
+            "pior": -0.1633,
+            "melhor": 0.0501,
+            "n": 15
+          },
+          "10": {
+            "media": -0.0044,
+            "mediana": -0.0018,
+            "p_positivo": 0.47,
+            "pior": -0.1459,
+            "melhor": 0.1043,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0106,
+            "mediana": 0.011,
+            "p_positivo": 0.53,
+            "pior": -0.0819,
+            "melhor": 0.1462,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "GME",
+            "indice": 278,
+            "data": null,
+            "distancia": 0.12,
+            "ret_20d": -0.0267
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 399,
+            "data": "2026-11-10",
+            "distancia": 0.143,
+            "ret_20d": -0.0312
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 397,
+            "data": null,
+            "distancia": 0.144,
+            "ret_20d": -0.0719
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 299,
+            "data": null,
+            "distancia": 0.164,
+            "ret_20d": 0.011
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 399,
+            "data": null,
+            "distancia": 0.179,
+            "ret_20d": 0.0113
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 319,
+            "data": null,
+            "distancia": 0.189,
+            "ret_20d": -0.0819
+          },
+          {
+            "ativo": "SPY",
+            "indice": 244,
+            "data": null,
+            "distancia": 0.189,
+            "ret_20d": 0.0942
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 370,
+            "data": null,
+            "distancia": 0.19,
+            "ret_20d": 0.0154
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 65,
+        "tstat": -18.16,
+        "adx": 24.7,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "QQQ",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 628.23,
+        "gap_pct": 0.0091,
+        "vwap": 633.3281,
+        "above_vwap": false,
+        "opening_range": [
+          633.45,
+          639.23
+        ],
+        "volume_ratio": 4.58,
+        "range_vs_atr": 0.72,
+        "stop": 639.23,
+        "target": 612.86,
+        "notes": [
+          "volume 4.6x o normal para este horário"
+        ]
+      }
+    },
+    {
+      "ticker": "SPY",
+      "mercado": "US",
+      "ultimo": 690.23,
+      "atr": 11.6829,
+      "operacao": "venda",
+      "votos": {
+        "balanco": null,
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 727.64,
+      "alvo": 615.41,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência baixa 85; regime neutro"
+        ],
+        "bloqueios": [],
+        "estabilizacao": true,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.1084,
+      "risco_pct": 0.0542,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": null,
+      "analogos": {
+        "ticker": "SPY",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0075,
+            "mediana": 0.0089,
+            "p_positivo": 0.67,
+            "pior": -0.1633,
+            "melhor": 0.0407,
+            "n": 15
+          },
+          "10": {
+            "media": -0.015,
+            "mediana": -0.0107,
+            "p_positivo": 0.33,
+            "pior": -0.1285,
+            "melhor": 0.0763,
+            "n": 15
+          },
+          "20": {
+            "media": -0.0062,
+            "mediana": -0.009,
+            "p_positivo": 0.4,
+            "pior": -0.094,
+            "melhor": 0.0942,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "XPML11",
+            "indice": 396,
+            "data": null,
+            "distancia": 0.086,
+            "ret_20d": -0.0591
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 302,
+            "data": null,
+            "distancia": 0.106,
+            "ret_20d": 0.0466
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 396,
+            "data": null,
+            "distancia": 0.107,
+            "ret_20d": 0.0102
+          },
+          {
+            "ativo": "MXRF11",
+            "indice": 394,
+            "data": null,
+            "distancia": 0.114,
+            "ret_20d": -0.009
+          },
+          {
+            "ativo": "SPY",
+            "indice": 396,
+            "data": "2026-11-05",
+            "distancia": 0.119,
+            "ret_20d": -0.0067
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 309,
+            "data": null,
+            "distancia": 0.129,
+            "ret_20d": -0.0134
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 399,
+            "data": null,
+            "distancia": 0.156,
+            "ret_20d": -0.0312
+          },
+          {
+            "ativo": "GME",
+            "indice": 276,
+            "data": null,
+            "distancia": 0.182,
+            "ret_20d": 0.0069
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 85,
+        "tstat": -12.4,
+        "adx": 32.4,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "SPY",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 689.87,
+        "gap_pct": 0.0056,
+        "vwap": 693.4153,
+        "above_vwap": false,
+        "opening_range": [
+          697.52,
+          701.89
+        ],
+        "volume_ratio": 1.95,
+        "range_vs_atr": 1.03,
+        "stop": 701.89,
+        "target": 678.19,
+        "notes": [
+          "volume 2.0x o normal para este horário"
+        ]
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "mercado": "US",
+      "ultimo": 367.5877,
+      "atr": 19.185,
+      "operacao": "venda",
+      "votos": {
+        "balanco": "contra",
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "neutro",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 386.7727,
+      "alvo": 329.22,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência alta 20; regime neutro"
+        ],
+        "bloqueios": [],
+        "estabilizacao": false,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.1044,
+      "risco_pct": 0.0522,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": {
+        "score": 29,
+        "valuation": 0,
+        "qualidade": 4,
+        "seguranca": 25,
+        "crescimento": 0,
+        "alertas": [],
+        "P/L": 382.9,
+        "EV/EBITDA": 139.2,
+        "ROE": 0.042,
+        "div_liq/EBITDA": -2.84,
+        "FCF_yield": 0.013,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (TSLA); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "TSLA",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0139,
+            "mediana": -0.0216,
+            "p_positivo": 0.4,
+            "pior": -0.0612,
+            "melhor": 0.0501,
+            "n": 15
+          },
+          "10": {
+            "media": -0.0302,
+            "mediana": -0.0135,
+            "p_positivo": 0.27,
+            "pior": -0.224,
+            "melhor": 0.1043,
+            "n": 15
+          },
+          "20": {
+            "media": -0.0155,
+            "mediana": -0.0192,
+            "p_positivo": 0.4,
+            "pior": -0.16,
+            "melhor": 0.1462,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "KNRI11",
+            "indice": 298,
+            "data": null,
+            "distancia": 0.075,
+            "ret_20d": -0.0099
+          },
+          {
+            "ativo": "GME",
+            "indice": 272,
+            "data": null,
+            "distancia": 0.078,
+            "ret_20d": -0.0384
+          },
+          {
+            "ativo": "SPY",
+            "indice": 244,
+            "data": null,
+            "distancia": 0.089,
+            "ret_20d": 0.0942
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 363,
+            "data": null,
+            "distancia": 0.102,
+            "ret_20d": 0.0582
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 311,
+            "data": null,
+            "distancia": 0.103,
+            "ret_20d": -0.0192
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 400,
+            "data": null,
+            "distancia": 0.108,
+            "ret_20d": -0.0837
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 398,
+            "data": null,
+            "distancia": 0.121,
+            "ret_20d": -0.0918
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 315,
+            "data": "2026-07-14",
+            "distancia": 0.122,
+            "ret_20d": -0.16
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "alta",
+        "score": 20,
+        "tstat": 1.36,
+        "adx": 15.4,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "TSLA",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 367.178,
+        "gap_pct": 0.0366,
+        "vwap": 369.1406,
+        "above_vwap": false,
+        "opening_range": [
+          369.6,
+          379.02
+        ],
+        "volume_ratio": 4.89,
+        "range_vs_atr": 0.7,
+        "stop": 379.02,
+        "target": 347.99,
+        "notes": [
+          "gap de +3.7% na abertura",
+          "volume 4.9x o normal para este horário"
+        ]
+      }
+    },
+    {
+      "ticker": "VALE3",
+      "mercado": "BR",
+      "ultimo": 55.2,
+      "atr": 1.4671,
+      "operacao": "venda",
+      "votos": {
+        "balanco": "neutro",
         "analogos": "neutro",
         "noticias": "neutro",
         "tendencia": "contra",
@@ -327,8 +962,347 @@
       },
       "a_favor": 0,
       "contra": 2,
-      "stop": 1469.0899,
-      "alvo": 1212.69,
+      "stop": 58.99,
+      "alvo": 47.62,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência baixa 65; regime defensivo"
+        ],
+        "bloqueios": [],
+        "estabilizacao": true,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.1373,
+      "risco_pct": 0.0687,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": {
+        "score": 54,
+        "valuation": 18,
+        "qualidade": 14,
+        "seguranca": 22,
+        "crescimento": 0,
+        "alertas": [],
+        "P/L": 99.8,
+        "EV/EBITDA": 4.5,
+        "ROE": 0.012,
+        "div_liq/EBITDA": 1.2,
+        "FCF_yield": 0.212,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (VALE3.SA); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "VALE3",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": 0.0405,
+            "mediana": 0.0424,
+            "p_positivo": 0.8,
+            "pior": -0.0936,
+            "melhor": 0.1563,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0697,
+            "mediana": 0.0426,
+            "p_positivo": 0.6,
+            "pior": -0.0712,
+            "melhor": 0.4014,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0343,
+            "mediana": 0.0207,
+            "p_positivo": 0.6,
+            "pior": -0.2849,
+            "melhor": 0.4183,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "VALE3",
+            "indice": 394,
+            "data": "2026-10-30",
+            "distancia": 0.146,
+            "ret_20d": -0.0795
+          },
+          {
+            "ativo": "BBAS3",
+            "indice": 344,
+            "data": null,
+            "distancia": 0.171,
+            "ret_20d": 0.26
+          },
+          {
+            "ativo": "MGLU3",
+            "indice": 246,
+            "data": null,
+            "distancia": 0.255,
+            "ret_20d": 0.01
+          },
+          {
+            "ativo": "WEGE3",
+            "indice": 281,
+            "data": null,
+            "distancia": 0.26,
+            "ret_20d": 0.0633
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 372,
+            "data": "2026-09-29",
+            "distancia": 0.271,
+            "ret_20d": -0.1182
+          },
+          {
+            "ativo": "BBAS3",
+            "indice": 271,
+            "data": null,
+            "distancia": 0.307,
+            "ret_20d": -0.1162
+          },
+          {
+            "ativo": "ITUB4",
+            "indice": 345,
+            "data": null,
+            "distancia": 0.325,
+            "ret_20d": 0.1285
+          },
+          {
+            "ativo": "MGLU3",
+            "indice": 274,
+            "data": null,
+            "distancia": 0.335,
+            "ret_20d": -0.2849
+          }
+        ],
+        "state": null
+      },
+      "noticia": {
+        "acao": "ignorar",
+        "score": -0.107,
+        "fontes": 1,
+        "manchetes": [
+          "Ibovespa fecha em queda de 0,98% com pressão de Vale (VALE3) e bancos; dólar sobe - Money Times",
+          "Ibovespa perde quase 15 mil pontos em dezembro e Vale (VALE3) despenca 4,33% - Suno - Investimentos Inteligentes"
+        ],
+        "evidencia": [
+          "uma única fonte"
+        ]
+      },
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 65,
+        "tstat": -21.47,
+        "adx": 20.6,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "VALE3",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 55.18,
+        "gap_pct": 0.0052,
+        "vwap": 55.6459,
+        "above_vwap": false,
+        "opening_range": [
+          55.63,
+          55.94
+        ],
+        "volume_ratio": 0.77,
+        "range_vs_atr": 0.66,
+        "stop": 55.94,
+        "target": 53.71,
+        "notes": [
+          "volume fraco: setup sem confirmação"
+        ]
+      }
+    },
+    {
+      "ticker": "WEGE3",
+      "mercado": "BR",
+      "ultimo": 46.93,
+      "atr": 1.3364,
+      "operacao": "venda",
+      "votos": {
+        "balanco": "neutro",
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 49.44,
+      "alvo": 41.91,
+      "porteiro": {
+        "aprovada": true,
+        "motivos": [
+          "votação 0 a favor, 2 contra; tendência baixa 65; regime defensivo"
+        ],
+        "bloqueios": [],
+        "estabilizacao": true,
+        "stop_estrutural": null
+      },
+      "ganho_pct": -0.107,
+      "risco_pct": 0.0535,
+      "razao_ganho_risco": 2.0,
+      "prazo_esperado": "1 a 5 pregões",
+      "balanco": {
+        "score": 59,
+        "valuation": 2,
+        "qualidade": 27,
+        "seguranca": 25,
+        "crescimento": 5,
+        "alertas": [],
+        "P/L": 30.9,
+        "EV/EBITDA": 22.8,
+        "ROE": 0.32,
+        "div_liq/EBITDA": -0.21,
+        "FCF_yield": 0.031,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (WEGE3.SA); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "WEGE3",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0147,
+            "mediana": -0.0392,
+            "p_positivo": 0.4,
+            "pior": -0.1096,
+            "melhor": 0.0758,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0022,
+            "mediana": -0.0032,
+            "p_positivo": 0.47,
+            "pior": -0.2062,
+            "melhor": 0.1176,
+            "n": 15
+          },
+          "20": {
+            "media": -0.0012,
+            "mediana": 0.0386,
+            "p_positivo": 0.6,
+            "pior": -0.2245,
+            "melhor": 0.1127,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "ITUB4",
+            "indice": 270,
+            "data": null,
+            "distancia": 0.091,
+            "ret_20d": -0.0732
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 309,
+            "data": null,
+            "distancia": 0.107,
+            "ret_20d": -0.0375
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 339,
+            "data": null,
+            "distancia": 0.123,
+            "ret_20d": 0.069
+          },
+          {
+            "ativo": "WEGE3",
+            "indice": 288,
+            "data": "2026-06-01",
+            "distancia": 0.131,
+            "ret_20d": 0.0909
+          },
+          {
+            "ativo": "ITUB4",
+            "indice": 336,
+            "data": null,
+            "distancia": 0.132,
+            "ret_20d": 0.0287
+          },
+          {
+            "ativo": "ITUB4",
+            "indice": 294,
+            "data": null,
+            "distancia": 0.136,
+            "ret_20d": 0.0643
+          },
+          {
+            "ativo": "WEGE3",
+            "indice": 322,
+            "data": "2026-07-20",
+            "distancia": 0.14,
+            "ret_20d": 0.1127
+          },
+          {
+            "ativo": "MGLU3",
+            "indice": 263,
+            "data": null,
+            "distancia": 0.144,
+            "ret_20d": -0.2245
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 65,
+        "tstat": -1.66,
+        "adx": 13.4,
+        "rompimento": "rompimento_baixa_20d"
+      },
+      "intradia": {
+        "ticker": "WEGE3",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 46.92,
+        "gap_pct": -0.0088,
+        "vwap": 46.9832,
+        "above_vwap": false,
+        "opening_range": [
+          47.26,
+          47.83
+        ],
+        "volume_ratio": 0.65,
+        "range_vs_atr": 0.99,
+        "stop": 47.83,
+        "target": 45.58,
+        "notes": [
+          "volume fraco: setup sem confirmação"
+        ]
+      }
+    },
+    {
+      "ticker": "XPML11",
+      "mercado": "BR",
+      "ultimo": 85.47,
+      "atr": 2.1021,
+      "operacao": "venda",
+      "votos": {
+        "balanco": null,
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 2,
+      "stop": 89.41,
+      "alvo": 77.59,
       "porteiro": {
         "aprovada": true,
         "motivos": [
@@ -338,10 +1312,1065 @@
         "estabilizacao": true,
         "stop_estrutural": null
       },
-      "ganho_pct": -0.1235,
-      "risco_pct": 0.0618,
+      "ganho_pct": -0.0922,
+      "risco_pct": 0.0461,
       "razao_ganho_risco": 2.0,
       "prazo_esperado": "1 a 5 pregões",
+      "balanco": null,
+      "analogos": {
+        "ticker": "XPML11",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": 0.0003,
+            "mediana": 0.0281,
+            "p_positivo": 0.67,
+            "pior": -0.1633,
+            "melhor": 0.1456,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0035,
+            "mediana": 0.0072,
+            "p_positivo": 0.53,
+            "pior": -0.1285,
+            "melhor": 0.1822,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0111,
+            "mediana": 0.0322,
+            "p_positivo": 0.6,
+            "pior": -0.0916,
+            "melhor": 0.0765,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "BTC",
+            "indice": 221,
+            "data": null,
+            "distancia": 0.145,
+            "ret_20d": -0.0022
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 401,
+            "data": "2026-11-11",
+            "distancia": 0.166,
+            "ret_20d": -0.0525
+          },
+          {
+            "ativo": "GME",
+            "indice": 285,
+            "data": null,
+            "distancia": 0.17,
+            "ret_20d": 0.0401
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 319,
+            "data": null,
+            "distancia": 0.173,
+            "ret_20d": -0.0819
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 303,
+            "data": null,
+            "distancia": 0.174,
+            "ret_20d": 0.0447
+          },
+          {
+            "ativo": "SOL",
+            "indice": 224,
+            "data": null,
+            "distancia": 0.204,
+            "ret_20d": 0.0765
+          },
+          {
+            "ativo": "XPML11",
+            "indice": 369,
+            "data": "2026-09-24",
+            "distancia": 0.204,
+            "ret_20d": 0.0707
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 399,
+            "data": null,
+            "distancia": 0.205,
+            "ret_20d": 0.0113
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 85,
+        "tstat": -10.01,
+        "adx": 31.9,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "XPML11",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 85.47,
+        "gap_pct": -0.0009,
+        "vwap": 85.9432,
+        "above_vwap": false,
+        "opening_range": [
+          85.67,
+          86.67
+        ],
+        "volume_ratio": 1.04,
+        "range_vs_atr": 0.59,
+        "stop": 86.67,
+        "target": 83.37,
+        "notes": []
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "mercado": "US",
+      "ultimo": 328.29,
+      "atr": 6.7529,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": "a_favor",
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "a_favor",
+        "intradia": "contra"
+      },
+      "a_favor": 2,
+      "contra": 1,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
+      "balanco": {
+        "score": 64,
+        "valuation": 2,
+        "qualidade": 30,
+        "seguranca": 22,
+        "crescimento": 10,
+        "alertas": [],
+        "P/L": 36.1,
+        "EV/EBITDA": 28.0,
+        "ROE": 1.179,
+        "div_liq/EBITDA": 0.22,
+        "FCF_yield": 0.03,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (AAPL); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "AAPL",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0051,
+            "mediana": -0.0058,
+            "p_positivo": 0.4,
+            "pior": -0.1829,
+            "melhor": 0.0911,
+            "n": 15
+          },
+          "10": {
+            "media": -0.0118,
+            "mediana": -0.0072,
+            "p_positivo": 0.47,
+            "pior": -0.2479,
+            "melhor": 0.0787,
+            "n": 15
+          },
+          "20": {
+            "media": -0.0337,
+            "mediana": -0.0033,
+            "p_positivo": 0.47,
+            "pior": -0.266,
+            "melhor": 0.0856,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "BOVA11",
+            "indice": 275,
+            "data": null,
+            "distancia": 0.073,
+            "ret_20d": -0.0293
+          },
+          {
+            "ativo": "BTC",
+            "indice": 352,
+            "data": null,
+            "distancia": 0.076,
+            "ret_20d": -0.1907
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 325,
+            "data": null,
+            "distancia": 0.095,
+            "ret_20d": 0.0522
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 382,
+            "data": null,
+            "distancia": 0.102,
+            "ret_20d": -0.0421
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 202,
+            "data": null,
+            "distancia": 0.105,
+            "ret_20d": -0.0337
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 206,
+            "data": null,
+            "distancia": 0.122,
+            "ret_20d": 0.0525
+          },
+          {
+            "ativo": "BOVA11",
+            "indice": 295,
+            "data": null,
+            "distancia": 0.124,
+            "ret_20d": 0.0065
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 394,
+            "data": null,
+            "distancia": 0.13,
+            "ret_20d": -0.266
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "alta",
+        "score": 55,
+        "tstat": 4.78,
+        "adx": 16.2,
+        "rompimento": "rompimento_baixa_20d"
+      },
+      "intradia": {
+        "ticker": "AAPL",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 328.145,
+        "gap_pct": -0.0012,
+        "vwap": 329.4271,
+        "above_vwap": false,
+        "opening_range": [
+          330.35,
+          333.37
+        ],
+        "volume_ratio": 2.09,
+        "range_vs_atr": 0.78,
+        "stop": 333.37,
+        "target": 321.39,
+        "notes": [
+          "volume 2.1x o normal para este horário"
+        ]
+      }
+    },
+    {
+      "ticker": "AMC",
+      "mercado": "US",
+      "ultimo": 3.745,
+      "atr": 0.2043,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": "contra",
+        "analogos": "contra",
+        "noticias": null,
+        "tendencia": "a_favor",
+        "intradia": "contra"
+      },
+      "a_favor": 1,
+      "contra": 3,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
+      "balanco": {
+        "score": 38,
+        "valuation": 11,
+        "qualidade": 2,
+        "seguranca": 10,
+        "crescimento": 15,
+        "alertas": [
+          "lucro negativo ou nulo",
+          "alavancagem alta: dívida líquida/EBITDA = 8.6x"
+        ],
+        "P/L": -5.3,
+        "EV/EBITDA": 12.8,
+        "ROE": -0.188,
+        "div_liq/EBITDA": 8.59,
+        "FCF_yield": 0.122,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (AMC); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "AMC",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0232,
+            "mediana": -0.0298,
+            "p_positivo": 0.27,
+            "pior": -0.1647,
+            "melhor": 0.1355,
+            "n": 15
+          },
+          "10": {
+            "media": -0.0243,
+            "mediana": -0.0308,
+            "p_positivo": 0.2,
+            "pior": -0.0962,
+            "melhor": 0.0728,
+            "n": 15
+          },
+          "20": {
+            "media": -0.014,
+            "mediana": -0.0358,
+            "p_positivo": 0.33,
+            "pior": -0.1596,
+            "melhor": 0.106,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "AMC",
+            "indice": 401,
+            "data": "2026-11-12",
+            "distancia": 0.348,
+            "ret_20d": 0.1018
+          },
+          {
+            "ativo": "SOL",
+            "indice": 312,
+            "data": null,
+            "distancia": 0.363,
+            "ret_20d": -0.0175
+          },
+          {
+            "ativo": "BOVA11",
+            "indice": 254,
+            "data": null,
+            "distancia": 0.449,
+            "ret_20d": -0.0859
+          },
+          {
+            "ativo": "ETH",
+            "indice": 315,
+            "data": null,
+            "distancia": 0.454,
+            "ret_20d": -0.1114
+          },
+          {
+            "ativo": "AMC",
+            "indice": 324,
+            "data": "2026-07-27",
+            "distancia": 0.455,
+            "ret_20d": 0.0637
+          },
+          {
+            "ativo": "BOVA11",
+            "indice": 222,
+            "data": null,
+            "distancia": 0.456,
+            "ret_20d": -0.0457
+          },
+          {
+            "ativo": "BTC",
+            "indice": 315,
+            "data": null,
+            "distancia": 0.459,
+            "ret_20d": -0.0509
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 276,
+            "data": null,
+            "distancia": 0.471,
+            "ret_20d": -0.0571
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "alta",
+        "score": 65,
+        "tstat": 5.2,
+        "adx": 19.5,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "AMC",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 3.765,
+        "gap_pct": 0.0187,
+        "vwap": 3.8378,
+        "above_vwap": false,
+        "opening_range": [
+          3.79,
+          3.9199
+        ],
+        "volume_ratio": 1.64,
+        "range_vs_atr": 0.93,
+        "stop": 3.92,
+        "target": 3.56,
+        "notes": [
+          "gap de +1.9% na abertura"
+        ]
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "mercado": "US",
+      "ultimo": 251.47,
+      "atr": 8.0643,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": "neutro",
+        "analogos": "neutro",
+        "noticias": null,
+        "tendencia": "neutro",
+        "intradia": "contra"
+      },
+      "a_favor": 0,
+      "contra": 1,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
+      "balanco": {
+        "score": 56,
+        "valuation": 5,
+        "qualidade": 19,
+        "seguranca": 22,
+        "crescimento": 10,
+        "alertas": [],
+        "P/L": 35.0,
+        "EV/EBITDA": 15.8,
+        "ROE": 0.127,
+        "div_liq/EBITDA": 1.04,
+        "FCF_yield": 0.062,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (AMZN); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "AMZN",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": -0.0064,
+            "mediana": -0.0034,
+            "p_positivo": 0.47,
+            "pior": -0.1241,
+            "melhor": 0.0805,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0008,
+            "mediana": 0.0,
+            "p_positivo": 0.47,
+            "pior": -0.1207,
+            "melhor": 0.0655,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0102,
+            "mediana": -0.0011,
+            "p_positivo": 0.47,
+            "pior": -0.09,
+            "melhor": 0.1295,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "KNRI11",
+            "indice": 335,
+            "data": null,
+            "distancia": 0.047,
+            "ret_20d": 0.0271
+          },
+          {
+            "ativo": "AAPL",
+            "indice": 245,
+            "data": null,
+            "distancia": 0.052,
+            "ret_20d": 0.0615
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 236,
+            "data": null,
+            "distancia": 0.058,
+            "ret_20d": 0.1295
+          },
+          {
+            "ativo": "BOVA11",
+            "indice": 326,
+            "data": null,
+            "distancia": 0.077,
+            "ret_20d": -0.0153
+          },
+          {
+            "ativo": "AMZN",
+            "indice": 394,
+            "data": "2026-11-03",
+            "distancia": 0.082,
+            "ret_20d": 0.047
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 374,
+            "data": null,
+            "distancia": 0.092,
+            "ret_20d": 0.0184
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 319,
+            "data": null,
+            "distancia": 0.099,
+            "ret_20d": 0.1069
+          },
+          {
+            "ativo": "AMZN",
+            "indice": 206,
+            "data": "2026-02-04",
+            "distancia": 0.103,
+            "ret_20d": -0.0603
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "alta",
+        "score": 35,
+        "tstat": 1.8,
+        "adx": 8.8,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "AMZN",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 251.16,
+        "gap_pct": 0.0184,
+        "vwap": 254.1809,
+        "above_vwap": false,
+        "opening_range": [
+          255.35,
+          259.52
+        ],
+        "volume_ratio": 1.12,
+        "range_vs_atr": 1.04,
+        "stop": 259.52,
+        "target": 243.1,
+        "notes": [
+          "gap de +1.8% na abertura"
+        ]
+      }
+    },
+    {
+      "ticker": "BOVA11",
+      "mercado": "BR",
+      "ultimo": 160.58,
+      "atr": 3.53,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": null,
+        "analogos": "a_favor",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 1,
+      "contra": 2,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
+      "balanco": null,
+      "analogos": {
+        "ticker": "BOVA11",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": 0.0399,
+            "mediana": 0.0279,
+            "p_positivo": 0.67,
+            "pior": -0.1164,
+            "melhor": 0.2753,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0421,
+            "mediana": 0.043,
+            "p_positivo": 0.67,
+            "pior": -0.1864,
+            "melhor": 0.4642,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0814,
+            "mediana": 0.0765,
+            "p_positivo": 0.73,
+            "pior": -0.2452,
+            "melhor": 0.5208,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "AMZN",
+            "indice": 237,
+            "data": null,
+            "distancia": 0.062,
+            "ret_20d": 0.2089
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 242,
+            "data": null,
+            "distancia": 0.093,
+            "ret_20d": 0.293
+          },
+          {
+            "ativo": "GME",
+            "indice": 303,
+            "data": null,
+            "distancia": 0.096,
+            "ret_20d": 0.0076
+          },
+          {
+            "ativo": "MSFT",
+            "indice": 229,
+            "data": null,
+            "distancia": 0.109,
+            "ret_20d": -0.0775
+          },
+          {
+            "ativo": "PLTR",
+            "indice": 205,
+            "data": null,
+            "distancia": 0.119,
+            "ret_20d": -0.0297
+          },
+          {
+            "ativo": "AMZN",
+            "indice": 325,
+            "data": null,
+            "distancia": 0.12,
+            "ret_20d": 0.1308
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 238,
+            "data": null,
+            "distancia": 0.12,
+            "ret_20d": 0.0146
+          },
+          {
+            "ativo": "AMZN",
+            "indice": 392,
+            "data": null,
+            "distancia": 0.127,
+            "ret_20d": 0.0765
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 100,
+        "tstat": -7.24,
+        "adx": 30.3,
+        "rompimento": "rompimento_baixa_20d"
+      },
+      "intradia": {
+        "ticker": "BOVA11",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 160.53,
+        "gap_pct": -0.0002,
+        "vwap": 161.1304,
+        "above_vwap": false,
+        "opening_range": [
+          160.86,
+          161.44
+        ],
+        "volume_ratio": 1.06,
+        "range_vs_atr": 0.52,
+        "stop": 161.44,
+        "target": 157.0,
+        "notes": []
+      }
+    },
+    {
+      "ticker": "BTC",
+      "mercado": "cripto",
+      "ultimo": 45710.2975,
+      "atr": 2173.8096,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": null,
+        "analogos": "neutro",
+        "noticias": "neutro",
+        "tendencia": "contra",
+        "intradia": "neutro"
+      },
+      "a_favor": 0,
+      "contra": 1,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
+      "balanco": null,
+      "analogos": {
+        "ticker": "BTC",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": 0.0127,
+            "mediana": 0.0268,
+            "p_positivo": 0.53,
+            "pior": -0.2292,
+            "melhor": 0.2054,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0387,
+            "mediana": 0.0581,
+            "p_positivo": 0.6,
+            "pior": -0.0828,
+            "melhor": 0.2468,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0057,
+            "mediana": -0.0038,
+            "p_positivo": 0.47,
+            "pior": -0.2409,
+            "melhor": 0.252,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "COIN",
+            "indice": 218,
+            "data": null,
+            "distancia": 0.291,
+            "ret_20d": 0.252
+          },
+          {
+            "ativo": "AMC",
+            "indice": 200,
+            "data": null,
+            "distancia": 0.327,
+            "ret_20d": -0.2
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 211,
+            "data": null,
+            "distancia": 0.399,
+            "ret_20d": 0.0894
+          },
+          {
+            "ativo": "MSFT",
+            "indice": 218,
+            "data": null,
+            "distancia": 0.405,
+            "ret_20d": -0.0038
+          },
+          {
+            "ativo": "TSLA",
+            "indice": 324,
+            "data": null,
+            "distancia": 0.415,
+            "ret_20d": 0.1285
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 315,
+            "data": null,
+            "distancia": 0.459,
+            "ret_20d": -0.0153
+          },
+          {
+            "ativo": "ETH",
+            "indice": 376,
+            "data": null,
+            "distancia": 0.459,
+            "ret_20d": -0.1531
+          },
+          {
+            "ativo": "ETH",
+            "indice": 225,
+            "data": null,
+            "distancia": 0.466,
+            "ret_20d": 0.1664
+          }
+        ],
+        "state": null
+      },
+      "noticia": {
+        "acao": "ignorar",
+        "score": 0.098,
+        "fontes": 6,
+        "manchetes": [
+          "Binance e Circle sorteiam viagem VIP para jogo do Chelsea em Londres e distribuem USDC",
+          "Juros altos e dólar forte podem derrubar ouro em até 15% em 2027 após queda de 16% em 2026: “pior ano desde 2013”"
+        ],
+        "evidencia": [
+          "sentimento fraco"
+        ]
+      },
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 85,
+        "tstat": -24.45,
+        "adx": 44.6,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "BTC",
+        "kind": "nenhum",
+        "direction": "neutro",
+        "last": 45386.2695,
+        "gap_pct": 0.0002,
+        "vwap": 44962.0097,
+        "above_vwap": true,
+        "opening_range": [
+          45567.2305,
+          45871.5781
+        ],
+        "volume_ratio": 2.67,
+        "range_vs_atr": 1.13,
+        "stop": null,
+        "target": null,
+        "notes": [
+          "volume 2.7x o normal para este horário"
+        ]
+      }
+    },
+    {
+      "ticker": "COIN",
+      "mercado": "US",
+      "ultimo": 90.69,
+      "atr": 7.4964,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": "contra",
+        "analogos": "a_favor",
+        "noticias": null,
+        "tendencia": "contra",
+        "intradia": "contra"
+      },
+      "a_favor": 1,
+      "contra": 3,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
+      "balanco": {
+        "score": 38,
+        "valuation": 9,
+        "qualidade": 4,
+        "seguranca": 25,
+        "crescimento": 0,
+        "alertas": [],
+        "P/L": 16.1,
+        "EV/EBITDA": 67.6,
+        "ROE": 0.107,
+        "div_liq/EBITDA": -7.13,
+        "FCF_yield": 0.069,
+        "fonte": [
+          "fonte: Yahoo quoteSummary (COIN); crescimento é o último ano, não CAGR 5 anos"
+        ]
+      },
+      "analogos": {
+        "ticker": "COIN",
+        "n": 15,
+        "horizons": {
+          "5": {
+            "media": 0.0412,
+            "mediana": 0.0109,
+            "p_positivo": 0.67,
+            "pior": -0.2012,
+            "melhor": 0.3061,
+            "n": 15
+          },
+          "10": {
+            "media": 0.0418,
+            "mediana": 0.0358,
+            "p_positivo": 0.6,
+            "pior": -0.2603,
+            "melhor": 0.5714,
+            "n": 15
+          },
+          "20": {
+            "media": 0.0623,
+            "mediana": 0.0729,
+            "p_positivo": 0.67,
+            "pior": -0.2582,
+            "melhor": 0.6735,
+            "n": 15
+          }
+        },
+        "examples": [
+          {
+            "ativo": "AMC",
+            "indice": 212,
+            "data": null,
+            "distancia": 0.164,
+            "ret_20d": -0.1066
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 317,
+            "data": null,
+            "distancia": 0.192,
+            "ret_20d": 0.0326
+          },
+          {
+            "ativo": "COIN",
+            "indice": 209,
+            "data": "2026-02-09",
+            "distancia": 0.201,
+            "ret_20d": 0.175
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 205,
+            "data": null,
+            "distancia": 0.268,
+            "ret_20d": 0.0989
+          },
+          {
+            "ativo": "SOL",
+            "indice": 375,
+            "data": null,
+            "distancia": 0.379,
+            "ret_20d": -0.1839
+          },
+          {
+            "ativo": "AMC",
+            "indice": 243,
+            "data": null,
+            "distancia": 0.391,
+            "ret_20d": 0.6735
+          },
+          {
+            "ativo": "COIN",
+            "indice": 243,
+            "data": "2026-03-30",
+            "distancia": 0.405,
+            "ret_20d": 0.2072
+          },
+          {
+            "ativo": "ETH",
+            "indice": 375,
+            "data": null,
+            "distancia": 0.413,
+            "ret_20d": -0.1389
+          }
+        ],
+        "state": null
+      },
+      "noticia": null,
+      "tendencia": {
+        "direcao": "baixa",
+        "score": 85,
+        "tstat": -33.53,
+        "adx": 45.3,
+        "rompimento": "nenhum"
+      },
+      "intradia": {
+        "ticker": "COIN",
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 90.66,
+        "gap_pct": -0.0078,
+        "vwap": 90.7719,
+        "above_vwap": false,
+        "opening_range": [
+          92.71,
+          94.4
+        ],
+        "volume_ratio": 1.03,
+        "range_vs_atr": 0.74,
+        "stop": 94.4,
+        "target": 83.16,
+        "notes": []
+      }
+    },
+    {
+      "ticker": "ETH",
+      "mercado": "cripto",
+      "ultimo": 1383.6217,
+      "atr": 50.9777,
+      "operacao": "nenhuma",
+      "votos": {
+        "balanco": null,
+        "analogos": "neutro",
+        "noticias": "neutro",
+        "tendencia": "contra",
+        "intradia": "a_favor"
+      },
+      "a_favor": 1,
+      "contra": 1,
+      "stop": null,
+      "alvo": null,
+      "porteiro": null,
+      "ganho_pct": 0,
+      "risco_pct": 0,
+      "razao_ganho_risco": null,
+      "prazo_esperado": null,
       "balanco": null,
       "analogos": {
         "ticker": "ETH",
@@ -434,11 +2463,11 @@
       },
       "noticia": {
         "acao": "ignorar",
-        "score": 0.03,
-        "fontes": 4,
+        "score": 0.089,
+        "fontes": 3,
         "manchetes": [
-          "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-          "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion – Company Announcement - Financial Times"
+          "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+          "Kevin O’Leary explica por que o Ethereum não será a blockchain padrão do mercado"
         ],
         "evidencia": [
           "sentimento fraco"
@@ -453,952 +2482,31 @@
       },
       "intradia": {
         "ticker": "ETH",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 1367.0,
+        "kind": "rompimento_faixa_alta",
+        "direction": "compra",
+        "last": 1404.3199,
         "gap_pct": -0.0004,
-        "vwap": 1372.6307,
-        "above_vwap": false,
+        "vwap": 1386.0565,
+        "above_vwap": true,
         "opening_range": [
-          1381.0601,
+          1381.05,
           1387.8199
         ],
-        "volume_ratio": 2.29,
-        "range_vs_atr": 0.83,
-        "stop": 1387.82,
-        "target": 1316.02,
+        "volume_ratio": 1.99,
+        "range_vs_atr": 1.37,
+        "stop": 1381.05,
+        "target": 1455.3,
         "notes": [
-          "volume 2.3x o normal para este horário"
+          "volume 2.0x o normal para este horário",
+          "dia já andou 1.4x o ATR: entrada tardia"
         ]
       }
     },
     {
-      "ticker": "KNRI11",
-      "mercado": "BR",
-      "ultimo": 146.99,
-      "atr": 3.1579,
-      "operacao": "venda",
-      "votos": {
-        "balanco": null,
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "contra",
-        "intradia": "contra"
-      },
-      "a_favor": 0,
-      "contra": 2,
-      "stop": 150.1479,
-      "alvo": 140.67,
-      "porteiro": {
-        "aprovada": true,
-        "motivos": [
-          "votação 0 a favor, 2 contra; tendência baixa 65; regime defensivo"
-        ],
-        "bloqueios": [],
-        "estabilizacao": false,
-        "stop_estrutural": null
-      },
-      "ganho_pct": -0.043,
-      "risco_pct": 0.0215,
-      "razao_ganho_risco": 2.0,
-      "prazo_esperado": "1 a 5 pregões",
-      "balanco": null,
-      "analogos": {
-        "ticker": "KNRI11",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": 0.0029,
-            "mediana": 0.0009,
-            "p_positivo": 0.6,
-            "pior": -0.0612,
-            "melhor": 0.0818,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0053,
-            "mediana": -0.006,
-            "p_positivo": 0.47,
-            "pior": -0.2437,
-            "melhor": 0.1932,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0141,
-            "mediana": -0.0245,
-            "p_positivo": 0.4,
-            "pior": -0.1697,
-            "melhor": 0.263,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "XPML11",
-            "indice": 373,
-            "data": null,
-            "distancia": 0.06,
-            "ret_20d": -0.0245
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 245,
-            "data": null,
-            "distancia": 0.068,
-            "ret_20d": 0.1428
-          },
-          {
-            "ativo": "TSLA",
-            "indice": 316,
-            "data": null,
-            "distancia": 0.07,
-            "ret_20d": -0.1697
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 307,
-            "data": "2026-06-29",
-            "distancia": 0.09,
-            "ret_20d": 0.0146
-          },
-          {
-            "ativo": "HGLG11",
-            "indice": 323,
-            "data": null,
-            "distancia": 0.096,
-            "ret_20d": -0.0262
-          },
-          {
-            "ativo": "XPML11",
-            "indice": 352,
-            "data": null,
-            "distancia": 0.111,
-            "ret_20d": -0.0257
-          },
-          {
-            "ativo": "MSFT",
-            "indice": 316,
-            "data": null,
-            "distancia": 0.118,
-            "ret_20d": 0.2447
-          },
-          {
-            "ativo": "HGLG11",
-            "indice": 363,
-            "data": null,
-            "distancia": 0.126,
-            "ret_20d": 0.061
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 65,
-        "tstat": -7.76,
-        "adx": 16.7,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "KNRI11",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 146.99,
-        "gap_pct": -0.0005,
-        "vwap": 147.4383,
-        "above_vwap": false,
-        "opening_range": [
-          147.01,
-          148.2
-        ],
-        "volume_ratio": 1.54,
-        "range_vs_atr": 0.45,
-        "stop": 148.2,
-        "target": 143.83,
-        "notes": []
-      }
-    },
-    {
-      "ticker": "QQQ",
+      "ticker": "GME",
       "mercado": "US",
-      "ultimo": 631.8,
-      "atr": 16.0393,
-      "operacao": "venda",
-      "votos": {
-        "balanco": null,
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "contra",
-        "intradia": "contra"
-      },
-      "a_favor": 0,
-      "contra": 2,
-      "stop": 657.43,
-      "alvo": 580.54,
-      "porteiro": {
-        "aprovada": true,
-        "motivos": [
-          "votação 0 a favor, 2 contra; tendência baixa 65; regime neutro"
-        ],
-        "bloqueios": [],
-        "estabilizacao": false,
-        "stop_estrutural": null
-      },
-      "ganho_pct": -0.0811,
-      "risco_pct": 0.0406,
-      "razao_ganho_risco": 2.0,
-      "prazo_esperado": "1 a 5 pregões",
-      "balanco": null,
-      "analogos": {
-        "ticker": "QQQ",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0132,
-            "mediana": -0.0052,
-            "p_positivo": 0.47,
-            "pior": -0.1633,
-            "melhor": 0.0501,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0026,
-            "mediana": -0.0018,
-            "p_positivo": 0.47,
-            "pior": -0.1459,
-            "melhor": 0.1043,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0094,
-            "mediana": 0.011,
-            "p_positivo": 0.53,
-            "pior": -0.0819,
-            "melhor": 0.1462,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "GME",
-            "indice": 278,
-            "data": null,
-            "distancia": 0.096,
-            "ret_20d": -0.0267
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 399,
-            "data": "2026-11-10",
-            "distancia": 0.114,
-            "ret_20d": -0.0312
-          },
-          {
-            "ativo": "XPML11",
-            "indice": 397,
-            "data": null,
-            "distancia": 0.137,
-            "ret_20d": -0.0719
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 299,
-            "data": null,
-            "distancia": 0.16,
-            "ret_20d": 0.011
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 399,
-            "data": null,
-            "distancia": 0.166,
-            "ret_20d": 0.0113
-          },
-          {
-            "ativo": "SPY",
-            "indice": 244,
-            "data": null,
-            "distancia": 0.179,
-            "ret_20d": 0.0942
-          },
-          {
-            "ativo": "HGLG11",
-            "indice": 310,
-            "data": null,
-            "distancia": 0.183,
-            "ret_20d": -0.0143
-          },
-          {
-            "ativo": "MXRF11",
-            "indice": 390,
-            "data": null,
-            "distancia": 0.197,
-            "ret_20d": -0.0714
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 65,
-        "tstat": -17.64,
-        "adx": 25.0,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "QQQ",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 631.8,
-        "gap_pct": 0.0018,
-        "vwap": 641.8624,
-        "above_vwap": false,
-        "opening_range": [
-          641.01,
-          650.15
-        ],
-        "volume_ratio": 0.73,
-        "range_vs_atr": 1.15,
-        "stop": 650.15,
-        "target": 615.76,
-        "notes": [
-          "volume fraco: setup sem confirmação"
-        ]
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "mercado": "US",
-      "ultimo": 362.57,
-      "atr": 19.0521,
-      "operacao": "venda",
-      "votos": {
-        "balanco": "contra",
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "neutro",
-        "intradia": "contra"
-      },
-      "a_favor": 0,
-      "contra": 2,
-      "stop": 381.6221,
-      "alvo": 324.47,
-      "porteiro": {
-        "aprovada": true,
-        "motivos": [
-          "votação 0 a favor, 2 contra; tendência alta 20; regime neutro"
-        ],
-        "bloqueios": [],
-        "estabilizacao": false,
-        "stop_estrutural": null
-      },
-      "ganho_pct": -0.1051,
-      "risco_pct": 0.0525,
-      "razao_ganho_risco": 2.0,
-      "prazo_esperado": "1 a 5 pregões",
-      "balanco": {
-        "score": 29,
-        "valuation": 0,
-        "qualidade": 4,
-        "seguranca": 25,
-        "crescimento": 0,
-        "alertas": [],
-        "P/L": 377.7,
-        "EV/EBITDA": 137.3,
-        "ROE": 0.042,
-        "div_liq/EBITDA": -2.84,
-        "FCF_yield": 0.013,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (TSLA); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "TSLA",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0109,
-            "mediana": -0.019,
-            "p_positivo": 0.4,
-            "pior": -0.1887,
-            "melhor": 0.1026,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0027,
-            "mediana": -0.0092,
-            "p_positivo": 0.47,
-            "pior": -0.1361,
-            "melhor": 0.1176,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0136,
-            "mediana": 0.004,
-            "p_positivo": 0.53,
-            "pior": -0.111,
-            "melhor": 0.2071,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "GME",
-            "indice": 278,
-            "data": null,
-            "distancia": 0.074,
-            "ret_20d": -0.0267
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 398,
-            "data": null,
-            "distancia": 0.086,
-            "ret_20d": 0.004
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 398,
-            "data": null,
-            "distancia": 0.105,
-            "ret_20d": -0.0436
-          },
-          {
-            "ativo": "XPML11",
-            "indice": 399,
-            "data": null,
-            "distancia": 0.108,
-            "ret_20d": -0.0693
-          },
-          {
-            "ativo": "SPY",
-            "indice": 244,
-            "data": null,
-            "distancia": 0.111,
-            "ret_20d": 0.0942
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 299,
-            "data": null,
-            "distancia": 0.114,
-            "ret_20d": 0.011
-          },
-          {
-            "ativo": "TSLA",
-            "indice": 320,
-            "data": "2026-07-21",
-            "distancia": 0.117,
-            "ret_20d": -0.111
-          },
-          {
-            "ativo": "HGLG11",
-            "indice": 311,
-            "data": null,
-            "distancia": 0.127,
-            "ret_20d": -0.0192
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "alta",
-        "score": 20,
-        "tstat": 1.54,
-        "adx": 15.9,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "TSLA",
-        "kind": "reversao_vwap",
-        "direction": "venda",
-        "last": 362.57,
-        "gap_pct": 0.023,
-        "vwap": 365.1495,
-        "above_vwap": false,
-        "opening_range": [
-          355.58,
-          370.55
-        ],
-        "volume_ratio": 1.54,
-        "range_vs_atr": 0.79,
-        "stop": 370.55,
-        "target": 349.17,
-        "notes": [
-          "gap de +2.3% na abertura"
-        ]
-      }
-    },
-    {
-      "ticker": "XPML11",
-      "mercado": "BR",
-      "ultimo": 86.2,
-      "atr": 2.2893,
-      "operacao": "venda",
-      "votos": {
-        "balanco": null,
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "contra",
-        "intradia": "contra"
-      },
-      "a_favor": 0,
-      "contra": 2,
-      "stop": 89.49,
-      "alvo": 79.62,
-      "porteiro": {
-        "aprovada": true,
-        "motivos": [
-          "votação 0 a favor, 2 contra; tendência baixa 85; regime defensivo"
-        ],
-        "bloqueios": [],
-        "estabilizacao": true,
-        "stop_estrutural": null
-      },
-      "ganho_pct": -0.0763,
-      "risco_pct": 0.0382,
-      "razao_ganho_risco": 2.0,
-      "prazo_esperado": "1 a 5 pregões",
-      "balanco": null,
-      "analogos": {
-        "ticker": "XPML11",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0098,
-            "mediana": 0.0059,
-            "p_positivo": 0.53,
-            "pior": -0.1633,
-            "melhor": 0.1456,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0071,
-            "mediana": 0.0002,
-            "p_positivo": 0.53,
-            "pior": -0.1459,
-            "melhor": 0.1003,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0099,
-            "mediana": 0.0113,
-            "p_positivo": 0.6,
-            "pior": -0.0819,
-            "melhor": 0.1194,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "BTC",
-            "indice": 221,
-            "data": null,
-            "distancia": 0.152,
-            "ret_20d": -0.0022
-          },
-          {
-            "ativo": "GME",
-            "indice": 276,
-            "data": null,
-            "distancia": 0.155,
-            "ret_20d": 0.0069
-          },
-          {
-            "ativo": "XPML11",
-            "indice": 397,
-            "data": "2026-11-05",
-            "distancia": 0.158,
-            "ret_20d": -0.0719
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 303,
-            "data": null,
-            "distancia": 0.175,
-            "ret_20d": 0.0447
-          },
-          {
-            "ativo": "TSLA",
-            "indice": 319,
-            "data": null,
-            "distancia": 0.175,
-            "ret_20d": -0.0819
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 399,
-            "data": null,
-            "distancia": 0.189,
-            "ret_20d": 0.0113
-          },
-          {
-            "ativo": "MSFT",
-            "indice": 304,
-            "data": null,
-            "distancia": 0.211,
-            "ret_20d": 0.0432
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 222,
-            "data": null,
-            "distancia": 0.212,
-            "ret_20d": 0.0428
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 85,
-        "tstat": -9.69,
-        "adx": 31.6,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "XPML11",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 86.2,
-        "gap_pct": -0.0007,
-        "vwap": 86.7937,
-        "above_vwap": false,
-        "opening_range": [
-          86.46,
-          87.0
-        ],
-        "volume_ratio": 1.15,
-        "range_vs_atr": 0.55,
-        "stop": 87.0,
-        "target": 83.91,
-        "notes": []
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "mercado": "US",
-      "ultimo": 332.67,
-      "atr": 6.9807,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "a_favor",
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "a_favor",
-        "intradia": "contra"
-      },
-      "a_favor": 2,
-      "contra": 1,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 64,
-        "valuation": 2,
-        "qualidade": 30,
-        "seguranca": 22,
-        "crescimento": 10,
-        "alertas": [],
-        "P/L": 36.6,
-        "EV/EBITDA": 28.4,
-        "ROE": 1.179,
-        "div_liq/EBITDA": 0.22,
-        "FCF_yield": 0.03,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (AAPL); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "AAPL",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0052,
-            "mediana": -0.0114,
-            "p_positivo": 0.27,
-            "pior": -0.0472,
-            "melhor": 0.0716,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0157,
-            "mediana": -0.0167,
-            "p_positivo": 0.33,
-            "pior": -0.1153,
-            "melhor": 0.0636,
-            "n": 15
-          },
-          "20": {
-            "media": -0.0586,
-            "mediana": 0.0001,
-            "p_positivo": 0.53,
-            "pior": -0.405,
-            "melhor": 0.0526,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "BTC",
-            "indice": 355,
-            "data": null,
-            "distancia": 0.061,
-            "ret_20d": -0.2321
-          },
-          {
-            "ativo": "BOVA11",
-            "indice": 274,
-            "data": null,
-            "distancia": 0.066,
-            "ret_20d": -0.0642
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 387,
-            "data": null,
-            "distancia": 0.072,
-            "ret_20d": -0.1362
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 325,
-            "data": null,
-            "distancia": 0.112,
-            "ret_20d": 0.0522
-          },
-          {
-            "ativo": "SPY",
-            "indice": 326,
-            "data": null,
-            "distancia": 0.113,
-            "ret_20d": 0.0502
-          },
-          {
-            "ativo": "TSLA",
-            "indice": 205,
-            "data": null,
-            "distancia": 0.117,
-            "ret_20d": -0.038
-          },
-          {
-            "ativo": "MXRF11",
-            "indice": 300,
-            "data": null,
-            "distancia": 0.117,
-            "ret_20d": 0.0059
-          },
-          {
-            "ativo": "BOVA11",
-            "indice": 295,
-            "data": null,
-            "distancia": 0.117,
-            "ret_20d": 0.0065
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "alta",
-        "score": 65,
-        "tstat": 6.24,
-        "adx": 14.3,
-        "rompimento": "rompimento_baixa_20d"
-      },
-      "intradia": {
-        "ticker": "AAPL",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 332.67,
-        "gap_pct": 0.0038,
-        "vwap": 334.5909,
-        "above_vwap": false,
-        "opening_range": [
-          337.52,
-          340.4599
-        ],
-        "volume_ratio": 1.3,
-        "range_vs_atr": 1.32,
-        "stop": 340.46,
-        "target": 325.69,
-        "notes": [
-          "dia já andou 1.3x o ATR: entrada tardia"
-        ]
-      }
-    },
-    {
-      "ticker": "AMC",
-      "mercado": "US",
-      "ultimo": 3.74,
-      "atr": 0.2114,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "contra",
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "a_favor",
-        "intradia": "contra"
-      },
-      "a_favor": 1,
-      "contra": 2,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 38,
-        "valuation": 11,
-        "qualidade": 2,
-        "seguranca": 10,
-        "crescimento": 15,
-        "alertas": [
-          "lucro negativo ou nulo",
-          "alavancagem alta: dívida líquida/EBITDA = 8.6x"
-        ],
-        "P/L": -5.3,
-        "EV/EBITDA": 12.8,
-        "ROE": -0.189,
-        "div_liq/EBITDA": 8.59,
-        "FCF_yield": 0.123,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (AMC); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "AMC",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0208,
-            "mediana": -0.0287,
-            "p_positivo": 0.33,
-            "pior": -0.1647,
-            "melhor": 0.1355,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0225,
-            "mediana": -0.0195,
-            "p_positivo": 0.2,
-            "pior": -0.1034,
-            "melhor": 0.0547,
-            "n": 15
-          },
-          "20": {
-            "media": -0.0037,
-            "mediana": -0.0358,
-            "p_positivo": 0.4,
-            "pior": -0.1095,
-            "melhor": 0.106,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "SOL",
-            "indice": 317,
-            "data": null,
-            "distancia": 0.325,
-            "ret_20d": -0.1095
-          },
-          {
-            "ativo": "AMC",
-            "indice": 401,
-            "data": "2026-11-12",
-            "distancia": 0.362,
-            "ret_20d": 0.1018
-          },
-          {
-            "ativo": "AMC",
-            "indice": 324,
-            "data": "2026-07-27",
-            "distancia": 0.411,
-            "ret_20d": 0.0637
-          },
-          {
-            "ativo": "ETH",
-            "indice": 314,
-            "data": null,
-            "distancia": 0.427,
-            "ret_20d": -0.0867
-          },
-          {
-            "ativo": "BTC",
-            "indice": 315,
-            "data": null,
-            "distancia": 0.458,
-            "ret_20d": -0.0509
-          },
-          {
-            "ativo": "BOVA11",
-            "indice": 222,
-            "data": null,
-            "distancia": 0.476,
-            "ret_20d": -0.0457
-          },
-          {
-            "ativo": "BOVA11",
-            "indice": 254,
-            "data": null,
-            "distancia": 0.48,
-            "ret_20d": -0.0859
-          },
-          {
-            "ativo": "AMC",
-            "indice": 381,
-            "data": "2026-10-15",
-            "distancia": 0.485,
-            "ret_20d": 0.106
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "alta",
-        "score": 65,
-        "tstat": 4.91,
-        "adx": 17.8,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "AMC",
-        "kind": "reversao_vwap",
-        "direction": "venda",
-        "last": 3.74,
-        "gap_pct": 0.0327,
-        "vwap": 3.7708,
-        "above_vwap": false,
-        "opening_range": [
-          3.72,
-          3.8675
-        ],
-        "volume_ratio": 0.82,
-        "range_vs_atr": 0.89,
-        "stop": 3.87,
-        "target": 3.67,
-        "notes": [
-          "gap de +3.3% na abertura"
-        ]
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "mercado": "US",
-      "ultimo": 253.28,
-      "atr": 7.8207,
+      "ultimo": 20.57,
+      "atr": 1.2146,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "neutro",
@@ -1417,628 +2525,17 @@
       "razao_ganho_risco": null,
       "prazo_esperado": null,
       "balanco": {
-        "score": 56,
-        "valuation": 5,
-        "qualidade": 19,
-        "seguranca": 22,
-        "crescimento": 10,
-        "alertas": [],
-        "P/L": 35.3,
-        "EV/EBITDA": 15.9,
-        "ROE": 0.127,
-        "div_liq/EBITDA": 1.04,
-        "FCF_yield": 0.061,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (AMZN); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "AMZN",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0027,
-            "mediana": -0.0034,
-            "p_positivo": 0.4,
-            "pior": -0.0744,
-            "melhor": 0.0922,
-            "n": 15
-          },
-          "10": {
-            "media": 0.0253,
-            "mediana": 0.0089,
-            "p_positivo": 0.53,
-            "pior": -0.0518,
-            "melhor": 0.1361,
-            "n": 15
-          },
-          "20": {
-            "media": 0.013,
-            "mediana": -0.0146,
-            "p_positivo": 0.47,
-            "pior": -0.1263,
-            "melhor": 0.1414,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "AAPL",
-            "indice": 246,
-            "data": null,
-            "distancia": 0.061,
-            "ret_20d": 0.0946
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 229,
-            "data": null,
-            "distancia": 0.07,
-            "ret_20d": -0.0146
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 249,
-            "data": null,
-            "distancia": 0.076,
-            "ret_20d": 0.1414
-          },
-          {
-            "ativo": "KNRI11",
-            "indice": 336,
-            "data": null,
-            "distancia": 0.079,
-            "ret_20d": 0.0267
-          },
-          {
-            "ativo": "BOVA11",
-            "indice": 326,
-            "data": null,
-            "distancia": 0.093,
-            "ret_20d": -0.0153
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 320,
-            "data": null,
-            "distancia": 0.094,
-            "ret_20d": 0.0601
-          },
-          {
-            "ativo": "BOVA11",
-            "indice": 347,
-            "data": null,
-            "distancia": 0.097,
-            "ret_20d": 0.0905
-          },
-          {
-            "ativo": "HGLG11",
-            "indice": 371,
-            "data": null,
-            "distancia": 0.106,
-            "ret_20d": 0.0145
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "alta",
-        "score": 35,
-        "tstat": 1.84,
-        "adx": 9.0,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "AMZN",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 253.28,
-        "gap_pct": 0.0033,
-        "vwap": 254.0092,
-        "above_vwap": false,
-        "opening_range": [
-          250.74,
-          256.2399
-        ],
-        "volume_ratio": 1.12,
-        "range_vs_atr": 0.74,
-        "stop": null,
-        "target": null,
-        "notes": []
-      }
-    },
-    {
-      "ticker": "BOVA11",
-      "mercado": "BR",
-      "ultimo": 161.53,
-      "atr": 3.6157,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": null,
-        "analogos": "a_favor",
-        "noticias": "neutro",
-        "tendencia": "contra",
-        "intradia": "neutro"
-      },
-      "a_favor": 1,
-      "contra": 1,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": null,
-      "analogos": {
-        "ticker": "BOVA11",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": 0.0313,
-            "mediana": 0.0279,
-            "p_positivo": 0.6,
-            "pior": -0.1164,
-            "melhor": 0.2753,
-            "n": 15
-          },
-          "10": {
-            "media": 0.0447,
-            "mediana": 0.043,
-            "p_positivo": 0.67,
-            "pior": -0.1864,
-            "melhor": 0.4642,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0878,
-            "mediana": 0.0765,
-            "p_positivo": 0.73,
-            "pior": -0.2452,
-            "melhor": 0.5208,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "AMZN",
-            "indice": 237,
-            "data": null,
-            "distancia": 0.069,
-            "ret_20d": 0.2089
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 242,
-            "data": null,
-            "distancia": 0.098,
-            "ret_20d": 0.293
-          },
-          {
-            "ativo": "GME",
-            "indice": 303,
-            "data": null,
-            "distancia": 0.101,
-            "ret_20d": 0.0076
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 205,
-            "data": null,
-            "distancia": 0.111,
-            "ret_20d": -0.0297
-          },
-          {
-            "ativo": "TSLA",
-            "indice": 238,
-            "data": null,
-            "distancia": 0.117,
-            "ret_20d": 0.0146
-          },
-          {
-            "ativo": "AMZN",
-            "indice": 325,
-            "data": null,
-            "distancia": 0.119,
-            "ret_20d": 0.1308
-          },
-          {
-            "ativo": "MSFT",
-            "indice": 229,
-            "data": null,
-            "distancia": 0.12,
-            "ret_20d": -0.0775
-          },
-          {
-            "ativo": "AMZN",
-            "indice": 392,
-            "data": null,
-            "distancia": 0.121,
-            "ret_20d": 0.0765
-          }
-        ],
-        "state": null
-      },
-      "noticia": {
-        "acao": "ignorar",
-        "score": 0.058,
-        "fontes": 1,
-        "manchetes": [
-          "ETFs chegam a um milhão de investidores na bolsa; veja os mais populares"
-        ],
-        "evidencia": [
-          "uma única fonte"
-        ]
-      },
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 85,
-        "tstat": -6.9,
-        "adx": 30.4,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "BOVA11",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 161.5,
-        "gap_pct": -0.0076,
-        "vwap": 161.4269,
-        "above_vwap": true,
-        "opening_range": [
-          161.57,
-          162.51
-        ],
-        "volume_ratio": 0.76,
-        "range_vs_atr": 0.45,
-        "stop": null,
-        "target": null,
-        "notes": []
-      }
-    },
-    {
-      "ticker": "BTC",
-      "mercado": "cripto",
-      "ultimo": 45710.2975,
-      "atr": 2173.8096,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": null,
-        "analogos": "neutro",
-        "noticias": "neutro",
-        "tendencia": "contra",
-        "intradia": "neutro"
-      },
-      "a_favor": 0,
-      "contra": 1,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": null,
-      "analogos": {
-        "ticker": "BTC",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": 0.0199,
-            "mediana": 0.0268,
-            "p_positivo": 0.53,
-            "pior": -0.1216,
-            "melhor": 0.2054,
-            "n": 15
-          },
-          "10": {
-            "media": 0.0366,
-            "mediana": 0.0581,
-            "p_positivo": 0.6,
-            "pior": -0.0945,
-            "melhor": 0.2468,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0062,
-            "mediana": -0.0038,
-            "p_positivo": 0.47,
-            "pior": -0.2326,
-            "melhor": 0.252,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "COIN",
-            "indice": 218,
-            "data": null,
-            "distancia": 0.291,
-            "ret_20d": 0.252
-          },
-          {
-            "ativo": "AMC",
-            "indice": 200,
-            "data": null,
-            "distancia": 0.327,
-            "ret_20d": -0.2
-          },
-          {
-            "ativo": "MSTR",
-            "indice": 211,
-            "data": null,
-            "distancia": 0.399,
-            "ret_20d": 0.0894
-          },
-          {
-            "ativo": "MSFT",
-            "indice": 218,
-            "data": null,
-            "distancia": 0.405,
-            "ret_20d": -0.0038
-          },
-          {
-            "ativo": "TSLA",
-            "indice": 324,
-            "data": null,
-            "distancia": 0.415,
-            "ret_20d": 0.1285
-          },
-          {
-            "ativo": "MSTR",
-            "indice": 315,
-            "data": null,
-            "distancia": 0.459,
-            "ret_20d": -0.0153
-          },
-          {
-            "ativo": "ETH",
-            "indice": 376,
-            "data": null,
-            "distancia": 0.459,
-            "ret_20d": -0.1531
-          },
-          {
-            "ativo": "ETH",
-            "indice": 225,
-            "data": null,
-            "distancia": 0.466,
-            "ret_20d": 0.1664
-          }
-        ],
-        "state": null
-      },
-      "noticia": {
-        "acao": "ignorar",
-        "score": 0.11,
-        "fontes": 7,
-        "manchetes": [
-          "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
-          "Mapping the Market: Bitcoin on the verge of bigger losses - Reuters"
-        ],
-        "evidencia": [
-          "sentimento fraco"
-        ]
-      },
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 85,
-        "tstat": -24.45,
-        "adx": 44.6,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "BTC",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 44542.1719,
-        "gap_pct": -0.0001,
-        "vwap": 44404.5048,
-        "above_vwap": true,
-        "opening_range": [
-          45568.2305,
-          45859.5508
-        ],
-        "volume_ratio": 2.6,
-        "range_vs_atr": 1.02,
-        "stop": null,
-        "target": null,
-        "notes": [
-          "volume 2.6x o normal para este horário"
-        ]
-      }
-    },
-    {
-      "ticker": "COIN",
-      "mercado": "US",
-      "ultimo": 94.69,
-      "atr": 7.57,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "contra",
-        "analogos": "a_favor",
-        "noticias": null,
-        "tendencia": "contra",
-        "intradia": "contra"
-      },
-      "a_favor": 1,
-      "contra": 3,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 38,
-        "valuation": 9,
-        "qualidade": 4,
-        "seguranca": 25,
-        "crescimento": 0,
-        "alertas": [],
-        "P/L": 16.8,
-        "EV/EBITDA": 70.9,
-        "ROE": 0.107,
-        "div_liq/EBITDA": -7.13,
-        "FCF_yield": 0.067,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (COIN); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "COIN",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": 0.0504,
-            "mediana": 0.0473,
-            "p_positivo": 0.53,
-            "pior": -0.0677,
-            "melhor": 0.3061,
-            "n": 15
-          },
-          "10": {
-            "media": 0.0328,
-            "mediana": 0.0358,
-            "p_positivo": 0.53,
-            "pior": -0.3149,
-            "melhor": 0.5714,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0749,
-            "mediana": 0.0761,
-            "p_positivo": 0.73,
-            "pior": -0.2335,
-            "melhor": 0.6735,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "MSTR",
-            "indice": 317,
-            "data": null,
-            "distancia": 0.13,
-            "ret_20d": 0.0326
-          },
-          {
-            "ativo": "AMC",
-            "indice": 210,
-            "data": null,
-            "distancia": 0.153,
-            "ret_20d": -0.1579
-          },
-          {
-            "ativo": "COIN",
-            "indice": 209,
-            "data": "2026-02-09",
-            "distancia": 0.189,
-            "ret_20d": 0.175
-          },
-          {
-            "ativo": "MSTR",
-            "indice": 205,
-            "data": null,
-            "distancia": 0.29,
-            "ret_20d": 0.0989
-          },
-          {
-            "ativo": "SOL",
-            "indice": 377,
-            "data": null,
-            "distancia": 0.346,
-            "ret_20d": -0.2023
-          },
-          {
-            "ativo": "ETH",
-            "indice": 377,
-            "data": null,
-            "distancia": 0.378,
-            "ret_20d": -0.1405
-          },
-          {
-            "ativo": "COIN",
-            "indice": 243,
-            "data": "2026-03-30",
-            "distancia": 0.392,
-            "ret_20d": 0.2072
-          },
-          {
-            "ativo": "AMC",
-            "indice": 243,
-            "data": null,
-            "distancia": 0.397,
-            "ret_20d": 0.6735
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 85,
-        "tstat": -32.68,
-        "adx": 45.5,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "COIN",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 94.69,
-        "gap_pct": 0.0005,
-        "vwap": 96.344,
-        "above_vwap": false,
-        "opening_range": [
-          96.755,
-          99.6
-        ],
-        "volume_ratio": 0.68,
-        "range_vs_atr": 0.66,
-        "stop": 99.6,
-        "target": 87.12,
-        "notes": [
-          "volume fraco: setup sem confirmação"
-        ]
-      }
-    },
-    {
-      "ticker": "GME",
-      "mercado": "US",
-      "ultimo": 20.17,
-      "atr": 1.175,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "neutro",
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "neutro",
-        "intradia": "contra"
-      },
-      "a_favor": 0,
-      "contra": 1,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 49,
-        "valuation": 16,
+        "score": 46,
+        "valuation": 13,
         "qualidade": 8,
         "seguranca": 25,
         "crescimento": 0,
         "alertas": [],
-        "P/L": 13.9,
-        "EV/EBITDA": 12.9,
+        "P/L": 14.2,
+        "EV/EBITDA": 13.2,
         "ROE": 0.096,
         "div_liq/EBITDA": -3.64,
-        "FCF_yield": 0.076,
+        "FCF_yield": 0.074,
         "fonte": [
           "fonte: Yahoo quoteSummary (GME); crescimento é o último ano, não CAGR 5 anos"
         ]
@@ -2048,86 +2545,86 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": -0.0062,
-            "mediana": -0.0037,
-            "p_positivo": 0.47,
+            "media": -0.013,
+            "mediana": -0.0203,
+            "p_positivo": 0.4,
             "pior": -0.1311,
             "melhor": 0.1078,
             "n": 15
           },
           "10": {
-            "media": 0.0037,
-            "mediana": 0.0083,
-            "p_positivo": 0.53,
+            "media": -0.0144,
+            "mediana": -0.0031,
+            "p_positivo": 0.4,
             "pior": -0.1406,
             "melhor": 0.1369,
             "n": 15
           },
           "20": {
-            "media": -0.0328,
+            "media": -0.0351,
             "mediana": 0.0114,
             "p_positivo": 0.53,
             "pior": -0.3409,
-            "melhor": 0.1392,
+            "melhor": 0.087,
             "n": 15
           }
         },
         "examples": [
           {
             "ativo": "TSLA",
-            "indice": 325,
+            "indice": 322,
             "data": null,
-            "distancia": 0.188,
-            "ret_20d": 0.1392
+            "distancia": 0.182,
+            "ret_20d": 0.0796
           },
           {
             "ativo": "NVDA",
             "indice": 400,
             "data": null,
-            "distancia": 0.198,
+            "distancia": 0.182,
             "ret_20d": -0.2772
-          },
-          {
-            "ativo": "BTC",
-            "indice": 369,
-            "data": null,
-            "distancia": 0.224,
-            "ret_20d": -0.3409
-          },
-          {
-            "ativo": "ETH",
-            "indice": 369,
-            "data": null,
-            "distancia": 0.265,
-            "ret_20d": -0.2758
-          },
-          {
-            "ativo": "QQQ",
-            "indice": 396,
-            "data": null,
-            "distancia": 0.269,
-            "ret_20d": 0.0114
-          },
-          {
-            "ativo": "MSFT",
-            "indice": 303,
-            "data": null,
-            "distancia": 0.276,
-            "ret_20d": 0.0818
           },
           {
             "ativo": "XPML11",
             "indice": 402,
             "data": null,
-            "distancia": 0.285,
+            "distancia": 0.213,
             "ret_20d": -0.0364
           },
           {
-            "ativo": "PLTR",
-            "indice": 206,
+            "ativo": "MSFT",
+            "indice": 303,
             "data": null,
-            "distancia": 0.292,
-            "ret_20d": 0.0941
+            "distancia": 0.216,
+            "ret_20d": 0.0818
+          },
+          {
+            "ativo": "QQQ",
+            "indice": 396,
+            "data": null,
+            "distancia": 0.218,
+            "ret_20d": 0.0114
+          },
+          {
+            "ativo": "BTC",
+            "indice": 369,
+            "data": null,
+            "distancia": 0.228,
+            "ret_20d": -0.3409
+          },
+          {
+            "ativo": "GME",
+            "indice": 285,
+            "data": "2026-05-29",
+            "distancia": 0.257,
+            "ret_20d": 0.0401
+          },
+          {
+            "ativo": "PLTR",
+            "indice": 210,
+            "data": null,
+            "distancia": 0.27,
+            "ret_20d": 0.0867
           }
         ],
         "state": null
@@ -2135,35 +2632,35 @@
       "noticia": null,
       "tendencia": {
         "direcao": "lateral",
-        "score": 15,
-        "tstat": 0.53,
-        "adx": 20.6,
-        "rompimento": "rompimento_baixa_20d"
+        "score": 40,
+        "tstat": -0.54,
+        "adx": 23.1,
+        "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "GME",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 20.17,
-        "gap_pct": -0.0043,
-        "vwap": 20.3723,
+        "kind": "nenhum",
+        "direction": "neutro",
+        "last": 20.54,
+        "gap_pct": -0.0007,
+        "vwap": 20.8776,
         "above_vwap": false,
         "opening_range": [
-          20.41,
-          21.0
+          20.1,
+          21.15
         ],
-        "volume_ratio": 1.19,
-        "range_vs_atr": 0.94,
-        "stop": 21.0,
-        "target": 19.0,
+        "volume_ratio": 0.33,
+        "range_vs_atr": 0.95,
+        "stop": null,
+        "target": null,
         "notes": []
       }
     },
     {
       "ticker": "HGLG11",
       "mercado": "BR",
-      "ultimo": 141.86,
-      "atr": 2.1036,
+      "ultimo": 142.91,
+      "atr": 2.0793,
       "operacao": "nenhuma",
       "votos": {
         "balanco": null,
@@ -2187,26 +2684,26 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0067,
-            "mediana": 0.0052,
-            "p_positivo": 0.6,
-            "pior": -0.0646,
-            "melhor": 0.1228,
+            "media": 0.0028,
+            "mediana": -0.0005,
+            "p_positivo": 0.47,
+            "pior": -0.0324,
+            "melhor": 0.0593,
             "n": 15
           },
           "10": {
-            "media": 0.0209,
-            "mediana": 0.0064,
+            "media": 0.0144,
+            "mediana": 0.0031,
             "p_positivo": 0.53,
-            "pior": -0.0669,
-            "melhor": 0.1551,
+            "pior": -0.0368,
+            "melhor": 0.1403,
             "n": 15
           },
           "20": {
-            "media": 0.0508,
-            "mediana": 0.0339,
-            "p_positivo": 0.6,
-            "pior": -0.0294,
+            "media": 0.0324,
+            "mediana": 0.005,
+            "p_positivo": 0.67,
+            "pior": -0.0361,
             "melhor": 0.1998,
             "n": 15
           }
@@ -2214,59 +2711,59 @@
         "examples": [
           {
             "ativo": "KNRI11",
-            "indice": 343,
+            "indice": 338,
             "data": null,
-            "distancia": 0.067,
-            "ret_20d": 0.0339
+            "distancia": 0.041,
+            "ret_20d": 0.0369
           },
           {
             "ativo": "XPML11",
-            "indice": 308,
+            "indice": 303,
             "data": null,
-            "distancia": 0.078,
-            "ret_20d": -0.0007
+            "distancia": 0.081,
+            "ret_20d": 0.005
           },
           {
-            "ativo": "HGLG11",
-            "indice": 359,
-            "data": "2026-09-10",
-            "distancia": 0.087,
-            "ret_20d": 0.0619
-          },
-          {
-            "ativo": "AMZN",
-            "indice": 227,
+            "ativo": "AAPL",
+            "indice": 248,
             "data": null,
-            "distancia": 0.091,
-            "ret_20d": -0.002
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 244,
-            "data": null,
-            "distancia": 0.092,
-            "ret_20d": 0.1998
-          },
-          {
-            "ativo": "XPML11",
-            "indice": 364,
-            "data": null,
-            "distancia": 0.096,
-            "ret_20d": 0.0453
+            "distancia": 0.082,
+            "ret_20d": 0.121
           },
           {
             "ativo": "QQQ",
             "indice": 236,
             "data": null,
-            "distancia": 0.096,
+            "distancia": 0.086,
             "ret_20d": 0.0941
           },
           {
             "ativo": "BOVA11",
-            "indice": 346,
+            "indice": 337,
             "data": null,
-            "distancia": 0.098,
-            "ret_20d": 0.0928
+            "distancia": 0.086,
+            "ret_20d": 0.0917
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 374,
+            "data": "2026-10-01",
+            "distancia": 0.09,
+            "ret_20d": 0.0184
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 244,
+            "data": null,
+            "distancia": 0.094,
+            "ret_20d": 0.1998
+          },
+          {
+            "ativo": "HGLG11",
+            "indice": 330,
+            "data": "2026-07-30",
+            "distancia": 0.096,
+            "ret_20d": 0.0043
           }
         ],
         "state": null
@@ -2275,42 +2772,41 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 65,
-        "tstat": -6.2,
-        "adx": 22.2,
+        "tstat": -6.55,
+        "adx": 21.7,
         "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "HGLG11",
         "kind": "rompimento_faixa_alta",
         "direction": "compra",
-        "last": 141.86,
-        "gap_pct": 0.0009,
-        "vwap": 140.614,
+        "last": 142.91,
+        "gap_pct": 0.0035,
+        "vwap": 142.3656,
         "above_vwap": true,
         "opening_range": [
-          138.71,
-          139.95
+          140.21,
+          141.83
         ],
-        "volume_ratio": 2.73,
-        "range_vs_atr": 1.55,
-        "stop": 138.71,
-        "target": 143.96,
+        "volume_ratio": 1.19,
+        "range_vs_atr": 1.38,
+        "stop": 140.21,
+        "target": 144.99,
         "notes": [
-          "volume 2.7x o normal para este horário",
-          "dia já andou 1.6x o ATR: entrada tardia"
+          "dia já andou 1.4x o ATR: entrada tardia"
         ]
       }
     },
     {
       "ticker": "ITUB4",
       "mercado": "BR",
-      "ultimo": 38.34,
-      "atr": 1.1993,
+      "ultimo": 37.75,
+      "atr": 1.1643,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "contra",
         "analogos": "a_favor",
-        "noticias": null,
+        "noticias": "neutro",
         "tendencia": "contra",
         "intradia": "contra"
       },
@@ -2337,7 +2833,7 @@
         "EV/EBITDA": null,
         "ROE": 0.406,
         "div_liq/EBITDA": null,
-        "FCF_yield": -0.232,
+        "FCF_yield": -0.236,
         "fonte": [
           "fonte: Yahoo quoteSummary (ITUB4.SA); crescimento é o último ano, não CAGR 5 anos"
         ]
@@ -2347,280 +2843,132 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0107,
-            "mediana": 0.0314,
-            "p_positivo": 0.67,
-            "pior": -0.1038,
+            "media": 0.03,
+            "mediana": 0.0347,
+            "p_positivo": 0.8,
+            "pior": -0.0621,
             "melhor": 0.0999,
             "n": 15
           },
           "10": {
-            "media": 0.0148,
-            "mediana": 0.0467,
-            "p_positivo": 0.6,
-            "pior": -0.2062,
-            "melhor": 0.1578,
+            "media": 0.0481,
+            "mediana": 0.0608,
+            "p_positivo": 0.73,
+            "pior": -0.1606,
+            "melhor": 0.2219,
             "n": 15
           },
           "20": {
-            "media": 0.0133,
-            "mediana": 0.0301,
+            "media": 0.0279,
+            "mediana": 0.0361,
             "p_positivo": 0.67,
-            "pior": -0.2245,
-            "melhor": 0.1413,
+            "pior": -0.2204,
+            "melhor": 0.2474,
             "n": 15
           }
         },
         "examples": [
           {
-            "ativo": "WEGE3",
-            "indice": 291,
-            "data": null,
-            "distancia": 0.103,
-            "ret_20d": 0.0947
-          },
-          {
             "ativo": "VALE3",
             "indice": 323,
             "data": null,
-            "distancia": 0.112,
+            "distancia": 0.111,
             "ret_20d": -0.0113
           },
           {
-            "ativo": "VALE3",
-            "indice": 370,
+            "ativo": "WEGE3",
+            "indice": 291,
             "data": null,
-            "distancia": 0.117,
-            "ret_20d": -0.0903
-          },
-          {
-            "ativo": "BBAS3",
-            "indice": 272,
-            "data": null,
-            "distancia": 0.118,
-            "ret_20d": -0.1239
-          },
-          {
-            "ativo": "ITUB4",
-            "indice": 293,
-            "data": "2026-06-09",
-            "distancia": 0.135,
-            "ret_20d": 0.0818
+            "distancia": 0.116,
+            "ret_20d": 0.0947
           },
           {
             "ativo": "BBAS3",
             "indice": 302,
             "data": null,
-            "distancia": 0.138,
+            "distancia": 0.117,
             "ret_20d": 0.0301
+          },
+          {
+            "ativo": "BBAS3",
+            "indice": 274,
+            "data": null,
+            "distancia": 0.126,
+            "ret_20d": -0.1088
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 370,
+            "data": null,
+            "distancia": 0.133,
+            "ret_20d": -0.0903
+          },
+          {
+            "ativo": "ITUB4",
+            "indice": 293,
+            "data": "2026-06-09",
+            "distancia": 0.137,
+            "ret_20d": 0.0818
           },
           {
             "ativo": "VALE3",
             "indice": 343,
             "data": null,
-            "distancia": 0.146,
+            "distancia": 0.142,
             "ret_20d": 0.0203
           },
           {
             "ativo": "WEGE3",
             "indice": 323,
             "data": null,
-            "distancia": 0.147,
+            "distancia": 0.143,
             "ret_20d": 0.1413
           }
         ],
         "state": null
       },
-      "noticia": null,
+      "noticia": {
+        "acao": "ignorar",
+        "score": 0.089,
+        "fontes": 1,
+        "manchetes": [
+          "Comprar cripto no banco ou na exchange? O que muda com a regulação do BC"
+        ],
+        "evidencia": [
+          "uma única fonte"
+        ]
+      },
       "tendencia": {
         "direcao": "baixa",
-        "score": 65,
-        "tstat": -5.07,
-        "adx": 18.4,
-        "rompimento": "nenhum"
+        "score": 80,
+        "tstat": -5.54,
+        "adx": 18.8,
+        "rompimento": "rompimento_baixa_20d"
       },
       "intradia": {
         "ticker": "ITUB4",
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
-        "last": 38.34,
-        "gap_pct": -0.0067,
-        "vwap": 38.5376,
+        "last": 37.73,
+        "gap_pct": -0.0026,
+        "vwap": 38.0536,
         "above_vwap": false,
         "opening_range": [
-          38.5,
-          38.78
+          38.19,
+          38.34
         ],
-        "volume_ratio": 0.44,
-        "range_vs_atr": 0.45,
-        "stop": 38.78,
-        "target": 37.14,
-        "notes": [
-          "volume fraco: setup sem confirmação"
-        ]
-      }
-    },
-    {
-      "ticker": "MGLU3",
-      "mercado": "BR",
-      "ultimo": 8.48,
-      "atr": 1.0171,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "contra",
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "neutro",
-        "intradia": "neutro"
-      },
-      "a_favor": 0,
-      "contra": 1,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 21,
-        "valuation": 11,
-        "qualidade": 0,
-        "seguranca": 10,
-        "crescimento": 0,
-        "alertas": [
-          "alavancagem alta: dívida líquida/EBITDA = 5.2x"
-        ],
-        "P/L": 32.1,
-        "EV/EBITDA": 10.2,
-        "ROE": 0.018,
-        "div_liq/EBITDA": 5.16,
-        "FCF_yield": 2.97,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (MGLU3.SA); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "MGLU3",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0092,
-            "mediana": -0.019,
-            "p_positivo": 0.47,
-            "pior": -0.1184,
-            "melhor": 0.1061,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0266,
-            "mediana": -0.0451,
-            "p_positivo": 0.27,
-            "pior": -0.1351,
-            "melhor": 0.1678,
-            "n": 15
-          },
-          "20": {
-            "media": -0.0562,
-            "mediana": -0.0853,
-            "p_positivo": 0.4,
-            "pior": -0.2854,
-            "melhor": 0.1227,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "MGLU3",
-            "indice": 202,
-            "data": "2026-01-23",
-            "distancia": 0.374,
-            "ret_20d": 0.0811
-          },
-          {
-            "ativo": "PETR4",
-            "indice": 279,
-            "data": null,
-            "distancia": 0.445,
-            "ret_20d": -0.1632
-          },
-          {
-            "ativo": "PRIO3",
-            "indice": 365,
-            "data": null,
-            "distancia": 0.446,
-            "ret_20d": 0.1227
-          },
-          {
-            "ativo": "MGLU3",
-            "indice": 258,
-            "data": "2026-04-16",
-            "distancia": 0.448,
-            "ret_20d": -0.2854
-          },
-          {
-            "ativo": "BBAS3",
-            "indice": 255,
-            "data": null,
-            "distancia": 0.463,
-            "ret_20d": -0.1612
-          },
-          {
-            "ativo": "VALE3",
-            "indice": 253,
-            "data": null,
-            "distancia": 0.467,
-            "ret_20d": -0.0146
-          },
-          {
-            "ativo": "PRIO3",
-            "indice": 281,
-            "data": null,
-            "distancia": 0.467,
-            "ret_20d": -0.1588
-          },
-          {
-            "ativo": "PRIO3",
-            "indice": 395,
-            "data": null,
-            "distancia": 0.477,
-            "ret_20d": -0.0853
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "alta",
-        "score": 35,
-        "tstat": 1.85,
-        "adx": 20.7,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "MGLU3",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 8.48,
-        "gap_pct": 0.0035,
-        "vwap": 8.5809,
-        "above_vwap": false,
-        "opening_range": [
-          8.48,
-          8.72
-        ],
-        "volume_ratio": 0.54,
-        "range_vs_atr": 0.28,
-        "stop": null,
-        "target": null,
+        "volume_ratio": 1.02,
+        "range_vs_atr": 0.58,
+        "stop": 38.34,
+        "target": 36.57,
         "notes": []
       }
     },
     {
       "ticker": "MSFT",
       "mercado": "US",
-      "ultimo": 428.19,
-      "atr": 14.9571,
+      "ultimo": 422.92,
+      "atr": 15.0636,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "a_favor",
@@ -2645,8 +2993,8 @@
         "seguranca": 22,
         "crescimento": 15,
         "alertas": [],
-        "P/L": 23.8,
-        "EV/EBITDA": 15.8,
+        "P/L": 23.5,
+        "EV/EBITDA": 15.6,
         "ROE": 0.284,
         "div_liq/EBITDA": 0.34,
         "FCF_yield": 0.062,
@@ -2659,85 +3007,85 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": -0.004,
-            "mediana": 0.0126,
-            "p_positivo": 0.53,
-            "pior": -0.1158,
+            "media": -0.0296,
+            "mediana": -0.0243,
+            "p_positivo": 0.47,
+            "pior": -0.303,
             "melhor": 0.203,
             "n": 15
           },
           "10": {
-            "media": -0.0372,
-            "mediana": 0.0098,
-            "p_positivo": 0.53,
-            "pior": -0.2273,
+            "media": -0.0581,
+            "mediana": -0.1053,
+            "p_positivo": 0.47,
+            "pior": -0.2873,
             "melhor": 0.1897,
             "n": 15
           },
           "20": {
-            "media": -0.0249,
-            "mediana": 0.0227,
-            "p_positivo": 0.53,
-            "pior": -0.2568,
+            "media": -0.0569,
+            "mediana": -0.0012,
+            "p_positivo": 0.47,
+            "pior": -0.471,
             "melhor": 0.2906,
             "n": 15
           }
         },
         "examples": [
           {
-            "ativo": "SOL",
-            "indice": 361,
-            "data": null,
-            "distancia": 0.11,
-            "ret_20d": -0.202
-          },
-          {
             "ativo": "PLTR",
-            "indice": 201,
+            "indice": 202,
             "data": null,
-            "distancia": 0.116,
-            "ret_20d": -0.1361
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 393,
-            "data": null,
-            "distancia": 0.137,
-            "ret_20d": -0.2246
-          },
-          {
-            "ativo": "PLTR",
-            "indice": 397,
-            "data": null,
-            "distancia": 0.138,
-            "ret_20d": 0.1071
-          },
-          {
-            "ativo": "ETH",
-            "indice": 365,
-            "data": null,
-            "distancia": 0.139,
-            "ret_20d": -0.1915
-          },
-          {
-            "ativo": "GME",
-            "indice": 287,
-            "data": null,
-            "distancia": 0.142,
-            "ret_20d": 0.0822
+            "distancia": 0.122,
+            "ret_20d": -0.0966
           },
           {
             "ativo": "TSLA",
             "indice": 243,
             "data": null,
-            "distancia": 0.143,
+            "distancia": 0.136,
             "ret_20d": 0.0584
+          },
+          {
+            "ativo": "ETH",
+            "indice": 365,
+            "data": null,
+            "distancia": 0.136,
+            "ret_20d": -0.1915
+          },
+          {
+            "ativo": "SOL",
+            "indice": 362,
+            "data": null,
+            "distancia": 0.138,
+            "ret_20d": -0.1846
+          },
+          {
+            "ativo": "PLTR",
+            "indice": 397,
+            "data": null,
+            "distancia": 0.142,
+            "ret_20d": 0.1071
+          },
+          {
+            "ativo": "GME",
+            "indice": 287,
+            "data": null,
+            "distancia": 0.158,
+            "ret_20d": 0.0822
+          },
+          {
+            "ativo": "NVDA",
+            "indice": 393,
+            "data": null,
+            "distancia": 0.167,
+            "ret_20d": -0.2246
           },
           {
             "ativo": "NVDA",
             "indice": 243,
             "data": null,
-            "distancia": 0.157,
+            "distancia": 0.174,
             "ret_20d": 0.2906
           }
         ],
@@ -2747,34 +3095,34 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 100,
-        "tstat": -6.08,
-        "adx": 28.3,
+        "tstat": -6.83,
+        "adx": 29.6,
         "rompimento": "rompimento_baixa_20d"
       },
       "intradia": {
         "ticker": "MSFT",
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
-        "last": 428.19,
-        "gap_pct": 0.001,
-        "vwap": 435.0292,
+        "last": 422.86,
+        "gap_pct": 0.0135,
+        "vwap": 427.5605,
         "above_vwap": false,
         "opening_range": [
-          437.2571,
-          443.05
+          431.785,
+          436.3
         ],
-        "volume_ratio": 1.28,
-        "range_vs_atr": 1.01,
-        "stop": 443.05,
-        "target": 413.23,
+        "volume_ratio": 1.14,
+        "range_vs_atr": 0.99,
+        "stop": 436.3,
+        "target": 407.8,
         "notes": []
       }
     },
     {
       "ticker": "MSTR",
       "mercado": "US",
-      "ultimo": 59.05,
-      "atr": 6.5757,
+      "ultimo": 57.075,
+      "atr": 6.2457,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "contra",
@@ -2802,9 +3150,9 @@
           "lucro negativo ou nulo",
           "queima caixa (FCF negativo)"
         ],
-        "P/L": -5.7,
-        "EV/EBITDA": -4.6,
-        "ROE": -0.078,
+        "P/L": -5.6,
+        "EV/EBITDA": -4.5,
+        "ROE": -0.077,
         "div_liq/EBITDA": -0.16,
         "FCF_yield": -0.0,
         "fonte": [
@@ -2816,26 +3164,26 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.1032,
-            "mediana": 0.0798,
-            "p_positivo": 0.87,
-            "pior": -0.0087,
+            "media": 0.084,
+            "mediana": 0.0658,
+            "p_positivo": 0.8,
+            "pior": -0.2012,
             "melhor": 0.3263,
             "n": 15
           },
           "10": {
-            "media": 0.1317,
+            "media": 0.1074,
             "mediana": 0.0978,
-            "p_positivo": 0.93,
-            "pior": -0.0174,
+            "p_positivo": 0.8,
+            "pior": -0.186,
             "melhor": 0.5263,
             "n": 15
           },
           "20": {
-            "media": 0.1195,
+            "media": 0.0964,
             "mediana": 0.1459,
             "p_positivo": 0.67,
-            "pior": -0.2026,
+            "pior": -0.2582,
             "melhor": 0.7368,
             "n": 15
           }
@@ -2845,57 +3193,57 @@
             "ativo": "COIN",
             "indice": 212,
             "data": null,
-            "distancia": 0.189,
+            "distancia": 0.238,
             "ret_20d": 0.3859
           },
           {
             "ativo": "MSTR",
             "indice": 207,
             "data": "2026-02-05",
-            "distancia": 0.347,
+            "distancia": 0.339,
             "ret_20d": 0.2481
           },
           {
             "ativo": "MSTR",
-            "indice": 306,
-            "data": "2026-06-30",
-            "distancia": 0.388,
-            "ret_20d": 0.0736
+            "indice": 304,
+            "data": "2026-06-26",
+            "distancia": 0.412,
+            "ret_20d": 0.1985
           },
           {
             "ativo": "AMC",
-            "indice": 218,
+            "indice": 221,
             "data": null,
-            "distancia": 0.458,
-            "ret_20d": -0.113
+            "distancia": 0.466,
+            "ret_20d": -0.1491
           },
           {
             "ativo": "SOL",
             "indice": 374,
             "data": null,
-            "distancia": 0.562,
+            "distancia": 0.582,
             "ret_20d": -0.1571
           },
           {
             "ativo": "ETH",
             "indice": 374,
             "data": null,
-            "distancia": 0.577,
+            "distancia": 0.595,
             "ret_20d": -0.1055
           },
           {
             "ativo": "AMC",
             "indice": 242,
             "data": null,
-            "distancia": 0.606,
+            "distancia": 0.607,
             "ret_20d": 0.7368
           },
           {
-            "ativo": "SOL",
-            "indice": 211,
+            "ativo": "AMC",
+            "indice": 200,
             "data": null,
-            "distancia": 0.658,
-            "ret_20d": 0.1643
+            "distancia": 0.614,
+            "ret_20d": -0.2
           }
         ],
         "state": null
@@ -2904,46 +3252,44 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 100,
-        "tstat": -19.86,
-        "adx": 46.0,
+        "tstat": -20.43,
+        "adx": 46.7,
         "rompimento": "rompimento_baixa_20d"
       },
       "intradia": {
         "ticker": "MSTR",
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
-        "last": 59.05,
-        "gap_pct": 0.0086,
-        "vwap": 60.8034,
+        "last": 57.03,
+        "gap_pct": -0.0107,
+        "vwap": 57.4516,
         "above_vwap": false,
         "opening_range": [
-          60.38,
-          62.62
+          57.25,
+          58.85
         ],
-        "volume_ratio": 0.63,
-        "range_vs_atr": 0.55,
-        "stop": 62.62,
-        "target": 52.47,
-        "notes": [
-          "volume fraco: setup sem confirmação"
-        ]
+        "volume_ratio": 0.81,
+        "range_vs_atr": 0.36,
+        "stop": 58.85,
+        "target": 50.78,
+        "notes": []
       }
     },
     {
       "ticker": "MXRF11",
       "mercado": "BR",
-      "ultimo": 8.55,
-      "atr": 0.1543,
+      "ultimo": 8.44,
+      "atr": 0.155,
       "operacao": "nenhuma",
       "votos": {
         "balanco": null,
-        "analogos": "neutro",
+        "analogos": "a_favor",
         "noticias": null,
         "tendencia": "contra",
-        "intradia": "neutro"
+        "intradia": "contra"
       },
-      "a_favor": 0,
-      "contra": 1,
+      "a_favor": 1,
+      "contra": 2,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -2957,86 +3303,86 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0044,
+            "media": -0.001,
             "mediana": 0.0137,
-            "p_positivo": 0.67,
+            "p_positivo": 0.6,
             "pior": -0.2024,
-            "melhor": 0.0696,
+            "melhor": 0.0509,
             "n": 15
           },
           "10": {
-            "media": 0.0102,
+            "media": 0.0076,
             "mediana": 0.0127,
             "p_positivo": 0.6,
             "pior": -0.1403,
-            "melhor": 0.1944,
+            "melhor": 0.1043,
             "n": 15
           },
           "20": {
-            "media": 0.042,
-            "mediana": 0.0238,
-            "p_positivo": 0.53,
-            "pior": -0.0693,
+            "media": 0.0475,
+            "mediana": 0.0304,
+            "p_positivo": 0.67,
+            "pior": -0.0612,
             "melhor": 0.3088,
             "n": 15
           }
         },
         "examples": [
           {
-            "ativo": "XPML11",
-            "indice": 372,
+            "ativo": "MSFT",
+            "indice": 315,
             "data": null,
-            "distancia": 0.08,
-            "ret_20d": -0.0119
+            "distancia": 0.084,
+            "ret_20d": 0.3088
           },
           {
             "ativo": "TSLA",
             "indice": 321,
             "data": null,
-            "distancia": 0.094,
+            "distancia": 0.097,
             "ret_20d": -0.0612
           },
           {
-            "ativo": "QQQ",
-            "indice": 244,
-            "data": null,
-            "distancia": 0.096,
-            "ret_20d": 0.1462
-          },
-          {
-            "ativo": "MSFT",
-            "indice": 315,
-            "data": null,
-            "distancia": 0.097,
-            "ret_20d": 0.3088
-          },
-          {
             "ativo": "HGLG11",
-            "indice": 320,
+            "indice": 322,
             "data": null,
-            "distancia": 0.099,
-            "ret_20d": -0.0214
+            "distancia": 0.119,
+            "ret_20d": -0.0228
+          },
+          {
+            "ativo": "KNRI11",
+            "indice": 306,
+            "data": null,
+            "distancia": 0.12,
+            "ret_20d": 0.038
           },
           {
             "ativo": "MXRF11",
             "indice": 351,
             "data": "2026-08-28",
-            "distancia": 0.102,
+            "distancia": 0.124,
             "ret_20d": -0.0237
           },
           {
             "ativo": "HGLG11",
             "indice": 360,
             "data": null,
-            "distancia": 0.128,
+            "distancia": 0.125,
             "ret_20d": 0.0793
           },
           {
-            "ativo": "NVDA",
-            "indice": 227,
+            "ativo": "XPML11",
+            "indice": 370,
             "data": null,
-            "distancia": 0.131,
-            "ret_20d": -0.001
+            "distancia": 0.128,
+            "ret_20d": 0.0154
+          },
+          {
+            "ativo": "BOVA11",
+            "indice": 343,
+            "data": null,
+            "distancia": 0.129,
+            "ret_20d": 0.1168
           }
         ],
         "state": null
@@ -3045,34 +3391,34 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 85,
-        "tstat": -7.27,
-        "adx": 27.1,
+        "tstat": -7.69,
+        "adx": 27.6,
         "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "MXRF11",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 8.55,
-        "gap_pct": -0.0012,
-        "vwap": 8.5523,
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 8.43,
+        "gap_pct": 0.0023,
+        "vwap": 8.4998,
         "above_vwap": false,
         "opening_range": [
-          8.53,
-          8.56
+          8.52,
+          8.59
         ],
-        "volume_ratio": 1.29,
-        "range_vs_atr": 0.65,
-        "stop": null,
-        "target": null,
+        "volume_ratio": 0.93,
+        "range_vs_atr": 1.1,
+        "stop": 8.59,
+        "target": 8.28,
         "notes": []
       }
     },
     {
       "ticker": "NVDA",
       "mercado": "US",
-      "ultimo": 123.62,
-      "atr": 8.4407,
+      "ultimo": 119.81,
+      "atr": 7.6829,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "a_favor",
@@ -3097,11 +3443,11 @@
         "seguranca": 25,
         "crescimento": 15,
         "alertas": [],
-        "P/L": 24.7,
-        "EV/EBITDA": 12.0,
+        "P/L": 24.0,
+        "EV/EBITDA": 11.7,
         "ROE": 0.451,
-        "div_liq/EBITDA": -0.24,
-        "FCF_yield": 0.054,
+        "div_liq/EBITDA": -0.16,
+        "FCF_yield": 0.055,
         "fonte": [
           "fonte: Yahoo quoteSummary (NVDA); crescimento é o último ano, não CAGR 5 anos"
         ]
@@ -3111,26 +3457,26 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0253,
+            "media": 0.0246,
             "mediana": 0.0268,
-            "p_positivo": 0.67,
-            "pior": -0.1216,
+            "p_positivo": 0.73,
+            "pior": -0.2292,
             "melhor": 0.2054,
             "n": 15
           },
           "10": {
-            "media": 0.0456,
+            "media": 0.047,
             "mediana": 0.0471,
-            "p_positivo": 0.8,
-            "pior": -0.0945,
+            "p_positivo": 0.73,
+            "pior": -0.0828,
             "melhor": 0.2468,
             "n": 15
           },
           "20": {
-            "media": 0.0447,
+            "media": 0.0338,
             "mediana": 0.0489,
             "p_positivo": 0.73,
-            "pior": -0.2326,
+            "pior": -0.2409,
             "melhor": 0.252,
             "n": 15
           }
@@ -3140,56 +3486,56 @@
             "ativo": "COIN",
             "indice": 218,
             "data": null,
-            "distancia": 0.418,
+            "distancia": 0.428,
             "ret_20d": 0.252
-          },
-          {
-            "ativo": "MSTR",
-            "indice": 211,
-            "data": null,
-            "distancia": 0.463,
-            "ret_20d": 0.0894
           },
           {
             "ativo": "AMC",
             "indice": 200,
             "data": null,
-            "distancia": 0.476,
+            "distancia": 0.469,
             "ret_20d": -0.2
+          },
+          {
+            "ativo": "MSTR",
+            "indice": 211,
+            "data": null,
+            "distancia": 0.471,
+            "ret_20d": 0.0894
           },
           {
             "ativo": "MSFT",
             "indice": 207,
             "data": null,
-            "distancia": 0.486,
+            "distancia": 0.513,
             "ret_20d": 0.0388
           },
           {
             "ativo": "TSLA",
             "indice": 324,
             "data": null,
-            "distancia": 0.541,
+            "distancia": 0.56,
             "ret_20d": 0.1285
           },
           {
             "ativo": "MSTR",
             "indice": 310,
             "data": null,
-            "distancia": 0.599,
+            "distancia": 0.612,
             "ret_20d": 0.003
           },
           {
             "ativo": "ETH",
             "indice": 225,
             "data": null,
-            "distancia": 0.621,
+            "distancia": 0.634,
             "ret_20d": 0.1664
           },
           {
             "ativo": "ETH",
             "indice": 376,
             "data": null,
-            "distancia": 0.63,
+            "distancia": 0.642,
             "ret_20d": -0.1531
           }
         ],
@@ -3199,44 +3545,46 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 100,
-        "tstat": -20.5,
-        "adx": 44.5,
+        "tstat": -21.61,
+        "adx": 44.8,
         "rompimento": "rompimento_baixa_20d"
       },
       "intradia": {
         "ticker": "NVDA",
         "kind": "rompimento_faixa_baixa",
         "direction": "venda",
-        "last": 123.62,
-        "gap_pct": -0.0014,
-        "vwap": 126.8517,
+        "last": 119.805,
+        "gap_pct": -0.0032,
+        "vwap": 121.0341,
         "above_vwap": false,
         "opening_range": [
-          126.88,
-          129.67
+          122.02,
+          123.565
         ],
-        "volume_ratio": 0.82,
-        "range_vs_atr": 0.73,
-        "stop": 129.67,
-        "target": 115.18,
-        "notes": []
+        "volume_ratio": 6.23,
+        "range_vs_atr": 0.51,
+        "stop": 123.57,
+        "target": 112.12,
+        "notes": [
+          "volume 6.2x o normal para este horário"
+        ]
       }
     },
     {
       "ticker": "PETR4",
       "mercado": "BR",
-      "ultimo": 39.55,
-      "atr": 1.3786,
+      "ultimo": 39.09,
+      "atr": 1.3529,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "a_favor",
         "analogos": "a_favor",
-        "noticias": null,
+        "noticias": "neutro",
         "tendencia": "contra",
-        "intradia": "contra"
+        "intradia": "neutro"
       },
       "a_favor": 2,
-      "contra": 2,
+      "contra": 1,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -3255,7 +3603,7 @@
         "EV/EBITDA": 1.9,
         "ROE": 0.486,
         "div_liq/EBITDA": 1.11,
-        "FCF_yield": 1.033,
+        "FCF_yield": 1.045,
         "fonte": [
           "fonte: Yahoo quoteSummary (PETR4.SA); crescimento é o último ano, não CAGR 5 anos"
         ]
@@ -3265,25 +3613,25 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0351,
-            "mediana": 0.033,
-            "p_positivo": 0.8,
-            "pior": -0.0511,
-            "melhor": 0.12,
+            "media": 0.0289,
+            "mediana": 0.0249,
+            "p_positivo": 0.73,
+            "pior": -0.052,
+            "melhor": 0.0996,
             "n": 15
           },
           "10": {
-            "media": 0.0638,
-            "mediana": 0.0923,
-            "p_positivo": 0.8,
-            "pior": -0.0849,
+            "media": 0.0625,
+            "mediana": 0.068,
+            "p_positivo": 0.87,
+            "pior": -0.0727,
             "melhor": 0.1916,
             "n": 15
           },
           "20": {
-            "media": 0.0606,
-            "mediana": 0.0586,
-            "p_positivo": 0.8,
+            "media": 0.0386,
+            "mediana": 0.0556,
+            "p_positivo": 0.73,
             "pior": -0.2531,
             "melhor": 0.2758,
             "n": 15
@@ -3294,102 +3642,112 @@
             "ativo": "BBAS3",
             "indice": 294,
             "data": null,
-            "distancia": 0.125,
+            "distancia": 0.098,
             "ret_20d": 0.0279
           },
           {
             "ativo": "MGLU3",
             "indice": 272,
             "data": null,
-            "distancia": 0.173,
+            "distancia": 0.189,
             "ret_20d": -0.2531
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 389,
+            "data": null,
+            "distancia": 0.194,
+            "ret_20d": -0.1084
+          },
+          {
+            "ativo": "PETR4",
+            "indice": 312,
+            "data": "2026-07-06",
+            "distancia": 0.213,
+            "ret_20d": 0.1398
           },
           {
             "ativo": "BBAS3",
             "indice": 343,
             "data": null,
-            "distancia": 0.193,
+            "distancia": 0.229,
             "ret_20d": 0.2758
-          },
-          {
-            "ativo": "VALE3",
-            "indice": 379,
-            "data": null,
-            "distancia": 0.197,
-            "ret_20d": -0.0226
-          },
-          {
-            "ativo": "PETR4",
-            "indice": 306,
-            "data": "2026-06-26",
-            "distancia": 0.21,
-            "ret_20d": 0.109
-          },
-          {
-            "ativo": "ITUB4",
-            "indice": 279,
-            "data": null,
-            "distancia": 0.222,
-            "ret_20d": 0.0521
-          },
-          {
-            "ativo": "VALE3",
-            "indice": 314,
-            "data": null,
-            "distancia": 0.224,
-            "ret_20d": 0.0545
           },
           {
             "ativo": "PRIO3",
             "indice": 311,
             "data": null,
-            "distancia": 0.249,
+            "distancia": 0.235,
             "ret_20d": 0.149
+          },
+          {
+            "ativo": "VALE3",
+            "indice": 314,
+            "data": null,
+            "distancia": 0.241,
+            "ret_20d": 0.0545
+          },
+          {
+            "ativo": "ITUB4",
+            "indice": 279,
+            "data": null,
+            "distancia": 0.253,
+            "ret_20d": 0.0521
           }
         ],
         "state": null
       },
-      "noticia": null,
+      "noticia": {
+        "acao": "ignorar",
+        "score": 0.244,
+        "fontes": 1,
+        "manchetes": [
+          "Petrobras (PETR4) informa que campo de Búzios superou 1,3 milhão de barris por dia"
+        ],
+        "evidencia": [
+          "uma única fonte"
+        ]
+      },
       "tendencia": {
         "direcao": "baixa",
         "score": 100,
-        "tstat": -7.92,
-        "adx": 37.2,
+        "tstat": -8.58,
+        "adx": 37.4,
         "rompimento": "rompimento_baixa_20d"
       },
       "intradia": {
         "ticker": "PETR4",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 39.55,
-        "gap_pct": 0.0018,
-        "vwap": 39.6852,
+        "kind": "nenhum",
+        "direction": "neutro",
+        "last": 39.08,
+        "gap_pct": -0.0035,
+        "vwap": 39.1778,
         "above_vwap": false,
         "opening_range": [
-          39.75,
-          40.05
+          39.06,
+          39.43
         ],
-        "volume_ratio": 1.17,
-        "range_vs_atr": 0.57,
-        "stop": 40.05,
-        "target": 38.17,
+        "volume_ratio": 1.27,
+        "range_vs_atr": 0.55,
+        "stop": null,
+        "target": null,
         "notes": []
       }
     },
     {
       "ticker": "PLTR",
       "mercado": "US",
-      "ultimo": 175.89,
-      "atr": 8.1954,
+      "ultimo": 178.49,
+      "atr": 8.3035,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "a_favor",
-        "analogos": "a_favor",
+        "analogos": "neutro",
         "noticias": null,
         "tendencia": "neutro",
         "intradia": "contra"
       },
-      "a_favor": 2,
+      "a_favor": 1,
       "contra": 1,
       "stop": null,
       "alvo": null,
@@ -3405,8 +3763,8 @@
         "seguranca": 25,
         "crescimento": 15,
         "alertas": [],
-        "P/L": 249.7,
-        "EV/EBITDA": 117.8,
+        "P/L": 253.3,
+        "EV/EBITDA": 119.6,
         "ROE": 0.151,
         "div_liq/EBITDA": -3.08,
         "FCF_yield": 0.01,
@@ -3419,86 +3777,86 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": -0.0016,
-            "mediana": 0.0042,
+            "media": -0.0006,
+            "mediana": 0.0018,
             "p_positivo": 0.53,
-            "pior": -0.0743,
-            "melhor": 0.0805,
+            "pior": -0.1327,
+            "melhor": 0.1236,
             "n": 15
           },
           "10": {
-            "media": -0.0106,
-            "mediana": -0.0092,
-            "p_positivo": 0.47,
-            "pior": -0.2029,
-            "melhor": 0.1135,
+            "media": 0.009,
+            "mediana": 0.0257,
+            "p_positivo": 0.6,
+            "pior": -0.1418,
+            "melhor": 0.1227,
             "n": 15
           },
           "20": {
-            "media": 0.0138,
-            "mediana": 0.0202,
-            "p_positivo": 0.67,
-            "pior": -0.2571,
-            "melhor": 0.139,
+            "media": 0.0023,
+            "mediana": 0.0014,
+            "p_positivo": 0.53,
+            "pior": -0.1158,
+            "melhor": 0.1292,
             "n": 15
           }
         },
         "examples": [
           {
             "ativo": "NVDA",
-            "indice": 317,
+            "indice": 322,
             "data": null,
-            "distancia": 0.107,
-            "ret_20d": 0.0863
+            "distancia": 0.118,
+            "ret_20d": 0.0388
+          },
+          {
+            "ativo": "AMZN",
+            "indice": 320,
+            "data": null,
+            "distancia": 0.124,
+            "ret_20d": 0.0481
           },
           {
             "ativo": "NVDA",
             "indice": 345,
             "data": null,
-            "distancia": 0.115,
+            "distancia": 0.134,
             "ret_20d": 0.0585
           },
           {
-            "ativo": "AMZN",
-            "indice": 321,
-            "data": null,
-            "distancia": 0.13,
-            "ret_20d": 0.0857
-          },
-          {
-            "ativo": "NVDA",
-            "indice": 233,
-            "data": null,
-            "distancia": 0.132,
-            "ret_20d": 0.0725
-          },
-          {
             "ativo": "AAPL",
-            "indice": 253,
+            "indice": 252,
             "data": null,
-            "distancia": 0.134,
-            "ret_20d": 0.139
+            "distancia": 0.158,
+            "ret_20d": 0.1292
+          },
+          {
+            "ativo": "GME",
+            "indice": 264,
+            "data": null,
+            "distancia": 0.161,
+            "ret_20d": -0.1158
           },
           {
             "ativo": "QQQ",
-            "indice": 343,
+            "indice": 346,
             "data": null,
-            "distancia": 0.143,
-            "ret_20d": 0.0393
+            "distancia": 0.166,
+            "ret_20d": 0.0418
           },
           {
-            "ativo": "TSLA",
-            "indice": 210,
+            "ativo": "AMZN",
+            "indice": 390,
             "data": null,
-            "distancia": 0.15,
-            "ret_20d": -0.0409
+            "distancia": 0.167,
+            "ret_20d": -0.0399
           },
           {
-            "ativo": "BTC",
-            "indice": 358,
+            "ativo": "AMZN",
+            "indice": 205,
             "data": null,
-            "distancia": 0.15,
-            "ret_20d": -0.2571
+            "distancia": 0.171,
+            "ret_20d": -0.0914
           }
         ],
         "state": null
@@ -3507,44 +3865,47 @@
       "tendencia": {
         "direcao": "baixa",
         "score": 40,
-        "tstat": -5.11,
-        "adx": 15.5,
+        "tstat": -5.14,
+        "adx": 14.6,
         "rompimento": "nenhum"
       },
       "intradia": {
         "ticker": "PLTR",
-        "kind": "rompimento_faixa_baixa",
+        "kind": "reversao_vwap",
         "direction": "venda",
-        "last": 175.89,
-        "gap_pct": -0.0045,
-        "vwap": 178.8255,
+        "last": 178.42,
+        "gap_pct": 0.0222,
+        "vwap": 179.3437,
         "above_vwap": false,
         "opening_range": [
-          176.84,
-          182.68
+          175.5005,
+          180.39
         ],
-        "volume_ratio": 0.9,
-        "range_vs_atr": 0.85,
-        "stop": 182.68,
-        "target": 167.69,
-        "notes": []
+        "volume_ratio": 0.65,
+        "range_vs_atr": 0.83,
+        "stop": 182.41,
+        "target": 175.9,
+        "notes": [
+          "gap de +2.2% na abertura",
+          "volume fraco: setup sem confirmação"
+        ]
       }
     },
     {
       "ticker": "PRIO3",
       "mercado": "BR",
-      "ultimo": 55.7,
-      "atr": 2.0064,
+      "ultimo": 54.31,
+      "atr": 1.9914,
       "operacao": "nenhuma",
       "votos": {
         "balanco": "a_favor",
-        "analogos": "neutro",
+        "analogos": "a_favor",
         "noticias": null,
         "tendencia": "contra",
-        "intradia": "neutro"
+        "intradia": "contra"
       },
-      "a_favor": 1,
-      "contra": 1,
+      "a_favor": 2,
+      "contra": 2,
       "stop": null,
       "alvo": null,
       "porteiro": null,
@@ -3559,11 +3920,11 @@
         "seguranca": 22,
         "crescimento": 15,
         "alertas": [],
-        "P/L": 19.6,
+        "P/L": 19.1,
         "EV/EBITDA": 3.8,
         "ROE": 0.073,
         "div_liq/EBITDA": 1.13,
-        "FCF_yield": 0.312,
+        "FCF_yield": 0.32,
         "fonte": [
           "fonte: Yahoo quoteSummary (PRIO3.SA); crescimento é o último ano, não CAGR 5 anos"
         ]
@@ -3573,85 +3934,85 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.0372,
-            "mediana": 0.0424,
-            "p_positivo": 0.73,
-            "pior": -0.0642,
+            "media": 0.0348,
+            "mediana": 0.0387,
+            "p_positivo": 0.67,
+            "pior": -0.0173,
             "melhor": 0.12,
             "n": 15
           },
           "10": {
             "media": 0.054,
-            "mediana": 0.0377,
+            "mediana": 0.0457,
             "p_positivo": 0.87,
             "pior": -0.1448,
-            "melhor": 0.2445,
+            "melhor": 0.1916,
             "n": 15
           },
           "20": {
-            "media": 0.028,
-            "mediana": 0.0447,
-            "p_positivo": 0.6,
+            "media": 0.0304,
+            "mediana": 0.0545,
+            "p_positivo": 0.67,
             "pior": -0.2141,
-            "melhor": 0.286,
+            "melhor": 0.2758,
             "n": 15
           }
         },
         "examples": [
           {
-            "ativo": "ITUB4",
-            "indice": 345,
-            "data": null,
-            "distancia": 0.086,
-            "ret_20d": 0.1285
-          },
-          {
-            "ativo": "MGLU3",
-            "indice": 245,
-            "data": null,
-            "distancia": 0.108,
-            "ret_20d": 0.0556
-          },
-          {
             "ativo": "VALE3",
-            "indice": 390,
+            "indice": 391,
             "data": null,
-            "distancia": 0.113,
-            "ret_20d": -0.1162
+            "distancia": 0.123,
+            "ret_20d": -0.0678
           },
           {
             "ativo": "BBAS3",
-            "indice": 275,
+            "indice": 343,
             "data": null,
-            "distancia": 0.125,
-            "ret_20d": -0.065
+            "distancia": 0.133,
+            "ret_20d": 0.2758
+          },
+          {
+            "ativo": "ITUB4",
+            "indice": 345,
+            "data": null,
+            "distancia": 0.139,
+            "ret_20d": 0.1285
           },
           {
             "ativo": "WEGE3",
             "indice": 279,
             "data": null,
-            "distancia": 0.131,
+            "distancia": 0.145,
             "ret_20d": 0.0473
           },
           {
-            "ativo": "VALE3",
-            "indice": 369,
+            "ativo": "MGLU3",
+            "indice": 245,
             "data": null,
-            "distancia": 0.143,
-            "ret_20d": -0.124
+            "distancia": 0.149,
+            "ret_20d": 0.0556
           },
           {
             "ativo": "BBAS3",
-            "indice": 345,
+            "indice": 275,
             "data": null,
-            "distancia": 0.147,
-            "ret_20d": 0.286
+            "distancia": 0.158,
+            "ret_20d": -0.065
+          },
+          {
+            "ativo": "WEGE3",
+            "indice": 388,
+            "data": null,
+            "distancia": 0.183,
+            "ret_20d": 0.1343
           },
           {
             "ativo": "ITUB4",
             "indice": 290,
             "data": null,
-            "distancia": 0.17,
+            "distancia": 0.21,
             "ret_20d": 0.0968
           }
         ],
@@ -3660,27 +4021,27 @@
       "noticia": null,
       "tendencia": {
         "direcao": "baixa",
-        "score": 85,
-        "tstat": -2.58,
-        "adx": 28.4,
-        "rompimento": "nenhum"
+        "score": 100,
+        "tstat": -3.04,
+        "adx": 30.1,
+        "rompimento": "rompimento_baixa_20d"
       },
       "intradia": {
         "ticker": "PRIO3",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 55.7,
-        "gap_pct": 0.0072,
-        "vwap": 55.7388,
+        "kind": "rompimento_faixa_baixa",
+        "direction": "venda",
+        "last": 54.3,
+        "gap_pct": -0.0125,
+        "vwap": 54.6539,
         "above_vwap": false,
         "opening_range": [
-          55.43,
-          55.69
+          55.14,
+          55.53
         ],
-        "volume_ratio": 0.67,
-        "range_vs_atr": 0.48,
-        "stop": null,
-        "target": null,
+        "volume_ratio": 1.43,
+        "range_vs_atr": 0.76,
+        "stop": 55.53,
+        "target": 52.31,
         "notes": []
       }
     },
@@ -3693,7 +4054,7 @@
       "votos": {
         "balanco": null,
         "analogos": "neutro",
-        "noticias": null,
+        "noticias": "neutro",
         "tendencia": "contra",
         "intradia": "neutro"
       },
@@ -3712,15 +4073,15 @@
         "n": 15,
         "horizons": {
           "5": {
-            "media": 0.024,
+            "media": 0.0168,
             "mediana": -0.0067,
             "p_positivo": 0.47,
-            "pior": -0.1216,
+            "pior": -0.2292,
             "melhor": 0.2054,
             "n": 15
           },
           "10": {
-            "media": 0.0229,
+            "media": 0.025,
             "mediana": 0.0624,
             "p_positivo": 0.53,
             "pior": -0.1356,
@@ -3728,10 +4089,10 @@
             "n": 15
           },
           "20": {
-            "media": 0.0258,
+            "media": 0.0253,
             "mediana": 0.0761,
             "p_positivo": 0.6,
-            "pior": -0.2326,
+            "pior": -0.2409,
             "melhor": 0.2073,
             "n": 15
           }
@@ -3796,7 +4157,17 @@
         ],
         "state": null
       },
-      "noticia": null,
+      "noticia": {
+        "acao": "ignorar",
+        "score": 0.0,
+        "fontes": 1,
+        "manchetes": [
+          "Tokenização avança no Brasil com novas etapas de testes acompanhados pela CVM"
+        ],
+        "evidencia": [
+          "uma única fonte"
+        ]
+      },
       "tendencia": {
         "direcao": "baixa",
         "score": 100,
@@ -3808,340 +4179,16 @@
         "ticker": "SOL",
         "kind": "nenhum",
         "direction": "neutro",
-        "last": 55.4,
-        "gap_pct": 0.0,
-        "vwap": 55.1782,
+        "last": 55.9,
+        "gap_pct": 0.0002,
+        "vwap": 55.5469,
         "above_vwap": true,
         "opening_range": [
           55.58,
-          55.93
+          55.94
         ],
-        "volume_ratio": 2.8,
-        "range_vs_atr": 0.56,
-        "stop": null,
-        "target": null,
-        "notes": [
-          "volume 2.8x o normal para este horário"
-        ]
-      }
-    },
-    {
-      "ticker": "VALE3",
-      "mercado": "BR",
-      "ultimo": 55.48,
-      "atr": 1.5879,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "neutro",
-        "analogos": "a_favor",
-        "noticias": "neutro",
-        "tendencia": "contra",
-        "intradia": "contra"
-      },
-      "a_favor": 1,
-      "contra": 2,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 54,
-        "valuation": 18,
-        "qualidade": 14,
-        "seguranca": 22,
-        "crescimento": 0,
-        "alertas": [],
-        "P/L": 100.4,
-        "EV/EBITDA": 4.6,
-        "ROE": 0.012,
-        "div_liq/EBITDA": 1.2,
-        "FCF_yield": 0.211,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (VALE3.SA); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "VALE3",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": 0.0356,
-            "mediana": 0.0204,
-            "p_positivo": 0.8,
-            "pior": -0.0936,
-            "melhor": 0.1563,
-            "n": 15
-          },
-          "10": {
-            "media": 0.0534,
-            "mediana": 0.008,
-            "p_positivo": 0.53,
-            "pior": -0.0712,
-            "melhor": 0.4014,
-            "n": 15
-          },
-          "20": {
-            "media": 0.0356,
-            "mediana": 0.0237,
-            "p_positivo": 0.67,
-            "pior": -0.2849,
-            "melhor": 0.4183,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "VALE3",
-            "indice": 396,
-            "data": "2026-11-04",
-            "distancia": 0.119,
-            "ret_20d": -0.0738
-          },
-          {
-            "ativo": "BBAS3",
-            "indice": 344,
-            "data": null,
-            "distancia": 0.202,
-            "ret_20d": 0.26
-          },
-          {
-            "ativo": "MGLU3",
-            "indice": 246,
-            "data": null,
-            "distancia": 0.267,
-            "ret_20d": 0.01
-          },
-          {
-            "ativo": "WEGE3",
-            "indice": 280,
-            "data": null,
-            "distancia": 0.273,
-            "ret_20d": 0.0759
-          },
-          {
-            "ativo": "VALE3",
-            "indice": 372,
-            "data": "2026-09-29",
-            "distancia": 0.292,
-            "ret_20d": -0.1182
-          },
-          {
-            "ativo": "BBAS3",
-            "indice": 271,
-            "data": null,
-            "distancia": 0.327,
-            "ret_20d": -0.1162
-          },
-          {
-            "ativo": "ITUB4",
-            "indice": 347,
-            "data": null,
-            "distancia": 0.335,
-            "ret_20d": 0.1149
-          },
-          {
-            "ativo": "WEGE3",
-            "indice": 390,
-            "data": null,
-            "distancia": 0.349,
-            "ret_20d": 0.115
-          }
-        ],
-        "state": null
-      },
-      "noticia": {
-        "acao": "ignorar",
-        "score": -0.162,
-        "fontes": 2,
-        "manchetes": [
-          "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
-          "Tempo real: Ibovespa cai e perde os 164 mil pontos com Vale (VALE3) e piora de NY; dólar sobe e fecha a R$ 5,77 - Money Times"
-        ],
-        "evidencia": [
-          "sentimento fraco"
-        ]
-      },
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 65,
-        "tstat": -21.49,
-        "adx": 19.9,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "VALE3",
-        "kind": "rompimento_faixa_baixa",
-        "direction": "venda",
-        "last": 55.48,
-        "gap_pct": -0.0274,
-        "vwap": 56.3283,
-        "above_vwap": false,
-        "opening_range": [
-          56.48,
-          57.36
-        ],
-        "volume_ratio": 1.09,
-        "range_vs_atr": 1.2,
-        "stop": 57.36,
-        "target": 53.89,
-        "notes": [
-          "gap de -2.7% na abertura",
-          "proxy (ADR/EWZ) na véspera: -5.1%"
-        ]
-      }
-    },
-    {
-      "ticker": "WEGE3",
-      "mercado": "BR",
-      "ultimo": 47.4,
-      "atr": 1.37,
-      "operacao": "nenhuma",
-      "votos": {
-        "balanco": "neutro",
-        "analogos": "neutro",
-        "noticias": null,
-        "tendencia": "contra",
-        "intradia": "neutro"
-      },
-      "a_favor": 0,
-      "contra": 1,
-      "stop": null,
-      "alvo": null,
-      "porteiro": null,
-      "ganho_pct": 0,
-      "risco_pct": 0,
-      "razao_ganho_risco": null,
-      "prazo_esperado": null,
-      "balanco": {
-        "score": 59,
-        "valuation": 2,
-        "qualidade": 27,
-        "seguranca": 25,
-        "crescimento": 5,
-        "alertas": [],
-        "P/L": 31.2,
-        "EV/EBITDA": 23.0,
-        "ROE": 0.32,
-        "div_liq/EBITDA": -0.21,
-        "FCF_yield": 0.031,
-        "fonte": [
-          "fonte: Yahoo quoteSummary (WEGE3.SA); crescimento é o último ano, não CAGR 5 anos"
-        ]
-      },
-      "analogos": {
-        "ticker": "WEGE3",
-        "n": 15,
-        "horizons": {
-          "5": {
-            "media": -0.0148,
-            "mediana": -0.0389,
-            "p_positivo": 0.4,
-            "pior": -0.1096,
-            "melhor": 0.0876,
-            "n": 15
-          },
-          "10": {
-            "media": -0.0029,
-            "mediana": -0.0032,
-            "p_positivo": 0.47,
-            "pior": -0.2062,
-            "melhor": 0.1202,
-            "n": 15
-          },
-          "20": {
-            "media": -0.0168,
-            "mediana": -0.0025,
-            "p_positivo": 0.47,
-            "pior": -0.2245,
-            "melhor": 0.1127,
-            "n": 15
-          }
-        },
-        "examples": [
-          {
-            "ativo": "VALE3",
-            "indice": 310,
-            "data": null,
-            "distancia": 0.094,
-            "ret_20d": -0.0275
-          },
-          {
-            "ativo": "ITUB4",
-            "indice": 272,
-            "data": null,
-            "distancia": 0.119,
-            "ret_20d": -0.0664
-          },
-          {
-            "ativo": "WEGE3",
-            "indice": 322,
-            "data": "2026-07-20",
-            "distancia": 0.143,
-            "ret_20d": 0.1127
-          },
-          {
-            "ativo": "WEGE3",
-            "indice": 245,
-            "data": "2026-03-27",
-            "distancia": 0.146,
-            "ret_20d": -0.0025
-          },
-          {
-            "ativo": "WEGE3",
-            "indice": 291,
-            "data": "2026-06-05",
-            "distancia": 0.157,
-            "ret_20d": 0.0947
-          },
-          {
-            "ativo": "ITUB4",
-            "indice": 294,
-            "data": null,
-            "distancia": 0.158,
-            "ret_20d": 0.0643
-          },
-          {
-            "ativo": "VALE3",
-            "indice": 344,
-            "data": null,
-            "distancia": 0.167,
-            "ret_20d": 0.033
-          },
-          {
-            "ativo": "WEGE3",
-            "indice": 384,
-            "data": "2026-10-16",
-            "distancia": 0.17,
-            "ret_20d": 0.0502
-          }
-        ],
-        "state": null
-      },
-      "noticia": null,
-      "tendencia": {
-        "direcao": "baixa",
-        "score": 50,
-        "tstat": -1.56,
-        "adx": 12.5,
-        "rompimento": "nenhum"
-      },
-      "intradia": {
-        "ticker": "WEGE3",
-        "kind": "nenhum",
-        "direction": "neutro",
-        "last": 47.4,
-        "gap_pct": -0.0038,
-        "vwap": 47.8368,
-        "above_vwap": false,
-        "opening_range": [
-          47.25,
-          47.7
-        ],
-        "volume_ratio": 0.57,
-        "range_vs_atr": 0.72,
+        "volume_ratio": 1.59,
+        "range_vs_atr": 0.85,
         "stop": null,
         "target": null,
         "notes": []
@@ -4153,21 +4200,21 @@
     "BR": {
       "regime": "baixa",
       "modo": "defensivo",
-      "preco_vs_mm50": -0.0926,
-      "preco_vs_mm200": -0.0859,
-      "drawdown_120d": -0.2142,
-      "tstat_60d": -6.9,
-      "vix": 23.610000610351562,
+      "preco_vs_mm50": -0.0955,
+      "preco_vs_mm200": -0.0906,
+      "drawdown_120d": -0.2188,
+      "tstat_60d": -7.24,
+      "vix": 24.59000015258789,
       "regras": "sem compras novas em ações; caixa 50%+; proteção (dólar, ouro, puts quando liberadas); vendas a favor da tendência com risco definido"
     },
     "US": {
       "regime": "lateral",
       "modo": "neutro",
-      "preco_vs_mm50": -0.067,
-      "preco_vs_mm200": -0.0516,
-      "drawdown_120d": -0.1048,
-      "tstat_60d": -12.08,
-      "vix": 23.610000610351562,
+      "preco_vs_mm50": -0.0745,
+      "preco_vs_mm200": -0.0614,
+      "drawdown_120d": -0.1141,
+      "tstat_60d": -12.4,
+      "vix": 24.59000015258789,
       "regras": "metade do tamanho; preferir operações curtas e FIIs de papel; caixa 30%+"
     },
     "cripto": {
@@ -4177,18 +4224,18 @@
       "preco_vs_mm200": -0.343,
       "drawdown_120d": -0.4721,
       "tstat_60d": -24.45,
-      "vix": 23.610000610351562,
+      "vix": 24.59000015258789,
       "regras": "sem compras novas em ações; caixa 50%+; proteção (dólar, ouro, puts quando liberadas); vendas a favor da tendência com risco definido"
     }
   },
   "risco_cripto": {
     "flags": {
-      "ibit_saindo": false,
+      "ibit_saindo": true,
       "proxies_em_baixa": true,
       "btc_abaixo_min20": false
     },
-    "negativo": false,
-    "n": 1
+    "negativo": true,
+    "n": 2
   },
   "ordens_planejadas": [
     {
@@ -4228,21 +4275,21 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 85) sem estabilização",
+          "contra a tendência (baixa 100) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 53.6936,
+        "stop_estrutural": 52.3186,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": "a_favor",
           "noticias": null,
-          "intradia": "neutro"
+          "intradia": "contra"
         },
-        "tendencia": "baixa 85",
-        "ultimo": 55.7
+        "tendencia": "baixa 100",
+        "ultimo": 54.31
       },
       "status": "não executou em 01/12 (mínima do dia R$ 63,56 acima do limite R$ 63,30); não renovada: regime voltou a defensivo e porteiro reprovou no fechamento"
     },
@@ -4281,21 +4328,21 @@
         "aprovada": false,
         "motivos": [],
         "bloqueios": [
-          "contra a tendência (baixa 50) sem estabilização",
+          "contra a tendência (baixa 65) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 46.03,
+        "stop_estrutural": 45.5936,
         "votos": {
           "tendencia": "contra",
-          "analogos": "neutro",
+          "analogos": "a_favor",
           "balanco": "neutro",
           "noticias": null,
-          "intradia": "neutro"
+          "intradia": "contra"
         },
-        "tendencia": "baixa 50",
-        "ultimo": 47.4
+        "tendencia": "baixa 65",
+        "ultimo": 46.93
       }
     },
     {
@@ -4333,6 +4380,7 @@
         "motivos": [],
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
@@ -4383,19 +4431,19 @@
         "bloqueios": [
           "contra a tendência (baixa 100) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 2 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 2 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 38.1714,
+        "stop_estrutural": 37.7371,
         "votos": {
           "tendencia": "contra",
           "analogos": "a_favor",
           "balanco": "a_favor",
-          "noticias": null,
-          "intradia": "contra"
+          "noticias": "neutro",
+          "intradia": "neutro"
         },
         "tendencia": "baixa 100",
-        "ultimo": 39.55
+        "ultimo": 39.09
       }
     },
     {
@@ -4427,25 +4475,23 @@
       "prazo_esperado": "4 a 10 semanas para R$ 9,50; rendimento mensal começa no mês seguinte à compra",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "análogos com n=7 < 8: não contam como evidência"
-        ],
+        "motivos": [],
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 8.3957,
+        "stop_estrutural": 8.285,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": null,
-          "intradia": "neutro"
+          "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.55
+        "ultimo": 8.44
       }
     },
     {
@@ -4473,6 +4519,7 @@
         "motivos": [],
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
+          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
