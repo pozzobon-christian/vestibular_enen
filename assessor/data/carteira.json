@@ -43,23 +43,23 @@
       "proximo_movimento": "Se chegar a R$ 65,50 (+1 ATR), subir o stop para o preço de entrada. Estoques de petróleo dos EUA na quarta 12h30: se o petróleo despencar, sair sem esperar o stop.",
       "porteiro": {
         "aprovada": false,
-        "motivos": [],
-        "bloqueios": [
-          "contra a tendência (baixa 85) sem estabilização",
-          "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+        "motivos": [
+          "contra a tendência, mas com estabilização confirmada: tamanho reduzido à metade"
         ],
-        "estabilizacao": false,
-        "stop_estrutural": 52.52,
+        "bloqueios": [
+          "votação insuficiente: 3 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+        ],
+        "estabilizacao": true,
+        "stop_estrutural": 53.89,
         "votos": {
           "tendencia": "contra",
-          "analogos": "neutro",
+          "analogos": "a_favor",
           "balanco": "a_favor",
           "noticias": null,
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 54.5
+        "ultimo": 56.31
       },
       "status": "não executou em 01/12 (mínima do dia R$ 63,56 acima do limite R$ 63,30); não renovada: regime voltou a defensivo e porteiro reprovou no fechamento"
     },
@@ -100,19 +100,19 @@
         "bloqueios": [
           "contra a tendência (baixa 50) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 45.4857,
+        "stop_estrutural": 46.2293,
         "votos": {
           "tendencia": "contra",
-          "analogos": "a_favor",
+          "analogos": "neutro",
           "balanco": "neutro",
           "noticias": null,
           "intradia": "neutro"
         },
         "tendencia": "baixa 50",
-        "ultimo": 46.67
+        "ultimo": 47.3
       }
     },
     {
@@ -150,7 +150,6 @@
         "motivos": [],
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
-          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
@@ -201,19 +200,19 @@
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 2 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 2 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 37.6786,
+        "stop_estrutural": 38.73,
         "votos": {
           "tendencia": "contra",
-          "analogos": "a_favor",
+          "analogos": "neutro",
           "balanco": "a_favor",
           "noticias": "neutro",
-          "intradia": "contra"
+          "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 38.91
+        "ultimo": 40.17
       }
     },
     {
@@ -252,16 +251,16 @@
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 8.2429,
+        "stop_estrutural": 8.1607,
         "votos": {
           "tendencia": "contra",
-          "analogos": "contra",
+          "analogos": "neutro",
           "balanco": null,
-          "noticias": null,
-          "intradia": "neutro"
+          "noticias": "neutro",
+          "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.39
+        "ultimo": 8.3
       }
     },
     {
@@ -289,7 +288,6 @@
         "motivos": [],
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
-          "composto de risco cripto negativo (ibit_saindo, proxies_em_baixa) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
