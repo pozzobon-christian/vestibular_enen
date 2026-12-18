@@ -43,13 +43,13 @@
       "proximo_movimento": "Se chegar a R$ 65,50 (+1 ATR), subir o stop para o preço de entrada. Estoques de petróleo dos EUA na quarta 12h30: se o petróleo despencar, sair sem esperar o stop.",
       "porteiro": {
         "aprovada": false,
-        "motivos": [
-          "contra a tendência, mas com estabilização confirmada: tamanho reduzido à metade"
-        ],
+        "motivos": [],
         "bloqueios": [
+          "contra a tendência (baixa 85) sem estabilização",
+          "regime defensivo: compra só com tendência própria de alta ou estabilização",
           "votação insuficiente: 3 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
-        "estabilizacao": true,
+        "estabilizacao": false,
         "stop_estrutural": 53.89,
         "votos": {
           "tendencia": "contra",
@@ -59,7 +59,7 @@
           "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 56.31
+        "ultimo": 56.15
       },
       "status": "não executou em 01/12 (mínima do dia R$ 63,56 acima do limite R$ 63,30); não renovada: regime voltou a defensivo e porteiro reprovou no fechamento"
     },
@@ -100,19 +100,19 @@
         "bloqueios": [
           "contra a tendência (baixa 50) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 0 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 46.2293,
+        "stop_estrutural": 45.9293,
         "votos": {
           "tendencia": "contra",
-          "analogos": "neutro",
+          "analogos": "a_favor",
           "balanco": "neutro",
           "noticias": null,
           "intradia": "neutro"
         },
         "tendencia": "baixa 50",
-        "ultimo": 47.3
+        "ultimo": 47.0
       }
     },
     {
@@ -151,19 +151,19 @@
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 41760.4089,
+        "stop_estrutural": 42910.0917,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "a_favor"
+          "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 43997.7283
+        "ultimo": 44773.9324
       }
     },
     {
@@ -212,7 +212,7 @@
           "intradia": "a_favor"
         },
         "tendencia": "baixa 85",
-        "ultimo": 40.17
+        "ultimo": 40.09
       }
     },
     {
@@ -251,7 +251,7 @@
           "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 8.1607,
+        "stop_estrutural": 8.1707,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
@@ -260,7 +260,7 @@
           "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 8.3
+        "ultimo": 8.31
       }
     },
     {
@@ -289,19 +289,19 @@
         "bloqueios": [
           "contra a tendência (baixa 85) sem estabilização",
           "regime defensivo: compra só com tendência própria de alta ou estabilização",
-          "votação insuficiente: 1 a favor, 1 contra (precisa 2+ a favor e 0 contra)"
+          "votação insuficiente: 0 a favor, 2 contra (precisa 2+ a favor e 0 contra)"
         ],
         "estabilizacao": false,
-        "stop_estrutural": 41760.4089,
+        "stop_estrutural": 42910.0917,
         "votos": {
           "tendencia": "contra",
           "analogos": "neutro",
           "balanco": null,
           "noticias": "neutro",
-          "intradia": "a_favor"
+          "intradia": "contra"
         },
         "tendencia": "baixa 85",
-        "ultimo": 43997.7283
+        "ultimo": 44773.9324
       },
       "condicao": "grade volta quando houver estabilização (fechamento acima da máxima de 3 dias e da média de 5) E composto de risco cripto deixar de ser negativo (IBIT, COIN/MSTR, mínima de 20d)"
     }
